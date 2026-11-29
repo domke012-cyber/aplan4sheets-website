@@ -137,7 +137,7 @@
       "name": "Is my Anaplan data secure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. Interactive authentication state is retained in Google Apps Script storage. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Schedules can retain separate authentication records in workbook-specific Apps Script storage and the Google-hosted execution service. Google-hosted services process requests and write results to your Sheets over HTTPS. See the Privacy Policy for full storage and retention details, AI processing, and operational usage records."
+        "text": "aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. Interactive authentication state is retained in Google Apps Script storage. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Schedules use a separate connection record in our Google Cloud project, with its credential held in Google Secret Manager; one record can serve several of your schedules. Google-hosted services process requests and write results to your Sheets over HTTPS. See the Privacy Policy for full storage and retention details, AI processing, and operational usage records."
       }
     },
     {
@@ -145,7 +145,7 @@
       "name": "What Anaplan modules are supported?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. The workflows shown here retrieve Anaplan data; exporting an AI result to Sheets is not Anaplan model write-back."
+        "text": "Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. The workflows shown here retrieve Anaplan data; exporting an AI result to Sheets is not Anaplan model write-back. Write-back of reviewed input-sheet values is in limited preview on approved models."
       }
     }
   ]
@@ -442,7 +442,7 @@
             </svg>
           </div>
           <h3 class="text-lg font-bold text-navy mb-2">Anaplan UX formatting</h3>
-          <p class="text-text-muted text-sm leading-relaxed">Preserve Anaplan's cell formatting, conditional styling, and summary rows in Sheets. Build dashboards fast — no reformatting from scratch.</p>
+          <p class="text-text-muted text-sm leading-relaxed">Bring supported Anaplan UX grid styles (hierarchy emphasis, number formats, conditional colours and summary rows) into Sheets. Build dashboards fast — no reformatting from scratch.</p>
         </div>
         <!-- Feature 4 -->
         <div class="fade-in bg-white rounded-xl p-7 border border-gray-100 hover:border-sheets-green/30 hover:shadow-lg transition-all">
@@ -504,7 +504,7 @@
           <div class="w-12 h-12 bg-green-light rounded-xl flex items-center justify-center mx-auto mb-4">
             <span class="text-sheets-green text-2xl">👥</span>
           </div>
-          <h3 class="font-bold text-navy mb-2">Real-time collaboration</h3>
+          <h3 class="font-bold text-navy mb-2">Shared workbooks</h3>
           <p class="text-text-muted text-sm">Share Anaplan-connected sheets with your team. Collaborators see the shared workbook; connected data updates when its configured refresh runs.</p>
         </div>
       </div>
@@ -689,7 +689,7 @@
             <span class="faq-icon text-2xl text-text-muted leading-none select-none" aria-hidden="true">+</span>
           </summary>
           <div class="faq-answer">
-            <p class="px-6 pb-5 text-text-muted leading-relaxed">aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. Interactive authentication state is retained in Google Apps Script storage. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Schedules can retain separate authentication records in workbook-specific Apps Script storage and the Google-hosted execution service. Google-hosted services process requests and write results to your Sheets over HTTPS. See the <a href="/privacy.html" class="text-sheets-green hover:underline font-medium">Privacy Policy</a> for full storage and retention details, AI processing, and operational usage records.</p>
+            <p class="px-6 pb-5 text-text-muted leading-relaxed">aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. Interactive authentication state is retained in Google Apps Script storage. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Schedules use a separate connection record in our Google Cloud project, with its credential held in Google Secret Manager; one record can serve several of your schedules. Google-hosted services process requests and write results to your Sheets over HTTPS. See the <a href="/privacy.html" class="text-sheets-green hover:underline font-medium">Privacy Policy</a> for full storage and retention details, AI processing, and operational usage records.</p>
           </div>
         </details>
         <details id="faq-modules" class="faq-item border border-gray-200 rounded-xl">
@@ -698,7 +698,7 @@
             <span class="faq-icon text-2xl text-text-muted leading-none select-none" aria-hidden="true">+</span>
           </summary>
           <div class="faq-answer">
-            <p class="px-6 pb-5 text-text-muted leading-relaxed">Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. The workflows shown here retrieve Anaplan data; exporting an AI result to Sheets is not Anaplan model write-back.</p>
+            <p class="px-6 pb-5 text-text-muted leading-relaxed">Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. The workflows shown here retrieve Anaplan data; exporting an AI result to Sheets is not Anaplan model write-back. Write-back of reviewed input-sheet values is in limited preview on approved models.</p>
           </div>
         </details>
       </div>
