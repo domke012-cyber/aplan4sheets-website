@@ -55,11 +55,10 @@
       <section>
         <h2 class="text-xl font-bold text-navy mb-3">Information We Store</h2>
         <ul class="list-disc pl-6 space-y-1">
-          <li><strong>Configuration Data:</strong> Your Anaplan workspace/model selections and saved report configurations, stored in Google Apps Script properties. Saved pivot selections (including the list member names you choose) and write-back setups are also stored in Cloud Storage and Firestore in our Google Cloud project.</li>
-          <li><strong>Schedule Settings:</strong> Workbook-specific schedule definitions are stored in Google Apps Script Document Properties. Execution metadata is also retained in user-specific Apps Script storage and the Google-hosted scheduling service.</li>
-          <li><strong>Authentication Records:</strong> Interactive authentication state is retained in Google Apps Script storage. Schedules use a separate connection record in our Google Cloud project, with its credential held in Google Secret Manager; one record can serve several of your schedules.</li>
+          <li><strong>Configuration Data:</strong> Your model selections, saved reports, write-back setups and schedules, stored in Google Apps Script storage and in our Google Cloud project.</li>
+          <li><strong>Authentication Records:</strong> Sign-in details you use in the sidebar are kept in your Google Apps Script storage. Credentials used for scheduled refresh are kept in Google Cloud Secret Manager, encrypted, with access limited to the connector service and authorized administrators.</li>
           <li><strong>Server Processing:</strong> Google-hosted services process Anaplan queries and write results to the selected Google Sheet</li>
-          <li><strong>Write-back and Dashboard Records:</strong> When you use write-back, a receipt of the values you sent and the values they replaced is kept in Firestore. Saved dashboards keep a snapshot of the data they show.</li>
+          <li><strong>Write-back and Dashboard Records:</strong> When you use write-back, a receipt of the values you sent and the values they replaced is kept in our Google Cloud project. Saved dashboards keep a snapshot of the data they show.</li>
           <li><strong>Operational Records:</strong> Account email/domain, usage metadata, and the first 80 characters of AI Analyst questions are retained in our Google Cloud project for support and product usage analysis. These are not third-party advertising records.</li>
         </ul>
       </section>
@@ -88,7 +87,7 @@
         <h2 class="text-xl font-bold text-navy mb-3">Data Security</h2>
         <ul class="list-disc pl-6 space-y-1">
           <li>Requests to Anaplan and the Google-hosted connector services use HTTPS</li>
-          <li>Authentication records are held in the Google-hosted storage described above</li>
+          <li>Data stored in our Google Cloud project is encrypted at rest by Google, and access is limited to the connector service and authorized administrators</li>
           <li>Anaplan access depends on your account's model and data permissions</li>
           <li>The connector supports OAuth/SSO and Basic Auth, subject to your organization's configuration</li>
         </ul>
@@ -99,10 +98,9 @@
         <ul class="list-disc pl-6 space-y-1">
           <li>Saved connection and schedule configurations are retained in Google Apps Script storage until removed through the relevant controls</li>
           <li>Authentication tokens expire according to Anaplan's policies</li>
-          <li>Logout clears the current sign-in method's interactive tokens or Basic Auth credentials. It does not remove saved OAuth client settings, schedules, separate schedule authentication records, or server-side operational usage records.</li>
-          <li>To stop scheduled refreshes, disable or delete each schedule and check the result. A successful schedule deletion stops its execution and removes its schedule definition. The server-side connection record and credential it used, and a record of the deletion, are currently kept until you request deletion; this is not a promise to erase every server-side operational record.</li>
-          <li>Uninstalling or ending use is not an automatic deletion request for all retained authentication or configuration data. Contact us to request deletion of retained records.</li>
-          <li>Legacy usage records and aggregate account profiles do not currently have automatic expiry. Uninstalling the add-on does not delete these records; contact us to request their deletion.</li>
+          <li>Signing out clears the sign-in details kept in the sidebar. It does not remove schedules or the credentials kept for scheduled refresh.</li>
+          <li>Deleting a schedule stops it. Credentials kept for scheduled refresh, write-back receipts, dashboard snapshots and operational records are kept until you request their deletion.</li>
+          <li>Uninstalling the add-on does not by itself delete retained data. Contact us to request deletion of retained records.</li>
         </ul>
       </section>
 

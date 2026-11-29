@@ -11,7 +11,7 @@ const text = node => node.textContent.replace(/\s+/g, ' ').trim();
 const section = (document, heading) => [...document.querySelectorAll('main section')]
   .find(node => node.querySelector('h2')?.textContent === heading);
 
-test('privacy distinguishes interactive authentication, Basic Auth and separately retained schedule records', () => {
+test('privacy distinguishes sidebar sign-in, Basic Auth and separately retained scheduled refresh credentials', () => {
   const dom = open('privacy.html');
   try {
     const d = dom.window.document;
@@ -20,16 +20,14 @@ test('privacy distinguishes interactive authentication, Basic Auth and separatel
     const retention = text(section(d, 'Data Retention'));
     const rights = text(section(d, 'Your Rights'));
     assert.match(access, /Basic Auth, your Anaplan email and password are also retained/);
-    assert.match(storage, /Apps Script Document Properties/);
-    assert.match(storage, /Schedules use a separate connection record/);
-    assert.match(storage, /Google Secret Manager/);
+    assert.match(storage, /Google Apps Script storage/);
+    assert.match(storage, /Credentials used for scheduled refresh are kept in Google Cloud Secret Manager/);
     assert.match(storage, /write-back.*receipt of the values you sent/i);
-    assert.match(retention, /current sign-in method's interactive tokens or Basic Auth credentials/);
-    assert.match(retention, /does not remove saved OAuth client settings, schedules, separate schedule authentication records/);
-    assert.match(retention, /successful schedule deletion stops its execution and removes its schedule definition/);
-    assert.match(retention, /server-side connection record and credential it used.*kept until you request deletion/);
-    assert.match(retention, /not a promise to erase every server-side operational record/);
-    assert.match(retention, /Uninstalling or ending use is not an automatic deletion request/);
+    assert.match(retention, /Signing out clears the sign-in details kept in the sidebar/);
+    assert.match(retention, /does not remove schedules or the credentials kept for scheduled refresh/);
+    // Production keeps scheduled refresh credentials after a schedule is deleted: no deletion promise.
+    assert.match(retention, /Deleting a schedule stops it\. Credentials kept for scheduled refresh.*kept until you request their deletion/);
+    assert.match(retention, /Uninstalling the add-on does not by itself delete retained data/);
     assert.match(rights, /Disable or delete scheduled exports.*check the confirmation/);
     assert.doesNotMatch(text(d.body), /Clear all stored credentials|Authentication tokens are encrypted|stored in Google Script Properties|Only the spreadsheets where you explicitly install/);
   } finally { dom.window.close(); }
