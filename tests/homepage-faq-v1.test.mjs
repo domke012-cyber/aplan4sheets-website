@@ -111,7 +111,7 @@ test('Security FAQ distinguishes interactive and scheduled authentication and li
     const copy = text(answer);
     for (const statement of [
       'Interactive authentication state is retained in Google Apps Script storage.',
-      'Schedules can retain separate authentication records in workbook-specific Apps Script storage and the Google-hosted execution service.'
+      'Schedules use a separate connection record in our Google Cloud project, with its credential held in Google Secret Manager; one record can serve several of your schedules.'
     ]) {
       assert.ok(copy.includes(statement));
       assert.ok(text(policy.window.document.body).includes(statement), 'Security summary agrees with the policy');

@@ -21,11 +21,13 @@ test('privacy distinguishes interactive authentication, Basic Auth and separatel
     const rights = text(section(d, 'Your Rights'));
     assert.match(access, /Basic Auth, your Anaplan email and password are also retained/);
     assert.match(storage, /Apps Script Document Properties/);
-    assert.match(storage, /Schedules can retain separate authentication records/);
-    assert.match(storage, /Google-hosted execution service/);
+    assert.match(storage, /Schedules use a separate connection record/);
+    assert.match(storage, /Google Secret Manager/);
+    assert.match(storage, /write-back.*receipt of the values you sent/i);
     assert.match(retention, /current sign-in method's interactive tokens or Basic Auth credentials/);
     assert.match(retention, /does not remove saved OAuth client settings, schedules, separate schedule authentication records/);
-    assert.match(retention, /successful schedule deletion stops its execution and removes its local schedule definition and schedule authentication record/);
+    assert.match(retention, /successful schedule deletion stops its execution and removes its schedule definition/);
+    assert.match(retention, /server-side connection record and credential it used.*kept until you request deletion/);
     assert.match(retention, /not a promise to erase every server-side operational record/);
     assert.match(retention, /Uninstalling or ending use is not an automatic deletion request/);
     assert.match(rights, /Disable or delete scheduled exports.*check the confirmation/);
@@ -38,6 +40,7 @@ test('terms describe retrieval and do not promise automatic erasure on terminati
   try {
     const d = dom.window.document;
     assert.match(text(section(d, '2. Description of Service')), /retrieves authorized Anaplan data into Google Sheets/);
+    assert.match(text(section(d, '2. Description of Service')), /models approved for write-back, sends values you review and approve/);
     const termination = section(d, '8. Termination');
     assert.match(text(termination), /disable or delete scheduled refreshes and check the result, then sign out/);
     assert.match(text(termination), /does not automatically delete all stored authentication, configuration, or operational records/);
@@ -78,7 +81,7 @@ test('factual update preserves current-domain policy links, support, dates, and 
     assert.match(source, /href=['"]\/privacy\.html['"]/);
     assert.match(source, /href=['"]\/terms\.html['"]/);
   }
-  assert.match(read('privacy.html'), /Last Updated: October 27, 2026/);
-  assert.match(read('terms.html'), /Effective Date: September 2, 2025 · Last Updated: October 27, 2026/);
+  assert.match(read('privacy.html'), /Last Updated: November 29, 2026/);
+  assert.match(read('terms.html'), /Effective Date: September 2, 2025 · Last Updated: November 29, 2026/);
   assert.match(read('guide.html'), /marketplace\/app\/aplan4sheets\/751768451107/);
 });

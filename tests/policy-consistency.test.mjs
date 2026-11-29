@@ -19,7 +19,7 @@ test('policy identity and canonical URLs identify aPlan4Sheets with the existing
       assert.equal(document.querySelector('link[rel="canonical"]').href, `https://aplan4sheets.com/${file}`);
       const identity = text(section(document, heading));
       assert.match(identity, /aPlan4Sheets \("the Add-on", formerly listed as Anaplan Connector for Sheets™\)/);
-      assert.match(document.querySelector('main > p').textContent, /Last Updated: October 27, 2026/);
+      assert.match(document.querySelector('main > p').textContent, /Last Updated: November 29, 2026/);
       for (const link of document.querySelectorAll('a[href^="/"]')) {
         const target = link.getAttribute('href') === '/' ? 'index.html' : link.getAttribute('href').slice(1);
         assert.ok(fs.existsSync(path.join(root, target)), `${file}: ${target}`);
@@ -38,7 +38,8 @@ test('terms permit only the provider processing already disclosed by the privacy
     assert.ok([...termsSharing.querySelectorAll('li')].some(item => text(item) === processing),
       'Terms must retain the privacy policy’s exact provider-processing scope and user-action conditions');
     assert.match(processing, /When you invoke an AI feature/);
-    assert.match(processing, /Claude handoffs are optional.*separate user action/);
+    assert.match(processing, /Claude handoffs are a pilot that is not enabled in the production service.*separate user action/);
+    assert.match(processing, /Google user data is not used to train generalized AI models/);
     assert.match(text(termsSharing), /We do not sell your data or use connector data for advertising/);
     assert.doesNotMatch(text(termsSharing), /do not sell or share your data/);
     assert.equal(termsSharing.querySelector('a').getAttribute('href'), '/privacy.html');
