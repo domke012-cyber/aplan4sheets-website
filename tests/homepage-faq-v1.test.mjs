@@ -110,8 +110,8 @@ test('Security FAQ distinguishes interactive and scheduled authentication and li
     const answer = dom.window.document.querySelector('#faq-security .faq-answer');
     const copy = text(answer);
     for (const statement of [
-      'Interactive authentication state is retained in Google Apps Script storage.',
-      'Schedules use a separate connection record in our Google Cloud project, with its credential held in Google Secret Manager; one record can serve several of your schedules.'
+      'Sign-in details you use in the sidebar are kept in your Google Apps Script storage.',
+      'Credentials used for scheduled refresh are kept in Google Cloud Secret Manager, encrypted, with access limited to the connector service and authorized administrators.'
     ]) {
       assert.ok(copy.includes(statement));
       assert.ok(text(policy.window.document.body).includes(statement), 'Security summary agrees with the policy');

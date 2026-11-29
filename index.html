@@ -137,7 +137,7 @@
       "name": "Is my Anaplan data secure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. Interactive authentication state is retained in Google Apps Script storage. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Schedules use a separate connection record in our Google Cloud project, with its credential held in Google Secret Manager; one record can serve several of your schedules. Google-hosted services process requests and write results to your Sheets over HTTPS. See the Privacy Policy for full storage and retention details, AI processing, and operational usage records."
+        "text": "aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Sign-in details you use in the sidebar are kept in your Google Apps Script storage. Credentials used for scheduled refresh are kept in Google Cloud Secret Manager, encrypted, with access limited to the connector service and authorized administrators. Google-hosted services process requests and write results to your Sheets over HTTPS. See the Privacy Policy for full storage and retention details, AI processing, and operational usage records."
       }
     },
     {
@@ -689,7 +689,7 @@
             <span class="faq-icon text-2xl text-text-muted leading-none select-none" aria-hidden="true">+</span>
           </summary>
           <div class="faq-answer">
-            <p class="px-6 pb-5 text-text-muted leading-relaxed">aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. Interactive authentication state is retained in Google Apps Script storage. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Schedules use a separate connection record in our Google Cloud project, with its credential held in Google Secret Manager; one record can serve several of your schedules. Google-hosted services process requests and write results to your Sheets over HTTPS. See the <a href="/privacy.html" class="text-sheets-green hover:underline font-medium">Privacy Policy</a> for full storage and retention details, AI processing, and operational usage records.</p>
+            <p class="px-6 pb-5 text-text-muted leading-relaxed">aPlan4Sheets supports Anaplan OAuth/SSO and Basic Auth, subject to your organization's configuration and permissions. If you choose Basic Auth, your Anaplan email and password are also retained to authenticate and renew sessions. Sign-in details you use in the sidebar are kept in your Google Apps Script storage. Credentials used for scheduled refresh are kept in Google Cloud Secret Manager, encrypted, with access limited to the connector service and authorized administrators. Google-hosted services process requests and write results to your Sheets over HTTPS. See the <a href="/privacy.html" class="text-sheets-green hover:underline font-medium">Privacy Policy</a> for full storage and retention details, AI processing, and operational usage records.</p>
           </div>
         </details>
         <details id="faq-modules" class="faq-item border border-gray-200 rounded-xl">

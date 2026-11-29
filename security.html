@@ -60,8 +60,8 @@
   <header class="bg-gradient-to-br from-navy via-navy-light to-navy text-white">
     <div class="max-w-4xl mx-auto px-6 py-20 md:py-24">
       <p class="text-sm font-semibold text-sheets-green uppercase tracking-wide mb-3">Security and data handling</p>
-      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">What the connector can reach, what it keeps, and where</h1>
-      <p class="mt-6 text-lg text-gray-300 leading-relaxed max-w-3xl">A plain-language account of how aPlan4Sheets moves data between Anaplan and Google Sheets, written for the people who review add-ons before a finance team installs them. The <a class="text-white underline decoration-gray-400 hover:decoration-white" href="/privacy.html">Privacy Policy</a> and <a class="text-white underline decoration-gray-400 hover:decoration-white" href="/terms.html">Terms of Service</a> are the governing documents; this page explains them.</p>
+      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">How aPlan4Sheets protects your data</h1>
+      <p class="mt-6 text-lg text-gray-300 leading-relaxed max-w-3xl">An overview for the people who review add-ons before a finance team installs them. The <a class="text-white underline decoration-gray-400 hover:decoration-white" href="/privacy.html">Privacy Policy</a> and <a class="text-white underline decoration-gray-400 hover:decoration-white" href="/terms.html">Terms of Service</a> are the governing documents; this page explains them.</p>
       <p class="mt-6 text-sm text-gray-400">Last reviewed: November 29, 2026</p>
     </div>
   </header>
@@ -81,7 +81,7 @@
         </div>
         <div class="rounded-xl border border-gray-200 p-6">
           <h3 class="font-semibold text-navy mb-2">Runs on Google infrastructure</h3>
-          <p class="text-text-muted text-sm leading-relaxed">The sidebar is a Google Apps Script add-on. Heavier work runs in a connector service in the aPlan4Sheets Google Cloud project (us-central1). AI requests use Vertex AI's global endpoint. There is no third-party hosting.</p>
+          <p class="text-text-muted text-sm leading-relaxed">The sidebar is a Google Apps Script add-on, and the connector service runs on Google Cloud in the United States. There is no third-party hosting.</p>
         </div>
         <div class="rounded-xl border border-gray-200 p-6">
           <h3 class="font-semibold text-navy mb-2">Outbound requests are allow-listed</h3>
@@ -95,7 +95,7 @@
       <p class="text-text-muted leading-relaxed mb-6">Three parts, all on Google infrastructure: the sidebar inside Sheets, the connector service that does the heavy lifting, and the Anaplan APIs. AI features add a fourth hop that only runs when you start one.</p>
       <figure class="rounded-2xl border border-gray-200 bg-gray-50 p-4 md:p-6 overflow-x-auto">
         <svg viewBox="0 0 880 400" role="img" aria-labelledby="archTitle" class="w-full h-auto" style="min-width:640px">
-          <title id="archTitle">Data flow between Google Sheets, the aPlan4Sheets sidebar and service, Anaplan APIs, and AI providers</title>
+          <title id="archTitle">Data flow between Google Sheets, the aPlan4Sheets sidebar and service, Anaplan APIs, and Google Vertex AI</title>
           <defs>
             <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker>
           </defs>
@@ -118,17 +118,14 @@
           <text x="372" y="52" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#6b7280" letter-spacing="1">APLAN4SHEETS GOOGLE CLOUD</text>
           <rect x="376" y="72" width="260" height="150" rx="10" fill="#ffffff" stroke="#1a2744"/>
           <text x="392" y="100" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#1a2744">Connector service</text>
-          <text x="392" y="122" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">App Engine and Cloud Run, us-central1.</text>
+          <text x="392" y="122" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">Google Cloud, United States.</text>
           <text x="392" y="140" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">Builds pivots and formatted grids,</text>
           <text x="392" y="158" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">runs scheduled refreshes, serves</text>
           <text x="392" y="176" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">the AI Analyst.</text>
-          <text x="392" y="196" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#6b7280">Firestore, Cloud Storage, Secret Manager,</text>
-          <text x="392" y="210" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#6b7280">Cloud Tasks, Cloud Logging</text>
           <rect x="376" y="246" width="260" height="100" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-dasharray="5 4"/>
-          <text x="392" y="274" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#1a2744">AI providers</text>
-          <text x="392" y="296" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">Vertex AI (Gemini): AI Analyst,</text>
+          <text x="392" y="274" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#1a2744">Google Vertex AI</text>
+          <text x="392" y="296" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">Gemini models: AI Analyst,</text>
           <text x="392" y="314" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">slide summaries and dashboards.</text>
-          <text x="392" y="332" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#374151">Claude handoff: pilot, not in production.</text>
           <!-- Anaplan -->
           <rect x="696" y="24" width="168" height="352" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
           <text x="712" y="52" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#6b7280" letter-spacing="1">ANAPLAN</text>
@@ -156,8 +153,8 @@
       <h2 class="text-2xl font-bold text-navy mb-4">Authentication to Anaplan</h2>
       <ul class="space-y-4 text-text-muted leading-relaxed">
         <li><strong class="text-navy">OAuth 2.0 / SSO is the recommended path.</strong> A tenant security administrator creates an OAuth client in Anaplan Administration and the user signs in through Anaplan's own login page; the connector never sees the password. The <a class="text-sheets-green font-medium hover:underline" href="/demo/oauth-client.html">OAuth client walkthrough</a> shows the administrator steps. Organizational accounts only.</li>
-        <li><strong class="text-navy">Basic Auth is available where SSO is not.</strong> If you choose it, your Anaplan email and password are kept in your own user-specific Apps Script storage so sessions can be renewed, and are not shared with other users. Signing out clears that copy. If you own schedules, a copy is also held in Google Secret Manager in the connector's Google Cloud project so those schedules can run; signing out does not remove it.</li>
-        <li><strong class="text-navy">Tokens expire on Anaplan's schedule.</strong> Signing out clears the interactive tokens or credentials for the current method. Schedules use a separate connection record, held in Google Secret Manager, so they can run while you are away. One record can serve several of your schedules. Deleting a schedule stops it; the connection record is currently kept and is removed on request.</li>
+        <li><strong class="text-navy">Basic Auth is available where SSO is not.</strong> Your Anaplan email and password are kept in your own Apps Script storage, are never shared with other users, and are cleared when you sign out.</li>
+        <li><strong class="text-navy">Scheduled refresh credentials are kept in a managed secret store.</strong> So that schedules can run while you are away, the credentials they need are held in Google Cloud Secret Manager, encrypted, with access limited to the connector service and authorized administrators. They are kept until you ask us to delete them; signing out of the sidebar does not remove them.</li>
       </ul>
     </section>
 
@@ -169,14 +166,11 @@
             <tr><th scope="col" class="p-3">Item</th><th scope="col" class="p-3">Where</th><th scope="col" class="p-3">How long</th></tr>
           </thead>
           <tbody class="text-text-dark divide-y divide-gray-200">
-            <tr><td class="p-3 align-top">Model and workspace selections, saved pivot, view and linked-report configurations</td><td class="p-3 align-top text-text-muted">Google Apps Script properties for your account and the workbook</td><td class="p-3 align-top text-text-muted">Until you remove them in the sidebar</td></tr>
-            <tr><td class="p-3 align-top">Saved pivot selections, including the list member names you chose, and write-back setups</td><td class="p-3 align-top text-text-muted">Cloud Storage and Firestore in the connector's Google Cloud project</td><td class="p-3 align-top text-text-muted">Until the configuration is removed; deleted on request</td></tr>
-            <tr><td class="p-3 align-top">Schedule definitions and execution leases</td><td class="p-3 align-top text-text-muted">Workbook properties, plus Firestore in the connector's Google Cloud project</td><td class="p-3 align-top text-text-muted">Until you delete the schedule; a deletion record is kept</td></tr>
-            <tr><td class="p-3 align-top">Authentication state: OAuth tokens, or Basic Auth credentials if chosen</td><td class="p-3 align-top text-text-muted">Your user-specific Apps Script storage; for schedules, a connection record in Firestore with its credential in Google Secret Manager</td><td class="p-3 align-top text-text-muted">Tokens expire per Anaplan. The Apps Script copy is cleared on sign-out; schedule connection records are kept until you request deletion</td></tr>
-            <tr><td class="p-3 align-top">Model structure: module, line item, dimension and dependency metadata used by pivots and the AI Analyst</td><td class="p-3 align-top text-text-muted">Compressed objects in Cloud Storage and capped in-memory caches in the connector service</td><td class="p-3 align-top text-text-muted">Caches live minutes; stored structure is refreshed as the model changes</td></tr>
-            <tr><td class="p-3 align-top">Cell values in reports, pivots and refreshes</td><td class="p-3 align-top text-text-muted">Written to the Google Sheet you chose; processed in memory by the service for that request</td><td class="p-3 align-top text-text-muted">Not stored by the service; in-memory processing and short-lived caches only</td></tr>
-            <tr><td class="p-3 align-top">Write-back receipts (the values you sent and the values they replaced) and saved dashboard snapshots</td><td class="p-3 align-top text-text-muted">Firestore and Cloud Storage in the connector's Google Cloud project</td><td class="p-3 align-top text-text-muted">No automatic expiry today; deleted on request</td></tr>
-            <tr><td class="p-3 align-top">Operational records: account email and domain, usage metadata such as request and token counts, the first 80 characters of AI Analyst questions, failure diagnostics</td><td class="p-3 align-top text-text-muted">Firestore and Cloud Logging in the connector's Google Cloud project</td><td class="p-3 align-top text-text-muted">No automatic expiry today; deleted on request</td></tr>
+            <tr><td class="p-3 align-top">Settings and saved configurations: model selections, saved reports, write-back setups and schedules</td><td class="p-3 align-top text-text-muted">Google Apps Script storage and the connector's Google Cloud project</td><td class="p-3 align-top text-text-muted">Until you remove them; a record of schedule deletions is kept</td></tr>
+            <tr><td class="p-3 align-top">Anaplan sign-in: OAuth tokens, or Basic Auth credentials if chosen</td><td class="p-3 align-top text-text-muted">Your Apps Script storage; for scheduled refresh, Google Cloud Secret Manager</td><td class="p-3 align-top text-text-muted">Tokens expire per Anaplan. Cleared from the sidebar on sign-out; scheduled refresh credentials are kept until you request deletion</td></tr>
+            <tr><td class="p-3 align-top">Anaplan data in your reports</td><td class="p-3 align-top text-text-muted">Written to the Google Sheet you chose; processed in memory for each request</td><td class="p-3 align-top text-text-muted">Not stored by the connector, except the records below</td></tr>
+            <tr><td class="p-3 align-top">Model structure (modules, line items, dimensions), write-back receipts and saved dashboard snapshots</td><td class="p-3 align-top text-text-muted">The connector's Google Cloud project</td><td class="p-3 align-top text-text-muted">Until deleted on request; model structure is refreshed as the model changes</td></tr>
+            <tr><td class="p-3 align-top">Operational records: account email and domain, usage metadata and diagnostics</td><td class="p-3 align-top text-text-muted">The connector's Google Cloud project</td><td class="p-3 align-top text-text-muted">Until deleted on request</td></tr>
           </tbody>
         </table>
       </div>
@@ -207,16 +201,16 @@
 
     <section class="mb-16">
       <h2 class="text-2xl font-bold text-navy mb-4">Scheduled refreshes</h2>
-      <p class="text-text-muted leading-relaxed">A schedule is a time-based Google trigger that runs as the user who created it, on an hourly, daily or weekly cadence. Timing is approximate because Google manages the trigger, and a run needs valid Anaplan authentication and an available source model. Status and errors appear in the sidebar; email notifications are opt-in. Deleting the schedule stops it and removes its definition. The connection record that holds its Anaplan authentication can be shared with your other schedules; it is currently kept and is removed on request.</p>
+      <p class="text-text-muted leading-relaxed">A schedule is a time-based Google trigger that runs as the user who created it, on an hourly, daily or weekly cadence. Timing is approximate because Google manages the trigger, and a run needs valid Anaplan authentication and an available source model. Status and errors appear in the sidebar; email notifications are opt-in. Deleting a schedule stops it. The credentials used for scheduled refresh are described under Authentication above.</p>
     </section>
 
     <section class="mb-16">
       <h2 class="text-2xl font-bold text-navy mb-4">AI features</h2>
       <ul class="space-y-4 text-text-muted leading-relaxed">
         <li><strong class="text-navy">What is sent.</strong> When you ask the AI Analyst a question, the connector sends your question together with the model metadata or query results needed to answer it. Export to Slides sends the selected sheet data (up to 100 rows) so Gemini can summarise it, and dashboards send the data they chart. Nothing is sent until you start one of these features.</li>
-        <li><strong class="text-navy">Where it is processed.</strong> AI features run on Google Cloud Vertex AI (Gemini models) through the connector's own Google Cloud project, under Google Cloud's Vertex AI terms, using Vertex AI's global endpoint. Google user data is not used to train generalized AI models. The Claude handoff is a pilot that is not enabled in the production service; where it is enabled, it sends the selected context to Anthropic's Claude only when you trigger that separate action.</li>
+        <li><strong class="text-navy">Where it is processed.</strong> AI features run on Google Cloud Vertex AI (Gemini models) through the connector's own Google Cloud project, under Google Cloud's Vertex AI terms, using Vertex AI's global endpoint. Google user data is not used to train generalized AI models.</li>
         <li><strong class="text-navy">Review before export.</strong> Answers come back to the sidebar for you to read. A result reaches your sheet only when you export it, and no AI feature writes to Anaplan.</li>
-        <li><strong class="text-navy">What is recorded.</strong> Token counts and the first 80 characters of each AI Analyst question are kept in Cloud Logging with the operational records described above.</li>
+        <li><strong class="text-navy">What is recorded.</strong> Token counts and the first 80 characters of each AI Analyst question are kept with the operational records described above.</li>
       </ul>
     </section>
 
@@ -224,7 +218,7 @@
       <h2 class="text-2xl font-bold text-navy mb-4">Transport, hosting and this website</h2>
       <ul class="space-y-3 text-text-muted leading-relaxed">
         <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>All traffic between the sidebar, the connector service, Anaplan and Google APIs uses HTTPS.</span></li>
-        <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>The connector service runs on Google App Engine and Cloud Run in us-central1, with logs in Cloud Logging for diagnostics. AI requests go to Vertex AI's global endpoint.</span></li>
+        <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>The connector service runs on Google Cloud in the United States. AI requests use Vertex AI's global endpoint, so Google may process them outside the United States.</span></li>
         <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>Anaplan's regional endpoints are supported, so a model hosted in the EU, Canada or Asia-Pacific is read from its own region.</span></li>
         <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>This website is static, served over HTTPS, sets no cookies, runs no analytics or trackers, loads fonts from Google Fonts, and contains no customer data. Every demo is a simulation with fictional data.</span></li>
       </ul>
