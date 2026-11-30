@@ -6,6 +6,7 @@
 <title>Scheduled Refresh — aPlan4Sheets Demo</title>
 <meta name="description" content="Watch the aPlan4Sheets scheduled refresh demo: automate Anaplan data refreshes in Google Sheets on hourly, daily, or weekly schedules.">
 <meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://aplan4sheets.com/demo/schedule.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Scheduled Refresh — aPlan4Sheets Demo">
@@ -26,7 +27,7 @@ html{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased
 .site-nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}
 .site-nav-links a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .2s}
 .site-nav-links a:hover{color:#fff}
-.site-nav .cta-btn{background:#0f9d58;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
+.site-nav .cta-btn{background:#0b8043;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
 .demo-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 24px;background:#f8f9fa;border-bottom:1px solid #e5e7eb}
 .demo-controls button{border:none;border-radius:6px;padding:6px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
 .ctrl-play{background:#0f9d58;color:#fff}.ctrl-play:hover{background:#0b8a4a}
@@ -59,7 +60,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 .sidebar-area.visible{opacity:1;transform:translateX(0)}
 .sidebar-inner{flex:1;overflow-y:auto;padding:8px}
 .connector-ui{
-  --ios-primary:#007AFF;--ios-success:#30D158;--ios-warning:#FF9F0A;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:#fff;
+  --ios-primary:#0070ea;--ios-success:#30D158;--ios-warning:#FF9F0A;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:#fff;
   --ios-border:rgba(60,60,67,0.25);--ios-border-light:rgba(60,60,67,0.15);--ios-separator:rgba(60,60,67,0.18);
   --ios-shadow-sm:0 2px 8px rgba(0,0,0,0.06);--ios-radius-xs:6px;--ios-radius-sm:8px;--ios-radius-md:12px;
   --ios-ease:cubic-bezier(0.25,0.46,0.45,0.94);--ios-transition:all 0.2s cubic-bezier(0.25,0.46,0.45,0.94);
@@ -91,7 +92,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 
 /* Sheet refresh status */
 .refresh-item{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;margin-bottom:4px;background:#f9fafb;border:1px solid #e5e7eb;transition:all .3s}
-.refresh-item.done{border-color:#059669;background:#f0fdf4}
+.refresh-item.done{border-color:#04825b;background:#f0fdf4}
 .refresh-item.running{border-color:#2563eb;background:#eff6ff}
 .refresh-item .rf-name{flex:1;font-size:12px;font-weight:500}
 .refresh-item .rf-status{font-size:10px;font-weight:600;padding:2px 6px;border-radius:8px}
@@ -147,7 +148,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 </div>
 <div class="global-progress"><div class="global-progress-fill" id="globalProgress"></div></div>
 
-<div class="browser-frame">
+<div class="browser-frame" role="main">
   <div class="sheets-toolbar"><div class="doc-icon">📊</div><div class="doc-name">FY26 Financial Planning</div></div>
   <div class="formula-bar"><div class="cell-ref" id="cellRef">A1</div><span class="fx">fx</span><span id="formulaText"></span></div>
   <div class="main-area">
@@ -322,7 +323,7 @@ async function scene5(){
         <div class="sched-freq">Every 1hr</div>
       </div>
       <div style="text-align:center;margin:12px 0">
-        <span style="font-size:11px;color:#059669;font-weight:600">✓ Schedule saved successfully</span>
+        <span style="font-size:11px;color:#04825b;font-weight:600">✓ Schedule saved successfully</span>
       </div>
       <div style="font-size:11px;color:var(--ios-text-tertiary);text-align:center;margin-top:8px">3 saved configurations · Hourly cadence<br>Runs with the saved owner's access</div>
       <button class="btn-primary" id="addSchedBtn2" disabled style="background:linear-gradient(135deg,#FF9F0A,#FFCC00);color:#1F2937;margin-top:12px">+ Add Another Schedule</button>
@@ -361,9 +362,9 @@ async function scene6(){
   document.getElementById('rf1icon').style.animation='none';
   document.getElementById('rf1icon').style.background='#d1fae5';
   document.getElementById('rf1icon').style.border='none';
-  document.getElementById('rf1icon').innerHTML='<svg viewBox="0 0 14 14" style="width:14px;height:14px"><path d="M3 7l3 3 5-5" stroke="#059669" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.getElementById('rf1icon').innerHTML='<svg viewBox="0 0 14 14" style="width:14px;height:14px"><path d="M3 7l3 3 5-5" stroke="#04825b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   document.getElementById('rf1status').style.background='#d1fae5';
-  document.getElementById('rf1status').style.color='#059669';
+  document.getElementById('rf1status').style.color='#04825b';
   document.getElementById('rf1status').textContent='Done';
   initGrid(true);
   document.getElementById('cellRef').textContent='C7';
@@ -385,9 +386,9 @@ async function scene6(){
   document.getElementById('rf2icon').style.animation='none';
   document.getElementById('rf2icon').style.background='#d1fae5';
   document.getElementById('rf2icon').style.border='none';
-  document.getElementById('rf2icon').innerHTML='<svg viewBox="0 0 14 14" style="width:14px;height:14px"><path d="M3 7l3 3 5-5" stroke="#059669" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.getElementById('rf2icon').innerHTML='<svg viewBox="0 0 14 14" style="width:14px;height:14px"><path d="M3 7l3 3 5-5" stroke="#04825b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   document.getElementById('rf2status').style.background='#d1fae5';
-  document.getElementById('rf2status').style.color='#059669';
+  document.getElementById('rf2status').style.color='#04825b';
   document.getElementById('rf2status').textContent='Done';
 
   // Sheet 3 running
@@ -406,16 +407,16 @@ async function scene6(){
   document.getElementById('rf3icon').style.animation='none';
   document.getElementById('rf3icon').style.background='#d1fae5';
   document.getElementById('rf3icon').style.border='none';
-  document.getElementById('rf3icon').innerHTML='<svg viewBox="0 0 14 14" style="width:14px;height:14px"><path d="M3 7l3 3 5-5" stroke="#059669" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.getElementById('rf3icon').innerHTML='<svg viewBox="0 0 14 14" style="width:14px;height:14px"><path d="M3 7l3 3 5-5" stroke="#04825b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   document.getElementById('rf3status').style.background='#d1fae5';
-  document.getElementById('rf3status').style.color='#059669';
+  document.getElementById('rf3status').style.color='#04825b';
   document.getElementById('rf3status').textContent='Done';
 
   // Update schedule item
   await wait(500);
   document.getElementById('schedItem1').classList.remove('running');
   document.getElementById('schedItem1').querySelector('.sched-next').textContent='Sample run: 7:04 AM CDT · Next eligible: approximately 8:00 AM';
-  document.getElementById('schedItem1').querySelector('.sched-next').style.color='#059669';
+  document.getElementById('schedItem1').querySelector('.sched-next').style.color='#04825b';
 }
 
 demoPlayer = new DemoPlayer({scenes:SCENES, actions:[scene1,scene2,scene3,scene4,scene5,scene6], reset:()=>{resetDemo();initGrid();}});

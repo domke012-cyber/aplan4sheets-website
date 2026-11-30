@@ -6,6 +6,7 @@
 <title>Formatted UX Pages — aPlan4Sheets Demo</title>
 <meta name="description" content="Watch the aPlan4Sheets Formatted UX Pages demo: browse Anaplan UX apps, categories, and pages, then export grid widgets to Google Sheets with their formatted layout.">
 <meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://aplan4sheets.com/demo/discovery.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Formatted UX Pages — aPlan4Sheets Demo">
@@ -26,7 +27,7 @@ html{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased
 .site-nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}
 .site-nav-links a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .2s}
 .site-nav-links a:hover{color:#fff}
-.site-nav .cta-btn{background:#0f9d58;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
+.site-nav .cta-btn{background:#0b8043;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
 .demo-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 24px;background:#f8f9fa;border-bottom:1px solid #e5e7eb}
 .demo-controls button{border:none;border-radius:6px;padding:6px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
 .ctrl-play{background:#0f9d58;color:#fff}.ctrl-play:hover{background:#0b8a4a}
@@ -59,7 +60,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 .sidebar-area.visible{opacity:1;transform:translateX(0)}
 .sidebar-inner{flex:1;overflow-y:auto;padding:8px}
 .connector-ui{
-  --ios-primary:#007AFF;--ios-success:#30D158;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:#fff;
+  --ios-primary:#0070ea;--ios-success:#30D158;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:#fff;
   --ios-border:rgba(60,60,67,0.25);--ios-border-light:rgba(60,60,67,0.15);--ios-separator:rgba(60,60,67,0.18);
   --ios-shadow-sm:0 2px 8px rgba(0,0,0,0.06);--ios-radius-sm:8px;--ios-radius-md:12px;
   --ios-ease:cubic-bezier(0.25,0.46,0.45,0.94);--ios-transition:all 0.2s cubic-bezier(0.25,0.46,0.45,0.94);
@@ -107,7 +108,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 .disc-search input{flex:1;border:none;background:transparent;font-size:13px;outline:none;font-family:inherit}
 .disc-search svg{width:14px;height:14px;color:#9ca3af;margin-right:6px}
 
-.type-cursor{border-right:2px solid #007AFF;animation:blink 1s step-end infinite}
+.type-cursor{border-right:2px solid #0070ea;animation:blink 1s step-end infinite}
 @keyframes blink{50%{border-color:transparent}}
 @keyframes slideDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes ios-spin{to{transform:rotate(360deg)}}
@@ -118,11 +119,11 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 .ai-chat-input-row{display:flex;align-items:center;gap:8px;padding:10px 0 0;border-top:1px solid #f3f4f6}
 .ai-badge{background:linear-gradient(135deg,#7c3aed,#2563eb);color:#fff;font-size:10px;font-weight:700;padding:2px 7px;border-radius:6px;white-space:nowrap;letter-spacing:.3px}
 .ai-input-wrap{flex:1;display:flex;align-items:center;background:#f9fafb;border:1.5px solid #e5e7eb;border-radius:20px;padding:6px 14px;transition:border-color .2s}
-.ai-input-wrap:focus-within{border-color:#007AFF}
+.ai-input-wrap:focus-within{border-color:#0070ea}
 .ai-input-field{flex:1;border:none;background:transparent;font-size:13px;outline:none;font-family:inherit;color:#1F2937;min-width:0}
-.ai-send-btn{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#007AFF,#5856D6);border:none;color:#fff;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,122,255,0.4)}
+.ai-send-btn{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#0070ea,#5856D6);border:none;color:#fff;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,122,255,0.4)}
 .msg-user{display:flex;justify-content:flex-end}
-.msg-user .bubble{background:linear-gradient(135deg,#007AFF,#5856D6);color:#fff;padding:8px 14px;border-radius:18px 18px 4px 18px;font-size:13px;max-width:75%;line-height:1.4}
+.msg-user .bubble{background:linear-gradient(135deg,#0070ea,#5856D6);color:#fff;padding:8px 14px;border-radius:18px 18px 4px 18px;font-size:13px;max-width:75%;line-height:1.4}
 .msg-ai{display:flex;justify-content:flex-start;gap:8px}
 .msg-ai .ai-avatar{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#2563eb);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;margin-top:2px}
 .msg-ai .bubble{background:#fff;border:1.5px solid #e5e7eb;color:#1F2937;padding:8px 14px;border-radius:4px 18px 18px 18px;font-size:13px;max-width:85%;line-height:1.6;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
@@ -184,7 +185,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 </div>
 <div class="global-progress"><div class="global-progress-fill" id="globalProgress"></div></div>
 
-<div class="browser-frame">
+<div class="browser-frame" role="main">
   <div class="sheets-toolbar"><div class="doc-icon">📊</div><div class="doc-name">FY26 Financial Planning</div></div>
   <div class="formula-bar"><div class="cell-ref" id="cellRef">A1</div><span class="fx">fx</span><span id="formulaText"></span></div>
   <div class="main-area">
@@ -329,7 +330,7 @@ async function scene1(){
       <div style="font-size:32px;margin-bottom:8px">📑</div>
       <div style="font-size:16px;font-weight:600;color:var(--ios-text-primary);margin-bottom:4px">Formatted UX Pages</div>
       <div style="font-size:12px;color:var(--ios-text-secondary);margin-bottom:16px">Browse the apps, categories, and pages in your active model's Anaplan UX. Export grid-page widgets to Sheets with their formatted layout intact.</div>
-      <div style="background:#f0fdf4;border-radius:8px;padding:8px;margin-bottom:12px;font-size:11px;color:#059669;font-weight:500">
+      <div style="background:#f0fdf4;border-radius:8px;padding:8px;margin-bottom:12px;font-size:11px;color:#04825b;font-weight:500">
         Model: Revenue & Headcount<br>FY26 Planning • Acme Corp
       </div>
       <button class="btn-primary" id="exploreBtn" style="background:linear-gradient(135deg,#00C7BE,#0891B2)">📑 Browse UX Pages</button>
@@ -380,7 +381,7 @@ async function scene2(){
     document.getElementById('crawlDetail').textContent=s.detail;
   }
   document.getElementById('crawlBar').classList.add('complete');
-  document.getElementById('crawlLabel').style.color='#059669';
+  document.getElementById('crawlLabel').style.color='#04825b';
 }
 
 // Scene 3: Tree of UX apps appears (reuses mod-tree-item visual vocab)
@@ -405,7 +406,7 @@ async function scene3(){
     <div id="moduleTree"></div>
   `;
   document.getElementById('discFooter').innerHTML=`
-    <span style="font-size:11px;color:#059669;font-weight:500">✓ Sample UX catalog loaded</span>
+    <span style="font-size:11px;color:#04825b;font-weight:500">✓ Sample UX catalog loaded</span>
     <button data-close-discovery style="padding:8px 16px;border:none;border-radius:8px;background:#e5e7eb;color:#374151;font-size:12px;font-weight:600;cursor:pointer">Close</button>
   `;
   document.getElementById('discSearchInput').addEventListener('input',()=>{demoPlayer.pause();filterDiscovery();});
@@ -475,9 +476,9 @@ async function scene5(){
       <p style="font-size:12px;color:#51657c;line-height:1.6">Shared page filters are linked automatically. One selection supplies the same context to both grids.</p>
       <div style="margin-top:12px;font-size:12px">Sheet Name: <strong>Avery Morgan — Budget Review</strong></div>
     </div>`;
-  document.getElementById('discFooter').innerHTML='<span style="font-size:12px;color:#51657c">8 selected rows · 8 financial columns + 1 comment column</span><span style="padding:9px 16px;border-radius:8px;background:#007aff;color:white;font-size:12px">Create Pivot</span>';
+  document.getElementById('discFooter').innerHTML='<span style="font-size:12px;color:#51657c">8 selected rows · 8 financial columns + 1 comment column</span><span style="padding:9px 16px;border-radius:8px;background:#0070ea;color:white;font-size:12px">Create Pivot</span>';
   await wait(3000);
-  document.getElementById('discFooter').innerHTML='<span style="font-size:12px;color:#059669">Sample sheet ready — shared page context retained</span>';
+  document.getElementById('discFooter').innerHTML='<span style="font-size:12px;color:#04825b">Sample sheet ready — shared page context retained</span>';
   await wait(700);
   document.getElementById('discOverlay').classList.remove('visible');
   const t=document.getElementById('gridTable');

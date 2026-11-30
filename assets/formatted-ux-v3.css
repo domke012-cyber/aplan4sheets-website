@@ -2,7 +2,7 @@
 
 /* v3: faithful connector chrome and dialog layout. The financial fixture stays
    in v2. Private reference captures are never shipped with this stylesheet. */
-:root { --fx-ios-blue:#007aff; --fx-selector-purple:#667eea; --fx-ui-border:#d1d5db; }
+:root { --fx-ios-blue:#0070ea; --fx-selector-purple:#667eea; --fx-ui-border:#d1d5db; }
 .fx-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 .fx-intro { padding-top:20px; padding-bottom:17px; }
 .fx-intro h1 { font-size:27px; }
@@ -25,7 +25,7 @@
 #fxOutput .fx-sheet-grid { flex:1; min-height:0; overflow:auto; border:0; }
 .fx-sheet-tabs { flex-shrink:0; border:0; border-top:1px solid #d6dde5; border-radius:0; min-height:38px; }
 .fx-sheet-tabs strong { color:#185abc; background:#e8f0fe; border:0; padding:10px 13px; }
-.fx-sheet-tabs small { margin-left:auto; color:#7b8591; font-size:9px; }
+.fx-sheet-tabs small { margin-left:auto; color:#6b737e; font-size:9px; }
 .fx-shell > .fx-status { padding:12px 18px; border-top:1px solid #e2e6ed; font-size:11px; }
 .fx-shell > .fx-parity { margin:0 18px 14px; }
 .fx-shell > .fx-compare { margin:0 18px 18px; }
@@ -50,11 +50,11 @@
 .fx-nav-preview > span:last-child { font-size:21px; color:#676767; line-height:1; }
 .fx-nav-icon { display:flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; background:#fff; box-shadow:0 2px 8px rgb(0 0 0 / 7%); font-size:16px; color:#111; }
 .fx-nav-preview.is-open { border:0; border-bottom:1px solid #d7d7df; border-radius:11px 11px 0 0; margin:0; box-shadow:none; }
-.fx-nav-preview.is-open > span:last-child { color:#007aff; }
+.fx-nav-preview.is-open > span:last-child { color:#0070ea; }
 .fx-ux-card { margin-bottom:6px; border:1px solid #d0d0d4; border-radius:11px; box-shadow:0 2px 5px rgb(0 0 0 / 8%); overflow:hidden; background:linear-gradient(135deg,#fff8f8,#fff9f3); }
 .fx-ux-card-body { padding:12px 9px 11px; }
 .fx-ux-card-body p { font-size:11px; line-height:1.55; color:#777; margin-bottom:12px; }
-.fx-connector-primary { width:100%; padding:9px 5px; border:0; border-radius:7px; background:#007aff; color:#fff; font-size:12px; font-weight:600; box-shadow:0 4px 10px rgb(0 122 255 / 15%); }
+.fx-connector-primary { width:100%; padding:9px 5px; border:0; border-radius:7px; background:#0070ea; color:#fff; font-size:12px; font-weight:600; box-shadow:0 4px 10px rgb(0 122 255 / 15%); }
 .fx-connector-primary:hover { background:#086dec; }
 .fx-connector-actions { display:flex; gap:8px; margin-top:8px; }
 .fx-connector-actions button, .fx-unavailable-action { display:flex; align-items:center; justify-content:center; flex:1; padding:7px; border:0; border-radius:6px; background:linear-gradient(135deg,#00c4bf,#009bbb); color:#fff; font-size:12px; font-weight:600; }
@@ -124,7 +124,7 @@
 /* Pivot: persistent left selector and independent right Rows / Columns / Pages. */
 .fx-pivot-dialog > .fx-dialog-head h2 { font-size:19px; }
 .fx-pivot-body { padding:12px 18px 18px; background:linear-gradient(135deg,#f4f6ff,#f8fafc); }
-.fx-view-banner { display:flex; align-items:center; gap:8px; margin-bottom:12px; padding:7px 12px; border-left:3px solid #007aff; border-radius:8px; background:#fff; box-shadow:0 1px 4px rgb(0 0 0 / 4%); }
+.fx-view-banner { display:flex; align-items:center; gap:8px; margin-bottom:12px; padding:7px 12px; border-left:3px solid #0070ea; border-radius:8px; background:#fff; box-shadow:0 1px 4px rgb(0 0 0 / 4%); }
 .fx-view-banner > span { font-size:10px; font-weight:600; letter-spacing:.5px; color:#6b7280; }
 .fx-view-banner strong { min-width:0; color:#1f2937; font-size:13px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .fx-dimension-manager { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:20px; height:460px; min-height:360px; align-items:stretch; padding:12px; border:1px solid #d3e3ff; border-radius:12px; background:#fff; }
@@ -144,10 +144,10 @@
 .fx-pivot-dialog .fx-level-controls button { flex-shrink:0; padding:2px 6px; border-radius:6px; font-size:9px; font-weight:500; background:#fff; box-shadow:none; white-space:nowrap; }
 .fx-level-controls [data-level-add] { color:#34c759; border-color:#34c759; }
 .fx-level-controls [data-level-remove] { color:#ff3b30; border-color:#ff3b30; }
-.fx-level-controls [data-level-only] { color:#007aff; border-color:#007aff; }
+.fx-level-controls [data-level-only] { color:#0070ea; border-color:#0070ea; }
 .fx-level-controls [data-level-add][aria-pressed='true'], .fx-level-controls [data-level-add].active { color:#fff; background:#34c759; }
 .fx-level-controls [data-level-remove][aria-pressed='true'], .fx-level-controls [data-level-remove].active { color:#fff; background:#ff3b30; }
-.fx-level-controls [data-level-only][aria-pressed='true'], .fx-level-controls [data-level-only].active { color:#fff; background:#007aff; }
+.fx-level-controls [data-level-only][aria-pressed='true'], .fx-level-controls [data-level-only].active { color:#fff; background:#0070ea; }
 .fx-pivot-dialog .fx-hierarchy { flex:1; min-height:90px; max-height:none; overflow-y:auto; overflow-x:hidden; padding:7px 2px; border-top:0; }
 .fx-pivot-dialog .fx-tree-line { min-height:23px; padding-top:2px; padding-bottom:2px; gap:5px; }
 .fx-pivot-dialog .fx-tree-line label { gap:5px; font-size:11px; line-height:1.3; color:#333; }
@@ -162,7 +162,7 @@
 #fxPickerTools { display:flex; gap:5px; }
 #fxPickerTools button { padding:5px 7px; border:0; border-radius:6px; background:#e9ecef; color:#495057; font-size:10px; font-weight:600; }
 .fx-secondary-module-banner { display:flex; align-items:center; flex-wrap:wrap; gap:6px; border:1px solid #efd8b6; border-radius:7px; padding:7px 9px; background:#fff9ef; margin-bottom:10px; color:#92400e; }
-.fx-context-action { display:flex; align-items:center; justify-content:center; gap:8px; margin:0 0 10px; padding:7px 9px; border:1px dashed #c7c7cc; border-radius:8px; color:#007aff; background:#fff; font-size:11px; }
+.fx-context-action { display:flex; align-items:center; justify-content:center; gap:8px; margin:0 0 10px; padding:7px 9px; border:1px dashed #c7c7cc; border-radius:8px; color:#0070ea; background:#fff; font-size:11px; }
 .fx-context-action small { font-size:8px; color:#9097a4; }
 .fx-context-action.formula { flex-shrink:0; margin:10px 0 0; border-color:#9b95dc; color:#7167c7; background:#f6f5ff; }
 .fx-secondary-module-banner > span { padding:1px 4px; border-radius:4px; background:#fde7c3; font-size:9px; font-weight:700; }
@@ -170,7 +170,7 @@
 .fx-secondary-module-banner small { font-size:9px; margin-left:auto; color:#a37b47; }
 .fx-zone { border:1px dashed rgb(209 213 219 / 80%); border-radius:14px; padding:10px; margin-bottom:10px; background:rgb(249 250 251 / 50%); }
 .fx-zone h3 { font-weight:600; font-size:12px; color:#4b5563; margin-bottom:6px; }
-.fx-dim { gap:6px; padding:5px 10px; margin:3px; border:1px solid #007aff; border-radius:14px; background:linear-gradient(135deg,rgb(0 122 255 / 8%),rgb(0 122 255 / 4%)); font-size:12px; color:#007aff; font-weight:500; box-shadow:0 1px 3px rgb(0 0 0 / 5%); }
+.fx-dim { gap:6px; padding:5px 10px; margin:3px; border:1px solid #0070ea; border-radius:14px; background:linear-gradient(135deg,rgb(0 122 255 / 8%),rgb(0 122 255 / 4%)); font-size:12px; color:#0070ea; font-weight:500; box-shadow:0 1px 3px rgb(0 0 0 / 5%); }
 .fx-dim small { background:#667eea; border-radius:10px; padding:1px 6px; font-size:11px; font-weight:600; color:#fff; white-space:nowrap; }
 .fx-selection-badge { padding:1px 6px; border-radius:10px; font-size:11px; font-weight:600; background:#28a745; color:#fff; }
 .fx-selection-badge.partial { background:#ffc107; color:#333; }
@@ -182,10 +182,10 @@
 .fx-dim.secondary-module.locked { opacity:.5; pointer-events:none; }
 .fx-module-tag { border-radius:4px; padding:1px 4px; background:rgb(245 158 11 / 20%); color:#92400e; font-size:9px; font-weight:700; }
 .fx-combination-control { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin:10px 5px 4px; padding:9px 11px; border:1px solid rgb(59 130 246 / 25%); border-radius:10px; background:rgb(59 130 246 / 6%); color:#263447; font-size:11px; }
-.fx-combination-control > div:first-child span { display:block; color:#64748b; }
+.fx-combination-control > div:first-child span { display:block; color:#627188; }
 .fx-combination-control > div:last-child { display:flex; gap:6px; }
 .fx-control-preview { padding:4px 7px; border-radius:9px; background:#fff; color:#374151; box-shadow:0 2px 8px rgb(0 0 0 / 5%); }
-.fx-pivot-dialog .fx-link-proof { padding:6px 2px 0; margin:0; background:none; border:0; color:#64748b; font-size:10px; }
+.fx-pivot-dialog .fx-link-proof { padding:6px 2px 0; margin:0; background:none; border:0; color:#627188; font-size:10px; }
 .fx-pivot-scope-note { color:#7b8593; font-size:9px; line-height:1.5; padding:0 5px; }
 
 /* Real save options; these are separate from the imported source styling. */
@@ -221,8 +221,8 @@
 .fx-progress > strong { display:block; font-size:13px; color:#34445b; }
 .fx-progress > span { display:block; color:#6b7280; font-size:11px; margin:4px 0 8px; }
 .fx-progress-track { background:#e6edf8; border-radius:20px; height:6px; overflow:hidden; }
-.fx-progress-track > span { display:block; width:0; height:100%; background:linear-gradient(135deg,#5e5ce6,#007aff); transition:width .2s; }
-.fx-progress small { display:block; margin-top:6px; color:#64748b; font-size:10px; }
+.fx-progress-track > span { display:block; width:0; height:100%; background:linear-gradient(135deg,#5e5ce6,#0070ea); transition:width .2s; }
+.fx-progress small { display:block; margin-top:6px; color:#627188; font-size:10px; }
 .fx-pivot-footer { flex-shrink:0; display:flex; align-items:center; flex-wrap:wrap; gap:10px; padding:12px 21px 15px; border-top:1px solid #e2e7ee; background:#fff; }
 .fx-pivot-footer > span { flex:1; color:#216348; font-size:12px; line-height:1.4; }
 .fx-pivot-footer .fx-btn { min-height:40px; padding:9px 18px; border-radius:10px; font-size:13px; }

@@ -6,6 +6,7 @@
 <title>Pivot Views — aPlan4Sheets Demo</title>
 <meta name="description" content="Watch the aPlan4Sheets pivot demo: build custom Anaplan pivot views in Google Sheets with rows, columns, page selectors, and filtered modules.">
 <meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://aplan4sheets.com/demo/pivot.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pivot Views — aPlan4Sheets Demo">
@@ -26,7 +27,7 @@ html{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased
 .site-nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}
 .site-nav-links a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .2s}
 .site-nav-links a:hover{color:#fff}
-.site-nav .cta-btn{background:#0f9d58;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
+.site-nav .cta-btn{background:#0b8043;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
 .demo-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 24px;background:#f8f9fa;border-bottom:1px solid #e5e7eb}
 .demo-controls button{border:none;border-radius:6px;padding:6px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
 .ctrl-play{background:#0f9d58;color:#fff}.ctrl-play:hover{background:#0b8a4a}
@@ -71,13 +72,13 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 
 /* Connector UI */
 .connector-ui{
-  --ios-primary:#007AFF;--ios-success:#30D158;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:rgba(255,255,255,1);
+  --ios-primary:#0070ea;--ios-success:#30D158;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:rgba(255,255,255,1);
   --ios-border:rgba(60,60,67,0.25);--ios-border-light:rgba(60,60,67,0.15);--ios-separator:rgba(60,60,67,0.18);
   --ios-shadow-sm:0 2px 8px rgba(0,0,0,0.06);--ios-radius-xs:6px;--ios-radius-sm:8px;--ios-radius-md:12px;
   --ios-ease:cubic-bezier(0.25,0.46,0.45,0.94);--ios-transition:all 0.2s cubic-bezier(0.25,0.46,0.45,0.94);
   --ios-glass:rgba(255,255,255,0.78);--ios-glass-thick:rgba(248,248,248,0.92);--ios-bg-primary:#FFFFFF;
   --ios-surface:rgba(255,255,255,0.85);--ios-surface-elevated:rgba(255,255,255,0.95);
-  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#007AFF);
+  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#0070ea);
   font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif;font-size:14px;color:var(--ios-text-primary);-webkit-font-smoothing:antialiased;
   background:linear-gradient(135deg,#E8F4FD 0%,#FFF4E6 25%,#F3E7FF 50%,#E6F7FF 75%,#FFF0F5 100%);background-size:400% 400%;animation:meshGradient 15s ease infinite;line-height:1.4;
 }
@@ -115,9 +116,9 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 .pivot-modal{width:920px;max-width:90vw;height:620px;max-height:80vh;background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,0.3);overflow:hidden;display:flex;flex-direction:column;transform:scale(0.95);transition:transform .3s cubic-bezier(.68,-.55,.265,1.55)}
 .pivot-overlay.visible .pivot-modal{transform:scale(1)}
 .pivot-modal-content{flex:1;overflow-y:auto;padding:16px;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif;font-size:14px;color:#1F2937;
-  --ios-blue:#007AFF;--ios-gray-400:#9CA3AF;--ios-gray-500:#6B7280;--ios-gray-600:#4B5563;--ios-gray-800:#1F2937;--ios-gray-200:#E5E7EB;--ios-gray-300:#D1D5DB;
+  --ios-blue:#0070ea;--ios-gray-400:#9CA3AF;--ios-gray-500:#6B7280;--ios-gray-600:#4B5563;--ios-gray-800:#1F2937;--ios-gray-200:#E5E7EB;--ios-gray-300:#D1D5DB;
   --ios-ease:cubic-bezier(0.25,0.46,0.45,0.94);--spring-smooth:cubic-bezier(0.175,0.885,0.32,1.275);--ios-transition:all 0.3s cubic-bezier(0.175,0.885,0.32,1.275);--radius-lg:14px;
-  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#007AFF);--ios-green-gradient:linear-gradient(135deg,#30D158,#34C759);
+  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#0070ea);--ios-green-gradient:linear-gradient(135deg,#30D158,#34C759);
 }
 .pivot-modal-content .view-banner{margin-bottom:10px;padding:6px 12px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.95);border-radius:8px;border-left:3px solid var(--ios-blue);box-shadow:0 1px 4px rgba(0,0,0,0.04)}
 .pivot-modal-content .view-banner-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--ios-gray-500)}
@@ -145,8 +146,8 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 /* Item selector checkboxes */
 .item-check{display:flex;align-items:center;gap:8px;padding:4px 8px;border-radius:6px;font-size:12px;cursor:pointer;transition:background .15s}
 .item-check:hover{background:rgba(0,0,0,0.03)}
-.item-check input{width:16px;height:16px;accent-color:#007AFF}
-.item-check.checked{color:#007AFF;font-weight:600}
+.item-check input{width:16px;height:16px;accent-color:#0070ea}
+.item-check.checked{color:#0070ea;font-weight:600}
 
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 @keyframes ios-spin{to{transform:rotate(360deg)}}
@@ -196,7 +197,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 </div>
 <div class="global-progress"><div class="global-progress-fill" id="globalProgress"></div></div>
 
-<div class="browser-frame">
+<div class="browser-frame" role="main">
   <div class="sheets-toolbar"><div class="doc-icon">📊</div><div class="doc-name">FY26 Financial Planning</div></div>
   <div class="formula-bar"><div class="cell-ref" id="cellRef">A1</div><span class="fx">fx</span><span id="formulaText"></span></div>
   <div class="main-area">
@@ -444,7 +445,7 @@ async function scene7(){
   await wait(600);
   document.getElementById('pivotBar').classList.add('complete');
   document.getElementById('pivotStatusText').textContent='✓ Pivot complete!';
-  document.getElementById('pivotStatusText').style.color='#059669';
+  document.getElementById('pivotStatusText').style.color='#04825b';
   await wait(1000);
   document.getElementById('pivotOverlay').classList.remove('visible');
 

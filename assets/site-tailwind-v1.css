@@ -16,8 +16,8 @@
 @theme {
   --color-navy: #1a2744;
   --color-navy-light: #243352;
-  --color-sheets-green: #0f9d58;
-  --color-sheets-green-dark: #0b8043;
+  --color-sheets-green: #0b8043;
+  --color-sheets-green-dark: #096b38;
   --color-green-light: #e8f5e9;
   --color-text-dark: #1a1a2e;
   --color-text-muted: #6b7280;
@@ -27,6 +27,10 @@
 @utility bg-gradient-to-br {
   --tw-gradient-position: to bottom right in srgb;
   background-image: linear-gradient(var(--tw-gradient-stops));
+}
+/* Inline links in running text are underlined so they do not rely on colour alone (WCAG 1.4.1). */
+@layer base {
+  .prose p a, .prose li a { text-decoration-line: underline; text-underline-offset: 2px; }
 }
 @theme {
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / .05);

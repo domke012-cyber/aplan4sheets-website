@@ -37,7 +37,7 @@
 .fx-voice-tools button, .fx-voice-tools summary { font:inherit; cursor:pointer; }
 .fx-voice-tools button { padding:5px 9px; border:1px solid #d5dfef; border-radius:6px; color:#38516f; background:#fff; }
 .fx-voice-tools [data-voice-toggle][aria-pressed='true'] { color:#174d98; border-color:#bfd1ee; background:#eef4ff; }
-.fx-voice-tools small { color:#64748b; font-size:10px; }
+.fx-voice-tools small { color:#627188; font-size:10px; }
 .fx-voice-tools details { flex-basis:100%; color:#435570; }
 .fx-voice-tools details p { padding-top:5px; line-height:1.5; }
 .fx-app-dialog > .fx-voice-tools { flex-shrink:0; padding:5px 22px 9px; }

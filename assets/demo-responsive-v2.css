@@ -202,3 +202,6 @@ body .chat-wrap {
     flex-wrap: wrap;
   }
 }
+
+/* Status text contrast (WCAG AA) on the light control bar. */
+.demo-controls .demo-status { color: #4b5768; }

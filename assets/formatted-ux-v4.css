@@ -128,19 +128,19 @@
 }
 .fx-chip-move:hover, .fx-chip-move[aria-expanded='true'] {
   background:#e1edff;
-  border-color:#007aff;
+  border-color:#0070ea;
   color:#0059ba;
 }
 .fx-chip-move:focus-visible, .fx-chip-move-menu :is(button, select):focus-visible,
 .fx-reset-layout:focus-visible {
-  outline:2px solid #007aff;
+  outline:2px solid #0070ea;
   outline-offset:2px;
 }
 .fx-chip-list > .fx-dim { margin:0; }
 .fx-chip-wrap.is-dragging { opacity:.4; }
 [data-axis-zone] { transition:border-color .12s, background-color .12s; }
 [data-axis-zone].is-drag-over {
-  border-color:#007aff;
+  border-color:#0070ea;
   border-style:solid;
   background:#eef5ff;
   outline:2px solid rgb(0 122 255 / 16%);

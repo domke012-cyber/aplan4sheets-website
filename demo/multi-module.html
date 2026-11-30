@@ -6,6 +6,7 @@
 <title>Multi-Module Pivots — aPlan4Sheets Demo</title>
 <meta name="description" content="Watch the aPlan4Sheets multi-module pivot demo: combine compatible Anaplan modules side by side in a single Google Sheet.">
 <meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://aplan4sheets.com/demo/multi-module.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Multi-Module Pivots — aPlan4Sheets Demo">
@@ -26,7 +27,7 @@ html{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased
 .site-nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}
 .site-nav-links a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .2s}
 .site-nav-links a:hover{color:#fff}
-.site-nav .cta-btn{background:#0f9d58;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
+.site-nav .cta-btn{background:#0b8043;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
 .demo-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 24px;background:#f8f9fa;border-bottom:1px solid #e5e7eb}
 .demo-controls button{border:none;border-radius:6px;padding:6px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
 .ctrl-play{background:#0f9d58;color:#fff}.ctrl-play:hover{background:#0b8a4a}
@@ -68,7 +69,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 #pickerContent .compat-module:not(.selected):hover{border-color:#e5e7eb;background:#f9fafb}
 .demo-controls{position:relative;z-index:1001}
 .connector-ui{
-  --ios-primary:#007AFF;--ios-success:#30D158;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:#fff;
+  --ios-primary:#0070ea;--ios-success:#30D158;--ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:#fff;
   --ios-border:rgba(60,60,67,0.25);--ios-border-light:rgba(60,60,67,0.15);--ios-separator:rgba(60,60,67,0.18);
   --ios-shadow-sm:0 2px 8px rgba(0,0,0,0.06);--ios-radius-sm:8px;--ios-radius-md:12px;
   --ios-ease:cubic-bezier(0.25,0.46,0.45,0.94);--ios-transition:all 0.2s cubic-bezier(0.25,0.46,0.45,0.94);
@@ -88,11 +89,11 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 .module-picker h3{font-size:17px;font-weight:600;margin-bottom:4px;color:#1F2937}
 .module-picker .subtitle{font-size:12px;color:#6B7280;margin-bottom:16px}
 .compat-module{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;margin-bottom:4px;background:#f9fafb;border:1px solid #e5e7eb;cursor:pointer;transition:all .2s}
-.compat-module:hover{border-color:#007AFF;background:#eff6ff}
-.compat-module.selected{border-color:#007AFF;background:rgba(0,122,255,0.08);box-shadow:0 0 0 2px rgba(0,122,255,0.2)}
+.compat-module:hover{border-color:#0070ea;background:#eff6ff}
+.compat-module.selected{border-color:#0070ea;background:rgba(0,122,255,0.08);box-shadow:0 0 0 2px rgba(0,122,255,0.2)}
 .compat-module .mod-name{font-size:13px;font-weight:500;color:#374151;flex:1}
 .compat-module .mod-dims{font-size:10px;color:#9ca3af}
-.compat-badge{font-size:9px;font-weight:600;background:#d1fae5;color:#059669;padding:2px 6px;border-radius:8px;text-transform:uppercase}
+.compat-badge{font-size:9px;font-weight:600;background:#d1fae5;color:#04825b;padding:2px 6px;border-radius:8px;text-transform:uppercase}
 
 /* Progress overlay */
 .progress-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.4);z-index:1000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
@@ -100,13 +101,13 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 .progress-modal{width:480px;max-width:90vw;background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,0.25);padding:24px;transform:scale(0.95);transition:transform .3s cubic-bezier(.68,-.55,.265,1.55);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif}
 .progress-overlay.visible .progress-modal{transform:scale(1)}
 .prog-bar-wrap{width:100%;height:6px;background:rgba(142,142,147,0.2);border-radius:100px;overflow:hidden;margin:8px 0}
-.prog-bar{height:100%;background:linear-gradient(135deg,#5E5CE6,#007AFF);border-radius:100px;width:0%;transition:width .5s ease}
+.prog-bar{height:100%;background:linear-gradient(135deg,#5E5CE6,#0070ea);border-radius:100px;width:0%;transition:width .5s ease}
 .prog-bar.complete{background:linear-gradient(135deg,#30D158,#34C759)}
 
 .item-check{display:flex;align-items:center;gap:8px;padding:4px 8px;border-radius:6px;font-size:12px;cursor:pointer;transition:background .15s}
 .item-check:hover{background:rgba(0,0,0,0.03)}
-.item-check input{width:16px;height:16px;accent-color:#007AFF}
-.item-check.checked{color:#007AFF;font-weight:600}
+.item-check input{width:16px;height:16px;accent-color:#0070ea}
+.item-check.checked{color:#0070ea;font-weight:600}
 
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 @keyframes slideDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
@@ -135,7 +136,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 </div>
 <div class="global-progress"><div class="global-progress-fill" id="globalProgress"></div></div>
 
-<div class="browser-frame">
+<div class="browser-frame" role="main">
   <div class="sheets-toolbar"><div class="doc-icon">📊</div><div class="doc-name">FY26 Headcount Planning</div></div>
   <div class="formula-bar"><div class="cell-ref" id="cellRef">A1</div><span class="fx">fx</span><span id="formulaText"></span></div>
   <div class="main-area">
@@ -260,7 +261,7 @@ async function scene2(){
   document.getElementById('pickerOverlay').classList.add('visible');
   await wait(800);
   // Show loading
-  document.getElementById('compatList').innerHTML='<div style="text-align:center;padding:24px;color:#9ca3af"><div style="width:24px;height:24px;border:3px solid #e5e7eb;border-top-color:#007AFF;border-radius:50%;animation:ios-spin .8s linear infinite;margin:0 auto 12px"></div>Finding compatible modules...</div>';
+  document.getElementById('compatList').innerHTML='<div style="text-align:center;padding:24px;color:#9ca3af"><div style="width:24px;height:24px;border:3px solid #e5e7eb;border-top-color:#0070ea;border-radius:50%;animation:ios-spin .8s linear infinite;margin:0 auto 12px"></div>Finding compatible modules...</div>';
 }
 
 // Scene 3: Show 7 compatible modules
@@ -304,8 +305,8 @@ async function scene4(){
     </div>
     <div style="background:rgba(0,122,255,0.05);padding:12px;border-radius:12px;margin-bottom:8px;border:1px solid rgba(0,122,255,0.2)">
       <div style="display:flex;align-items:center;gap:6px;margin-bottom:8px">
-        <div style="width:8px;height:8px;background:#007AFF;border-radius:50%"></div>
-        <span style="font-size:13px;font-weight:600;color:#007AFF">Secondary: HC Number Version Comp</span>
+        <div style="width:8px;height:8px;background:#0070ea;border-radius:50%"></div>
+        <span style="font-size:13px;font-weight:600;color:#0070ea">Secondary: HC Number Version Comp</span>
       </div>
       <div style="font-size:11px;color:var(--ios-text-secondary);margin-bottom:8px">Dimensions: Executive Owner, Line Items, Versions, Time</div>
       <div style="font-size:11px;color:#51657c;margin-bottom:8px">Shared page filters linked automatically<br><span class="preview-linked-chip">⚭ 2 Time · Sep 26</span><span class="preview-linked-chip">⚭ 2 Versions · FY26 Open Forecast</span></div>
@@ -371,7 +372,7 @@ async function scene6(){
   await wait(800);
   document.getElementById('progBar').classList.add('complete');
   document.getElementById('progLabel').textContent='✓ Combined pivot complete!';
-  document.getElementById('progLabel').style.color='#059669';
+  document.getElementById('progLabel').style.color='#04825b';
   await wait(1000);
   document.getElementById('progOverlay').classList.remove('visible');
 }
