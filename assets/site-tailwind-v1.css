@@ -9,6 +9,15 @@
 @source "../privacy.html";
 @source "../terms.html";
 @source "../blog/*.html";
+/* Arial (or its metric twin Liberation Sans) scaled to Inter's metrics, so text does not reflow when the Inter web font arrives. */
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.48%;
+  line-gap-override: 0%;
+}
 /* Keep the Tailwind v3 default border colour that the guide, policy and blog pages were authored against. */
 @layer base {
   *, ::after, ::before, ::backdrop, ::file-selector-button { border-color: var(--color-gray-200, currentcolor); }
@@ -21,7 +30,7 @@
   --color-green-light: #e8f5e9;
   --color-text-dark: #1a1a2e;
   --color-text-muted: #6b7280;
-  --font-sans: Inter, system-ui, sans-serif;
+  --font-sans: Inter, "Inter Fallback", system-ui, sans-serif;
 }
 /* Preserve the existing v3 gradient direction classes and soft shadows. */
 @utility bg-gradient-to-br {
