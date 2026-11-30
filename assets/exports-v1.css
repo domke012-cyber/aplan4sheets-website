@@ -34,7 +34,7 @@
 .exports-demo .ex-sheets-symbol { font-size:32px; line-height:1; color:#188858; }
 .exports-demo .ex-sheet-header strong { font-size:14px; font-weight:600; }
 .exports-demo .ex-sheet-header p { margin:8px 0 0; color:#697583; font-size:9px; }
-.exports-demo .ex-demo-tag { margin-left:auto; font-size:9px; color:#6c8094; letter-spacing:1px; }
+.exports-demo .ex-demo-tag { margin-left:auto; font-size:9px; color:#617385; letter-spacing:1px; }
 .exports-demo .ex-workspace { display:grid; grid-template-columns:minmax(0,1fr) 250px; min-height:430px; }
 .exports-demo .ex-sheet-area { display:flex; flex-direction:column; min-width:0; background:#fff; }
 .exports-demo .ex-empty-sheet { flex:1; background:repeating-linear-gradient(0deg,transparent,transparent 25px,#e5e9ed 25px,#e5e9ed 26px),repeating-linear-gradient(90deg,transparent,transparent 100px,#e5e9ed 100px,#e5e9ed 101px); }
@@ -52,7 +52,7 @@
 .exports-demo .ex-search { display:block; width:100%; min-width:0; padding:8px; border:1px solid #cbd9e6; border-radius:4px; font:inherit; font-size:11px; background:#f7fafc; color:#29496c; opacity:1; -webkit-text-fill-color:#29496c; box-sizing:border-box; }
 .exports-demo .ex-export-option { display:flex; align-items:center; gap:7px; padding:15px 0 7px; font-size:11px; }
 .exports-demo .ex-export-option input { width:13px; height:13px; accent-color:#155bd0; }
-.exports-demo .ex-selection-count { font-size:9px; color:#7890a5; margin:6px 0 13px; }
+.exports-demo .ex-selection-count { font-size:9px; color:#637788; margin:6px 0 13px; }
 .exports-demo .ex-mock-button { display:inline-block; padding:9px 12px; border:1px solid #c5d3e2; border-radius:5px; background:#fff; color:#264465; font:inherit; font-size:10px; line-height:1.4; cursor:default; opacity:1; }
 .exports-demo .ex-mock-button.ex-primary { background:#176ac1; color:#fff; border-color:#176ac1; }
 .exports-demo .ex-sidebar .ex-mock-button { width:100%; }
@@ -64,7 +64,7 @@
 .exports-demo .ex-view + .ex-mock-button { margin-top:16px; }
 .exports-demo .ex-sheet-tabs { margin-top:auto; border-top:1px solid #dce4ed; display:flex; flex-wrap:wrap; background:#f5f8f9; padding:0 10px; gap:8px; }
 .exports-demo .ex-sheet-tabs span { font-size:10px; padding:12px 9px; border-bottom:3px solid transparent; color:#6c8295; }
-.exports-demo .ex-sheet-tabs .ex-active { color:#138553; border-color:#138553; background:#e8f5ed; }
+.exports-demo .ex-sheet-tabs .ex-active { color:#117d4e; border-color:#117d4e; background:#e8f5ed; }
 .exports-demo .ex-confirm { margin:20px; border:1px solid #c9d9e8; border-radius:9px; padding:22px; box-shadow:0 10px 25px #183d6510; background:#fff; }
 .exports-demo .ex-confirm-title { display:flex; gap:10px; align-items:center; }
 .exports-demo .ex-confirm-title span { display:grid; place-items:center; width:24px; height:24px; background:#fff0cf; color:#8c6416; border-radius:50%; font-weight:700; }

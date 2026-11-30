@@ -6,6 +6,7 @@
 <title>Getting Connected — aPlan4Sheets Demo</title>
 <meta name="description" content="Watch the aPlan4Sheets setup demo: install the Google Sheets add-on, open the sidebar, sign in to Anaplan, and select a workspace and model.">
 <meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://aplan4sheets.com/demo/setup.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Getting Connected — aPlan4Sheets Demo">
@@ -26,7 +27,7 @@ html{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased
 .site-nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}
 .site-nav-links a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .2s}
 .site-nav-links a:hover{color:#fff}
-.site-nav .cta-btn{background:#0f9d58;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
+.site-nav .cta-btn{background:#0b8043;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
 .demo-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 24px;background:#f8f9fa;border-bottom:1px solid #e5e7eb}
 .demo-controls button{border:none;border-radius:6px;padding:6px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
 .ctrl-play{background:#0f9d58;color:#fff}.ctrl-play:hover{background:#0b8a4a}
@@ -77,7 +78,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 
 /* Connector UI */
 .connector-ui{
-  --ios-primary:#007AFF;--ios-success:#30D158;--ios-warning:#FF9F0A;--ios-danger:#FF453A;
+  --ios-primary:#0070ea;--ios-success:#30D158;--ios-warning:#FF9F0A;--ios-danger:#FF453A;
   --ios-bg-primary:#FFFFFF;--ios-surface:rgba(255,255,255,0.85);--ios-surface-elevated:rgba(255,255,255,0.95);
   --ios-glass:rgba(255,255,255,0.78);--ios-glass-thick:rgba(248,248,248,0.92);
   --ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:rgba(255,255,255,1);
@@ -85,7 +86,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
   --ios-shadow-sm:0 2px 8px rgba(0,0,0,0.06);--ios-shadow-md:0 4px 20px rgba(0,0,0,0.10);
   --ios-radius-xs:6px;--ios-radius-sm:8px;--ios-radius-md:12px;--ios-radius-pill:100px;
   --ios-ease:cubic-bezier(0.25,0.46,0.45,0.94);--ios-transition:all 0.2s cubic-bezier(0.25,0.46,0.45,0.94);
-  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#007AFF);
+  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#0070ea);
   font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif;font-size:14px;color:var(--ios-text-primary);-webkit-font-smoothing:antialiased;
   background:linear-gradient(135deg,#E8F4FD 0%,#FFF4E6 25%,#F3E7FF 50%,#E6F7FF 75%,#FFF0F5 100%);background-size:400% 400%;animation:meshGradient 15s ease infinite;line-height:1.4;
 }
@@ -107,7 +108,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 .connector-ui .ios-toggle-option-badge{font-size:10px;font-weight:600;color:var(--ios-success);text-transform:uppercase;letter-spacing:.5px;margin-right:12px}
 .connector-ui .ios-toggle-option-check{width:20px;height:20px;color:var(--ios-primary);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .connector-ui .ios-toggle-option.selected{background:rgba(0,122,255,0.05)}
-.connector-ui .ios-login-button{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;min-width:200px;min-height:44px;font-family:inherit;font-size:15px;font-weight:600;letter-spacing:-.2px;color:white;background:linear-gradient(135deg,#007AFF 0%,#5E5CE6 100%);border:none;border-radius:12px;margin:8px auto 20px auto;cursor:pointer;overflow:hidden;transition:all .3s var(--ios-ease);box-shadow:0 4px 15px rgba(0,122,255,0.3),inset 0 1px 0 rgba(255,255,255,0.2)}
+.connector-ui .ios-login-button{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;min-width:200px;min-height:44px;font-family:inherit;font-size:15px;font-weight:600;letter-spacing:-.2px;color:white;background:linear-gradient(135deg,#0070ea 0%,#5E5CE6 100%);border:none;border-radius:12px;margin:8px auto 20px auto;cursor:pointer;overflow:hidden;transition:all .3s var(--ios-ease);box-shadow:0 4px 15px rgba(0,122,255,0.3),inset 0 1px 0 rgba(255,255,255,0.2)}
 .connector-ui .ios-login-button.loading{pointer-events:none;animation:subtle-pulse 2s cubic-bezier(.4,0,.6,1) infinite}
 @keyframes subtle-pulse{0%,100%{opacity:1}50%{opacity:.85}}
 .connector-ui .ios-login-spinner{display:inline-block;width:14px;height:14px;border:2px solid transparent;border-top-color:white;border-radius:50%;animation:ios-spin .8s linear infinite}
@@ -134,7 +135,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 @keyframes blink{50%{border-color:transparent}}
 
 /* Success badge */
-.success-badge{display:inline-flex;align-items:center;gap:6px;background:#d1fae5;color:#059669;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600;animation:slideDown .4s var(--ios-ease)}
+.success-badge{display:inline-flex;align-items:center;gap:6px;background:#d1fae5;color:#04825b;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600;animation:slideDown .4s var(--ios-ease)}
 </style>
 <link rel="stylesheet" href="../assets/demo-responsive-v2.css">
 <link rel="stylesheet" href="../assets/demo-realism-v3.css">
@@ -185,7 +186,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 
 <div class="global-progress"><div class="global-progress-fill" id="globalProgress"></div></div>
 
-<div class="browser-frame">
+<div class="browser-frame" role="main">
   <div class="sheets-toolbar">
     <div class="doc-icon">📊</div>
     <div class="doc-name">FY26 Financial Planning — aPlan4Sheets</div>
@@ -365,7 +366,7 @@ async function scene4(){
   document.getElementById('configSection').innerHTML=`
     <hr>
     <div style="text-align:center;margin:12px 0">
-      <button class="btn-primary" id="addModelBtn" style="width:auto;padding:10px 24px;background:linear-gradient(135deg,#5E5CE6,#007AFF)">+ Add Model</button>
+      <button class="btn-primary" id="addModelBtn" style="width:auto;padding:10px 24px;background:linear-gradient(135deg,#5E5CE6,#0070ea)">+ Add Model</button>
     </div>
   `;
 }
@@ -457,7 +458,7 @@ async function scene5(){
   document.getElementById('saveModelPreview').textContent='Saving...';
   document.getElementById('modelStatus').textContent='Saving...';
   await wait(1000);
-  document.getElementById('modelStatus').innerHTML='<span style="color:#059669;font-weight:600">✓ Model saved</span>';
+  document.getElementById('modelStatus').innerHTML='<span style="color:#04825b;font-weight:600">✓ Model saved</span>';
   document.getElementById('saveModelPreview').textContent='Saved';
   const ss=document.getElementById('saveStatus');
   ss.style.display='block';

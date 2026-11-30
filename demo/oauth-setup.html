@@ -6,6 +6,7 @@
 <title>OAuth Setup — aPlan4Sheets Demo</title>
 <meta name="description" content="Step-by-step walkthrough of the OAuth setup process for aPlan4Sheets. See how IT administrators and end users configure Anaplan OAuth credentials.">
 <meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://aplan4sheets.com/demo/oauth-setup.html">
 <meta property="og:title" content="OAuth Setup — aPlan4Sheets Demo">
 <meta property="og:description" content="Step-by-step walkthrough of the OAuth setup process for aPlan4Sheets. See how IT administrators and end users configure Anaplan OAuth credentials.">
@@ -26,7 +27,7 @@ html{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased
 .site-nav-links{display:flex;gap:24px;font-size:14px;font-weight:500}
 .site-nav-links a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .2s}
 .site-nav-links a:hover{color:#fff}
-.site-nav .cta-btn{background:#0f9d58;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
+.site-nav .cta-btn{background:#0b8043;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:600;cursor:pointer}
 .demo-controls{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 24px;background:#f8f9fa;border-bottom:1px solid #e5e7eb}
 .demo-controls button{border:none;border-radius:6px;padding:6px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s}
 .ctrl-play{background:#0f9d58;color:#fff}.ctrl-play:hover{background:#0b8a4a}
@@ -78,7 +79,7 @@ fieldset.sidebar-inner{border:0;margin:0;min-width:0;min-height:0}
 
 /* Connector UI */
 .connector-ui{
-  --ios-primary:#007AFF;--ios-success:#30D158;--ios-warning:#FF9F0A;--ios-danger:#FF453A;
+  --ios-primary:#0070ea;--ios-success:#30D158;--ios-warning:#FF9F0A;--ios-danger:#FF453A;
   --ios-bg-primary:#FFFFFF;--ios-surface:rgba(255,255,255,0.85);--ios-surface-elevated:rgba(255,255,255,0.95);
   --ios-glass:rgba(255,255,255,0.78);--ios-glass-thick:rgba(248,248,248,0.92);
   --ios-text-primary:rgba(0,0,0,1);--ios-text-secondary:rgba(60,60,67,0.85);--ios-text-tertiary:rgba(60,60,67,0.6);--ios-text-inverse:rgba(255,255,255,1);
@@ -86,7 +87,7 @@ fieldset.sidebar-inner{border:0;margin:0;min-width:0;min-height:0}
   --ios-shadow-sm:0 2px 8px rgba(0,0,0,0.06);--ios-shadow-md:0 4px 20px rgba(0,0,0,0.10);
   --ios-radius-xs:6px;--ios-radius-sm:8px;--ios-radius-md:12px;--ios-radius-pill:100px;
   --ios-ease:cubic-bezier(0.25,0.46,0.45,0.94);--ios-transition:all 0.2s cubic-bezier(0.25,0.46,0.45,0.94);
-  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#007AFF);
+  --ios-blue-gradient:linear-gradient(135deg,#5E5CE6,#0070ea);
   font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif;font-size:14px;color:var(--ios-text-primary);-webkit-font-smoothing:antialiased;
   background:linear-gradient(135deg,#E8F4FD 0%,#FFF4E6 25%,#F3E7FF 50%,#E6F7FF 75%,#FFF0F5 100%);background-size:400% 400%;animation:meshGradient 15s ease infinite;line-height:1.4;
 }
@@ -108,7 +109,7 @@ fieldset.sidebar-inner{border:0;margin:0;min-width:0;min-height:0}
 .connector-ui .ios-toggle-option-badge{font-size:10px;font-weight:600;color:var(--ios-success);text-transform:uppercase;letter-spacing:.5px;margin-right:12px}
 .connector-ui .ios-toggle-option-check{width:20px;height:20px;color:var(--ios-primary);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .connector-ui .ios-toggle-option.selected{background:rgba(0,122,255,0.05)}
-.connector-ui .ios-login-button{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;min-width:200px;min-height:44px;font-family:inherit;font-size:15px;font-weight:600;letter-spacing:-.2px;color:white;background:linear-gradient(135deg,#007AFF 0%,#5E5CE6 100%);border:none;border-radius:12px;margin:8px auto 20px auto;cursor:pointer;overflow:hidden;transition:all .3s var(--ios-ease);box-shadow:0 4px 15px rgba(0,122,255,0.3),inset 0 1px 0 rgba(255,255,255,0.2)}
+.connector-ui .ios-login-button{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;min-width:200px;min-height:44px;font-family:inherit;font-size:15px;font-weight:600;letter-spacing:-.2px;color:white;background:linear-gradient(135deg,#0070ea 0%,#5E5CE6 100%);border:none;border-radius:12px;margin:8px auto 20px auto;cursor:pointer;overflow:hidden;transition:all .3s var(--ios-ease);box-shadow:0 4px 15px rgba(0,122,255,0.3),inset 0 1px 0 rgba(255,255,255,0.2)}
 .connector-ui .ios-login-button.loading{pointer-events:none;animation:subtle-pulse 2s cubic-bezier(.4,0,.6,1) infinite}
 @keyframes subtle-pulse{0%,100%{opacity:1}50%{opacity:.85}}
 .connector-ui .ios-login-spinner{display:inline-block;width:14px;height:14px;border:2px solid transparent;border-top-color:white;border-radius:50%;animation:ios-spin .8s linear infinite}
@@ -132,43 +133,43 @@ fieldset.sidebar-inner{border:0;margin:0;min-width:0;min-height:0}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 .type-cursor{border-right:2px solid var(--ios-primary);animation:blink 1s step-end infinite}
 @keyframes blink{50%{border-color:transparent}}
-.success-badge{display:inline-flex;align-items:center;gap:6px;background:#d1fae5;color:#059669;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600;animation:slideDown .4s var(--ios-ease)}
+.success-badge{display:inline-flex;align-items:center;gap:6px;background:#d1fae5;color:#04825b;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600;animation:slideDown .4s var(--ios-ease)}
 
 /* Wizard-specific styles */
 .wizard-progress{display:flex;align-items:center;justify-content:center;gap:0;padding:16px 12px 12px;position:relative}
 .wizard-step{display:flex;flex-direction:column;align-items:center;gap:4px;position:relative;z-index:1;flex:1}
 .wizard-step-circle{width:28px;height:28px;border-radius:50%;border:2px solid #d1d5db;background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#9ca3af;transition:all .3s ease}
-.wizard-step-circle.active{border-color:#007AFF;background:#007AFF;color:#fff}
+.wizard-step-circle.active{border-color:#0070ea;background:#0070ea;color:#fff}
 .wizard-step-circle.completed{border-color:#10B981;background:#10B981;color:#fff}
 .wizard-step-label{font-size:10px;font-weight:500;color:#9ca3af;transition:color .3s ease}
-.wizard-step-label.active{color:#007AFF;font-weight:600}
+.wizard-step-label.active{color:#0070ea;font-weight:600}
 .wizard-step-label.completed{color:#10B981}
 .wizard-connector{flex:1;height:2px;background:#d1d5db;margin:0 -8px;margin-top:-18px;z-index:0;transition:background .3s ease}
-.wizard-connector.active{background:#007AFF}
+.wizard-connector.active{background:#0070ea}
 .wizard-connector.completed{background:#10B981}
 
 .radio-card{border:2px solid #e5e7eb;border-radius:10px;padding:12px 14px;margin-bottom:8px;cursor:pointer;transition:all .2s ease;display:flex;align-items:flex-start;gap:10px;background:#fff}
 .radio-card:hover{border-color:#c7d2fe}
-.radio-card.selected{border-color:#007AFF;background:rgba(0,122,255,0.03)}
+.radio-card.selected{border-color:#0070ea;background:rgba(0,122,255,0.03)}
 .radio-circle{width:18px;height:18px;border-radius:50%;border:2px solid #d1d5db;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;transition:all .2s ease}
-.radio-circle.selected{border-color:#007AFF}
-.radio-circle-inner{width:10px;height:10px;border-radius:50%;background:#007AFF;transform:scale(0);transition:transform .2s ease}
+.radio-circle.selected{border-color:#0070ea}
+.radio-circle-inner{width:10px;height:10px;border-radius:50%;background:#0070ea;transform:scale(0);transition:transform .2s ease}
 .radio-circle.selected .radio-circle-inner{transform:scale(1)}
 .radio-card-title{font-size:13px;font-weight:600;color:#1F2937;margin-bottom:2px}
 .radio-card-desc{font-size:11px;color:#6B7280;line-height:1.4}
 
 .info-box-blue{background:rgba(0,122,255,0.06);border:1px solid rgba(0,122,255,0.15);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:11px;color:#1e40af;line-height:1.5}
-.info-box-blue a{color:#007AFF;text-decoration:none;font-weight:500}
+.info-box-blue a{color:#0070ea;text-decoration:none;font-weight:500}
 .info-box-orange{background:rgba(255,159,10,0.08);border:1px solid rgba(255,159,10,0.25);border-radius:8px;padding:10px 12px;margin:0 0 12px;font-size:11px;color:#92400e;line-height:1.5}
 .info-box-green{background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.2);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:11px;color:#065f46;line-height:1.5}
 
 .form-group{margin-bottom:10px}
 .form-label{display:block;font-size:11px;font-weight:600;color:#374151;margin-bottom:4px}
 .form-input{width:100%;padding:8px 10px;border:1px solid #d1d5db;border-radius:6px;font-size:12px;font-family:inherit;color:#1F2937;background:#fff;transition:border-color .2s ease;outline:none}
-.form-input:focus{border-color:#007AFF;box-shadow:0 0 0 2px rgba(0,122,255,0.1)}
+.form-input:focus{border-color:#0070ea;box-shadow:0 0 0 2px rgba(0,122,255,0.1)}
 .form-select{width:100%;padding:8px 10px;border:1px solid #d1d5db;border-radius:6px;font-size:12px;font-family:inherit;color:#1F2937;background:#fff;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M3 4.5L6 7.5L9 4.5' fill='none' stroke='%236B7280' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center}
 
-.loading-spinner{width:32px;height:32px;border:3px solid #e5e7eb;border-top-color:#007AFF;border-radius:50%;animation:ios-spin .8s linear infinite;margin:0 auto}
+.loading-spinner{width:32px;height:32px;border:3px solid #e5e7eb;border-top-color:#0070ea;border-radius:50%;animation:ios-spin .8s linear infinite;margin:0 auto}
 .loading-spinner.success{border-color:#10B981;border-top-color:#10B981;animation:none;position:relative}
 .loading-spinner.success::after{content:'✓';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:16px;color:#10B981;font-weight:700}
 
@@ -182,10 +183,10 @@ fieldset.sidebar-inner{border:0;margin:0;min-width:0;min-height:0}
 .expandable-content{padding:10px 12px;font-size:11px;color:#4b5563;line-height:1.6}
 .copy-uri-box{background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:8px 10px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
 .copy-uri-box code{font-size:10px;word-break:break-all;flex:1;font-family:'SF Mono',Monaco,monospace;color:#92400e}
-.copy-btn{background:#007AFF;color:#fff;border:none;border-radius:4px;padding:4px 8px;font-size:10px;font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0}
+.copy-btn{background:#0070ea;color:#fff;border:none;border-radius:4px;padding:4px 8px;font-size:10px;font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0}
 
 .btn-wizard{padding:8px 20px;border-radius:8px;font-size:13px;font-weight:600;border:none;cursor:pointer;transition:all .2s ease;font-family:inherit}
-.btn-wizard-primary{background:#007AFF;color:#fff;box-shadow:0 2px 8px rgba(0,122,255,0.25)}
+.btn-wizard-primary{background:#0070ea;color:#fff;box-shadow:0 2px 8px rgba(0,122,255,0.25)}
 .btn-wizard-primary:hover{background:#0066d6}
 .btn-wizard-primary.pulse{animation:btnPulse 1.5s ease infinite}
 @keyframes btnPulse{0%,100%{box-shadow:0 2px 8px rgba(0,122,255,0.25)}50%{box-shadow:0 2px 16px rgba(0,122,255,0.5)}}
@@ -241,7 +242,7 @@ fieldset.sidebar-inner{border:0;margin:0;min-width:0;min-height:0}
 
 <div class="global-progress"><div class="global-progress-fill" id="globalProgress"></div></div>
 
-<div class="browser-frame">
+<div class="browser-frame" role="main">
   <div class="sheets-toolbar">
     <div class="doc-icon">📊</div>
     <div class="doc-name">FY26 Financial Planning — aPlan4Sheets</div>
@@ -383,7 +384,7 @@ async function scene2(){
     <div id="wizardStep1" class="wizard-transition">
       <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 4px 4px">
         <div style="font-size:16px;font-weight:700;color:#1F2937">OAuth Setup Wizard</div>
-        <span style="font-size:10px;color:#64748b">PREVIEW</span>
+        <span style="font-size:10px;color:#627188">PREVIEW</span>
       </div>
       ${wizardProgressHTML(1)}
       <hr style="margin:8px 0 12px">
@@ -429,7 +430,7 @@ async function scene3(){
     <div id="wizardStep2" class="wizard-transition">
       <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 4px 4px">
         <div style="font-size:16px;font-weight:700;color:#1F2937">OAuth Setup Wizard</div>
-        <span style="font-size:10px;color:#64748b">PREVIEW</span>
+        <span style="font-size:10px;color:#627188">PREVIEW</span>
       </div>
       ${wizardProgressHTML(2)}
       <hr style="margin:8px 0 12px">
@@ -495,7 +496,7 @@ async function scene4(){
     <div id="wizardStep3" class="wizard-transition">
       <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 4px 4px">
         <div style="font-size:16px;font-weight:700;color:#1F2937">OAuth Setup Wizard</div>
-        <span style="font-size:10px;color:#64748b">PREVIEW</span>
+        <span style="font-size:10px;color:#627188">PREVIEW</span>
       </div>
       ${wizardProgressHTML(3)}
       <hr style="margin:8px 0 12px">
@@ -511,7 +512,7 @@ async function scene4(){
   // Success
   const spinner=document.getElementById('valSpinner');
   spinner.classList.add('success');
-  document.getElementById('valText').innerHTML='<span style="color:#059669">Sample validation successful</span>';
+  document.getElementById('valText').innerHTML='<span style="color:#04825b">Sample validation successful</span>';
   document.getElementById('valSubtext').style.display='none';
   await wait(500);
   const result=document.getElementById('validationResult');
@@ -613,7 +614,7 @@ async function scene7(){
       <div class="success-badge fade-in" style="margin:0 auto 12px;width:fit-content">✓ Sample connection ready</div>
       <hr>
       <div style="text-align:center;margin:12px 0" class="fade-in">
-        <button class="btn-primary" style="width:auto;padding:10px 24px;background:linear-gradient(135deg,#5E5CE6,#007AFF)">+ Add Model</button>
+        <button class="btn-primary" style="width:auto;padding:10px 24px;background:linear-gradient(135deg,#5E5CE6,#0070ea)">+ Add Model</button>
       </div>
     `;
   }

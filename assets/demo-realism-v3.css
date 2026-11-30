@@ -36,3 +36,11 @@
 }
 body.embed-mode .sheet-menu-preview, body.embed-mode .sheet-format-preview { display: none; }
 body.embed-mode .demo-simulation-label { font-size: 9px; padding: 4px 10px; }
+/* Accessibility and layout stability (2026-11-29). */
+.demo-status { color: #4b5768; }
+/* demo-realism-v3.js adds the sheet menus, toolbar and simulation label after first paint; keep the frame hidden until then so nothing visible shifts. */
+body:not(.demo-realism) .browser-frame, body:not(.demo-realism) .demo-shell { visibility: hidden; }
+/* The light Sheets chrome made the white Share button invisible; use Sheets' own light-blue Share style. */
+.demo-realism .sheets-toolbar .toolbar-btn { background: #c2e7ff; color: #001d35; }
+/* setup and oauth-setup already draw a clickable menu row (the walkthrough opens Extensions from it); hide the decorative duplicate there. */
+.demo-realism .browser-frame:has(#extMenuLabel) .sheet-menu-preview { display: none; }

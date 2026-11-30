@@ -8,7 +8,7 @@ html {
   min-height: 100%;
 }
 
-.demo-status { font-size: 11px; color: #64748b; }
+.demo-status { font-size: 11px; color: #627188; }
 .demo-notes {
   flex: 0 0 auto; padding: 9px 20px; background: #eff6f2; color: #244438;
   border-bottom: 1px solid #dbe7df; font-size: 12px; line-height: 1.5; text-align: center;
