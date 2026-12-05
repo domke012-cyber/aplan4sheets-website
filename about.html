@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About — aPlan4Sheets</title>
-  <meta name="description" content="Who builds aPlan4Sheets, why it exists, how it is built, and how to get in touch. An independent Anaplan connector for Google Sheets.">
+  <meta name="description" content="Meet Ryan Domke, founder of aPlan4Sheets, an independent Anaplan connector for finance and planning teams that report in Google Sheets.">
   <link rel="canonical" href="https://aplan4sheets.com/about.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About aPlan4Sheets">
-  <meta property="og:description" content="Who builds aPlan4Sheets, why it exists, how it is built, and how to get in touch.">
+  <meta property="og:description" content="Meet Ryan Domke and learn why he built aPlan4Sheets, an independent Anaplan connector for Google Sheets.">
   <meta property="og:url" content="https://aplan4sheets.com/about.html">
   <meta property="og:site_name" content="aPlan4Sheets">
   <meta property="og:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About aPlan4Sheets">
-  <meta name="twitter:description" content="Who builds aPlan4Sheets, why it exists, how it is built, and how to get in touch.">
+  <meta name="twitter:description" content="Meet Ryan Domke and learn why he built aPlan4Sheets, an independent Anaplan connector for Google Sheets.">
   <meta name="twitter:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/icons/icon-180.png">
@@ -24,12 +24,40 @@
   <link rel="stylesheet" href="/assets/site-v1.css">
   <link rel="stylesheet" href="/assets/homepage-enhancements-v1.css">
   <style>
-    #founder { scroll-margin-top: 80px; }
-    .founder-profile { display: grid; gap: 1.5rem; align-items: start; }
-    .founder-profile img { width: min(10rem, 100%); height: auto; border-radius: 0.75rem; }
-    .founder-profile a { overflow-wrap: anywhere; }
-    @media (min-width: 640px) {
-      .founder-profile { grid-template-columns: 10rem minmax(0, 1fr); }
+    .about-shell { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+    .about-hero { padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(3rem, 7vw, 5rem); }
+    .about-hero h1 { max-width: 22ch; font-size: clamp(2.1rem, 6vw, 3.75rem); line-height: 1.08; letter-spacing: -.04em; }
+    .about-hero .about-lead { max-width: 57ch; color: #e2e8f0; font-size: clamp(1.05rem, 2.4vw, 1.24rem); line-height: 1.65; margin-top: 1.25rem; }
+    .about-main { padding-block: clamp(2rem, 5vw, 4rem); color: #334155; line-height: 1.65; }
+    .about-main h2, .about-main h3 { color: #1a2744; line-height: 1.2; }
+    .about-main h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); font-weight: 750; letter-spacing: -.025em; }
+    .about-main h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: .45rem; }
+    .about-kicker { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; margin-bottom: .65rem; }
+    .about-hero .about-kicker { color: #a7f3d0; }
+    .about-main .about-kicker { color: #116448; }
+    .about-panel { background: #f8fafc; border: 1px solid #dbe4ef; border-radius: 1rem; padding: clamp(1.25rem, 4vw, 2.4rem); }
+    #founder { scroll-margin-top: 96px; }
+    .founder-profile { display: grid; gap: clamp(1.2rem, 4vw, 2.5rem); align-items: start; }
+    .founder-profile img { width: min(100%, 12rem); height: auto; border-radius: .85rem; border: 1px solid #cbd5e1; }
+    .about-role { color: #334155; font-weight: 600; margin: .3rem 0 .9rem; }
+    .about-main p + p:not(.about-role) { margin-top: .8rem; }
+    .about-contact { overflow-wrap: anywhere; }
+    .about-main a { color: #116448; text-decoration: underline; text-underline-offset: .18em; }
+    .about-main a:hover { color: #064e3b; }
+    .about-main a:focus-visible { outline: 2px solid #116448; outline-offset: 4px; border-radius: .15rem; }
+    .about-section { margin-top: clamp(2rem, 6vw, 4rem); }
+    .about-section > h2 + p { margin-top: .85rem; max-width: 71ch; }
+    .about-grid { display: grid; gap: .85rem; margin-top: 1.35rem; }
+    .about-card { border: 1px solid #dbe4ef; border-radius: .85rem; padding: 1.15rem; min-width: 0; }
+    .about-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.2rem; }
+    .about-main .about-action { padding: .65rem .9rem; border-radius: .55rem; background: #174638; color: white; font-weight: 650; text-decoration: none; }
+    .about-main .about-action:hover { background: #10372b; }
+    .about-main .about-action-alt { background: white; color: #174638; border: 1px solid #bbc9c4; }
+    .about-main .about-action-alt:hover { background: #edf5f2; color: #174638; }
+    .about-legal { color: #475569; font-size: .875rem; border-top: 1px solid #dbe4ef; padding-top: 1.25rem; }
+    @media (min-width: 42rem) {
+      .founder-profile { grid-template-columns: 11.5rem minmax(0, 1fr); }
+      .about-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
   </style>
   <script src="/assets/homepage-navigation-v1.js" defer></script>
@@ -77,57 +105,56 @@
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-navy via-navy-light to-navy text-white">
-    <div class="max-w-3xl mx-auto px-6 py-20 md:py-24">
-      <p class="text-sm font-semibold text-sheets-green uppercase tracking-wide mb-3">About</p>
-      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">Built by a planner who needed Anaplan in Google Sheets</h1>
-      <p class="mt-6 text-lg text-gray-300 leading-relaxed">aPlan4Sheets started as an internal tool for a finance team that planned in Anaplan and reported in Google Workspace. It grew into a Google Workspace Marketplace add-on because other teams had the same gap: Anaplan's own spreadsheet add-in is built for Excel, and their analysts worked on Macs, Chromebooks and shared Google Sheets.</p>
+  <header class="about-hero bg-gradient-to-br from-navy via-navy-light to-navy text-white">
+    <div class="about-shell">
+      <p class="about-kicker">About aPlan4Sheets</p>
+      <h1 class="font-extrabold">Anaplan reporting, built for Google Sheets</h1>
+      <p class="about-lead">aPlan4Sheets is an independent connector for finance and planning teams that build plans in Anaplan and share reports in Google Sheets. It replaces repeated exports and copy-paste with reports teams can refresh in the spreadsheets they already use.</p>
     </div>
   </header>
 
-  <main class="max-w-3xl mx-auto px-6 py-16 md:py-20">
-
-    <section class="mb-14">
-      <h2 class="text-2xl font-bold text-navy mb-4">What it does</h2>
-      <p class="text-text-muted leading-relaxed mb-4">The connector brings saved views, exports, module views and formatted UX pages from an Anaplan model into Google Sheets, keeps them refreshable by hand or on a schedule, and lets analysts repivot, link and clone their reporting setup. An AI Analyst answers questions about the model and its data with a review step before anything is exported to a sheet. Every request runs under the user's own Anaplan permissions.</p>
-      <p class="text-text-muted leading-relaxed">Write-back to Anaplan is in limited preview on approved models, with a review step before any value is sent. The <a class="text-sheets-green font-medium hover:underline" href="/security.html">security and data-handling page</a> describes what the add-on can reach, what it stores, and where.</p>
-    </section>
-
-    <section id="founder" class="mb-14">
-      <h2 class="text-2xl font-bold text-navy mb-4">Founder</h2>
+  <main class="about-shell about-main" id="main-content">
+    <section id="founder" class="about-panel" aria-labelledby="founder-name">
       <div class="founder-profile">
-        <img src="/assets/ryan-domke-founder.webp" alt="Ryan Domke, founder of aPlan4Sheets" width="640" height="640" decoding="async">
+        <img src="/assets/ryan-domke-founder.webp" alt="Ryan Domke" width="640" height="640" decoding="async">
         <div>
-          <p class="text-text-muted leading-relaxed mb-4"><strong class="text-navy">Ryan Domke</strong> founded aPlan4Sheets and leads product development and support. He is an Anaplan Solution Architect and planning systems leader with an FP&amp;A background. The product decisions come from day-to-day planning work: month-end variance packs, board reporting, headcount and revenue models, and the reconciliations that sit between a planning model and the spreadsheet a leadership team actually reads.</p>
-          <p class="text-text-muted leading-relaxed">For product questions and setup help, contact Ryan at <a class="text-sheets-green font-medium hover:underline" href="mailto:ryan.domke@aplan4sheets.com">ryan.domke@aplan4sheets.com</a>. He is also listed as the developer on the <a class="text-sheets-green font-medium hover:underline" href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107">Google Workspace Marketplace</a>.</p>
+          <p class="about-kicker">Founder</p>
+          <h2 id="founder-name">Ryan Domke</h2>
+          <p class="about-role">Founder and Anaplan Solution Architect</p>
+          <p>Ryan designs and develops aPlan4Sheets and leads product support. His background in FP&amp;A and planning systems helped him identify where reporting breaks down: a new forecast lands, but the variance analysis, headcount report, and board charts still have to be updated by hand.</p>
+          <p>He built the connector around that workflow, combining Anaplan solution architecture, data integration, and the design of reporting tools that finance teams can maintain themselves.</p>
+          <p class="about-contact"><a href="mailto:ryan.domke@aplan4sheets.com">ryan.domke@aplan4sheets.com</a><br><a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107">Verify the developer on Google Workspace Marketplace</a></p>
         </div>
       </div>
     </section>
 
-    <section class="mb-14">
-      <h2 class="text-2xl font-bold text-navy mb-4">Where it stands</h2>
-      <ul class="space-y-3 text-text-muted leading-relaxed">
-        <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>Listed on the Google Workspace Marketplace since 2025 and used in production for recurring finance reporting.</span></li>
-        <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>Released continuously. Autumn 2026 additions include linked pivots and combined module grids, exact nested selections, formatted UX page exports, row grouping by hierarchy, the AI Analyst with a review step, sturdier scheduled refreshes, saved dashboards, and a limited preview of reviewed write-back to Anaplan.</span></li>
-        <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>Runs entirely on Google infrastructure: an Apps Script sidebar inside Sheets and a connector service in Google Cloud. No desktop software, no third-party hosting.</span></li>
-        <li class="flex gap-3"><span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-sheets-green" aria-hidden="true"></span><span>Every walkthrough on this site is an interactive simulation with fictional data, so nothing here comes from a customer model.</span></li>
-      </ul>
-    </section>
-
-    <section class="mb-14">
-      <h2 class="text-2xl font-bold text-navy mb-4">Independence and trademarks</h2>
-      <p class="text-text-muted leading-relaxed">aPlan4Sheets is an independent product. It is not affiliated with, endorsed by or sponsored by Anaplan, Inc. or Google LLC. Anaplan is a trademark of Anaplan, Inc. Google Sheets™, Google Slides™ and Google Workspace™ are trademarks of Google LLC. The connector uses Anaplan's public APIs with each user's own credentials and permissions.</p>
-    </section>
-
-    <section class="rounded-2xl border border-gray-200 bg-gray-50 p-8">
-      <h2 class="text-2xl font-bold text-navy mb-3">Talk to us</h2>
-      <p class="text-text-muted leading-relaxed mb-6">Evaluating the connector for a team, a partnership or a rollout? A live walkthrough on a sample model is the fastest way to evaluate it.</p>
-      <div class="flex flex-col sm:flex-row gap-4">
-        <a href="mailto:ryan.domke@aplan4sheets.com?subject=aPlan4Sheets%20live%20demo" class="inline-flex items-center justify-center bg-sheets-green hover:bg-sheets-green-dark text-white font-semibold px-6 py-3 rounded-lg transition-colors">Request a live demo</a>
-        <a href="/demos.html" class="inline-flex items-center justify-center border border-gray-300 text-navy font-semibold px-6 py-3 rounded-lg hover:bg-white transition-colors">Try the walkthroughs</a>
+    <section class="about-section" aria-labelledby="why-heading">
+      <h2 id="why-heading">Why aPlan4Sheets exists</h2>
+      <p>Anaplan is where teams build and maintain the plan. Google Sheets is often where they review it, add context, and share it. aPlan4Sheets connects the two so a change in the plan doesn’t mean rebuilding the report.</p>
+      <div class="about-grid">
+        <div class="about-card"><h3>Bring in the right data</h3><p>Pull saved views, exports, or formatted UX pages from Anaplan into Sheets.</p></div>
+        <div class="about-card"><h3>Reuse the reporting setup</h3><p>Pivot the data for a variance review, then refresh it on demand or on a schedule.</p></div>
+        <div class="about-card"><h3>See it before installing</h3><p><a href="/demo/budget-review.html">Try the budget review walkthrough</a> to see a pivot and chart update on refresh. It uses fictional data and requires no sign-in.</p></div>
       </div>
     </section>
 
+    <section class="about-section" aria-labelledby="trust-heading">
+      <h2 id="trust-heading">Access and data handling</h2>
+      <p>The connector respects the permissions of the Anaplan account used to connect. Write-back is available in limited preview for approved models, with a review step before sending changes. See the <a href="/security.html">security and data-handling guide</a> and <a href="/privacy.html">Privacy Policy</a> for details.</p>
+    </section>
+
+    <section class="about-section about-panel" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Talk with Ryan</h2>
+      <p>If you’re evaluating aPlan4Sheets for your team, Ryan can walk through a sample workflow and answer setup questions.</p>
+      <div class="about-actions">
+        <a class="about-action" href="mailto:ryan.domke@aplan4sheets.com?subject=aPlan4Sheets%20live%20demo">Request a walkthrough</a>
+        <a class="about-action about-action-alt" href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107">View Marketplace listing</a>
+      </div>
+    </section>
+
+    <aside class="about-section about-legal" aria-label="Independence and trademarks">
+      <p>aPlan4Sheets is independent and is not affiliated with, endorsed by, or sponsored by Anaplan, Inc. or Google LLC. Anaplan is a trademark of Anaplan, Inc. Google Sheets and Google Workspace are trademarks of Google LLC.</p>
+    </aside>
   </main>
 
   <footer class="py-12 bg-navy border-t border-white/10">
