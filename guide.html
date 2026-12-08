@@ -2,9 +2,8 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
-  <script>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Getting Started — aPlan4Sheets</title>
+  <title>Setup Guide — Install aPlan4Sheets and Connect to Anaplan</title>
   <meta name="description" content="Set up the aPlan4Sheets beta connector for Google Sheets. Review installation permissions, connect to Anaplan, configure a model, and create your first pivot.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aplan4sheets.com/guide.html">
@@ -53,30 +52,18 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/icons/icon-180.png">
   <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#1a2744">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site-v1.css">
   <link rel="stylesheet" href="/assets/pivot-window-v1.css">
   <style>
-    .fade-in {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .js .fade-in {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .js .fade-in.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
     .step-number {
       width: 48px;
       height: 48px;
       min-width: 48px;
-      background: #0f9d58;
+      background: #0b8043;
       color: white;
       border-radius: 50%;
       display: flex;
@@ -90,7 +77,7 @@
       width: 32px;
       height: 32px;
       min-width: 32px;
-      background: #0f9d58;
+      background: #0b8043;
       color: white;
       border-radius: 50%;
       display: flex;
@@ -102,12 +89,12 @@
     }
     .callout {
       background: #e8f5e9;
-      border-left: 4px solid #0f9d58;
+      border-left: 4px solid #0b8043;
       border-radius: 0.5rem;
       padding: 1rem 1.25rem;
     }
     .callout-icon {
-      color: #0f9d58;
+      color: #0b8043;
     }
     .guide-demo-card {
       background: #ffffff;
@@ -170,53 +157,54 @@
       }
     }
   </style>
+  <script src="/assets/homepage-navigation-v1.js" defer></script>
 </head>
 <body class="font-sans text-text-dark bg-white antialiased">
 
-  <!-- Nav -->
-  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
-    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-4">
-        <a href="/" class="flex items-center gap-2.5">
-          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="36" height="36" rx="8" fill="#1a2744"/>
-            <rect x="6" y="6" width="10" height="10" rx="2" fill="#0f9d58"/>
-            <rect x="18" y="6" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.6"/>
-            <rect x="6" y="18" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.6"/>
-            <rect x="18" y="18" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.35"/>
-          </svg>
-          <span class="text-lg font-bold text-navy">aPlan4Sheets</span>
-        </a>
-        <a href="/" class="hidden sm:inline-flex items-center gap-1 text-sm text-text-muted hover:text-sheets-green transition-colors ml-2">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-          Back to Home
-        </a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav id="homepageNav" class="home-nav" aria-label="Main navigation">
+    <div class="home-nav-inner">
+      <a id="homeBrand" href="/" class="home-brand" aria-label="aPlan4Sheets home">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <rect width="36" height="36" rx="8" fill="#1a2744"/>
+          <rect x="6" y="6" width="10" height="10" rx="2" fill="#0f9d58"/>
+          <rect x="18" y="6" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.6"/>
+          <rect x="6" y="18" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.6"/>
+          <rect x="18" y="18" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.35"/>
+        </svg>
+        <span>aPlan4Sheets</span>
+      </a>
+      <div class="home-nav-links">
+        <a href="/demos.html">Demos</a>
+        <a href="/guide.html" aria-current="page">Setup Guide</a>
+        <a href="/blog/">Resources</a>
+        <a href="/security.html">Security</a>
+        <a href="/about.html">About</a>
+        <a class="home-marketplace" href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Marketplace Listing <span aria-hidden="true">↗</span></a>
       </div>
-      <a href="/demos.html" class="hidden sm:inline-flex items-center px-5 py-2.5 bg-sheets-green text-white text-sm font-semibold rounded-lg hover:bg-sheets-green-dark transition-colors">
-        View Demos
-      </a>
-      <a href="/demos.html" class="sm:hidden inline-flex items-center px-4 py-2 bg-sheets-green text-white text-sm font-semibold rounded-lg hover:bg-sheets-green-dark transition-colors">
-        Demos
-      </a>
+      <button id="mobileMenuToggle" type="button" aria-controls="mobileMenu" aria-expanded="false" hidden>
+        <span>Menu</span><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="home-mobile-links">
+      <a href="/demos.html">Demos</a>
+      <a href="/guide.html" aria-current="page">Setup Guide</a>
+      <a href="/blog/">Resources</a>
+      <a href="/security.html">Security</a>
+      <a href="/about.html">About</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Marketplace Listing <span aria-hidden="true">↗</span></a>
     </div>
   </nav>
   <main id="main">
 
   <!-- Hero -->
-  <section class="pt-28 pb-14 md:pt-36 md:pb-20 bg-gradient-to-br from-navy via-navy-light to-navy">
-    <div class="max-w-4xl mx-auto px-6 text-center fade-in">
-      <a href="/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-white transition-colors mb-6 sm:hidden">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-        Back to Home
-      </a>
-      <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight">
-        Getting Started with <span class="text-sheets-green">aPlan4Sheets</span>
-      </h1>
-      <p class="mt-5 text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-        Follow this step-by-step guide to understand how aPlan4Sheets connects Anaplan to Google Sheets.
-      </p>
+  <header class="page-hero">
+    <div class="page-hero-inner">
+      <p class="page-eyebrow">Setup guide</p>
+      <h1>Getting Started with aPlan4Sheets</h1>
+      <p class="page-lead">Follow this step-by-step guide to understand how aPlan4Sheets connects Anaplan to Google Sheets.</p>
     </div>
-  </section>
+  </header>
 
   <!-- Table of Contents -->
   <section class="py-10 bg-gray-50 border-b border-gray-100">
@@ -264,7 +252,7 @@
     <div class="max-w-4xl mx-auto px-6">
 
       <!-- Step 1: Install -->
-      <div id="step-1" class="mb-20 fade-in scroll-mt-24">
+      <div id="step-1" class="mb-20 scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">1</div>
           <div>
@@ -295,7 +283,7 @@
       </div>
 
       <!-- Step 2: Open the Sidebar -->
-      <div id="step-2" class="mb-20 fade-in scroll-mt-24">
+      <div id="step-2" class="mb-20 scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">2</div>
           <div>
@@ -327,7 +315,7 @@
       </div>
 
       <!-- Step 3: Connect to Anaplan -->
-      <div id="step-3" class="mb-20 fade-in scroll-mt-24">
+      <div id="step-3" class="mb-20 scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">3</div>
           <div>
@@ -380,14 +368,14 @@
           <div class="callout">
             <div class="flex items-start gap-3">
               <svg class="w-5 h-5 callout-icon mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-              <p class="text-sm text-text-dark"><strong>Authentication storage:</strong> Basic Auth retains your Anaplan email and password in user-specific Google Apps Script storage. Schedules can retain separate authentication records. OAuth/SSO uses Anaplan's authentication flow. See the <a href="/privacy.html" class="text-sheets-green hover:underline">Privacy Policy</a> for storage and retention details.</p>
+              <p class="text-sm text-text-dark"><strong>Authentication storage:</strong> Basic Auth retains your Anaplan email and password in user-specific Google Apps Script storage. Schedules can retain separate authentication records. OAuth/SSO uses Anaplan's authentication flow. See the <a href="/privacy.html" class="text-sheets-green-dark font-semibold underline">Privacy Policy</a> for storage and retention details.</p>
             </div>
           </div>
         </div>
       </div>
 
       <!-- Step 4: Configure Your Model -->
-      <div id="step-4" class="mb-20 fade-in scroll-mt-24">
+      <div id="step-4" class="mb-20 scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">4</div>
           <div>
@@ -419,7 +407,7 @@
       </div>
 
       <!-- Step 5: Create Your First Pivot -->
-      <div id="step-5" class="mb-20 fade-in scroll-mt-24">
+      <div id="step-5" class="mb-20 scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">5</div>
           <div>
@@ -496,7 +484,7 @@
       </div>
 
       <!-- Step 6: Export Anaplan Views -->
-      <div id="step-6" class="mb-20 fade-in scroll-mt-24">
+      <div id="step-6" class="mb-20 scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">6</div>
           <div>
@@ -529,7 +517,7 @@
       </div>
 
       <!-- Step 7: Refresh Your Data -->
-      <div id="step-7" class="mb-20 fade-in scroll-mt-24">
+      <div id="step-7" class="mb-20 scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">7</div>
           <div>
@@ -562,7 +550,7 @@
       </div>
 
       <!-- Step 8: Tips & Troubleshooting -->
-      <div id="step-8" class="fade-in scroll-mt-24">
+      <div id="step-8" class="scroll-mt-24">
         <div class="flex items-start gap-5 mb-6">
           <div class="step-number">8</div>
           <div>
@@ -615,64 +603,68 @@
   </section>
 
   <!-- Resources CTA -->
-  <section class="py-20 bg-gradient-to-br from-navy via-navy-light to-navy">
-    <div class="max-w-4xl mx-auto px-6 text-center fade-in">
-      <h2 class="text-3xl md:text-4xl font-bold text-white">Continue exploring</h2>
-      <p class="mt-4 text-lg text-gray-300 max-w-xl mx-auto">Use the setup guide, feature demos, and reporting resources to understand how aPlan4Sheets works inside Google Sheets.</p>
-      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="/demos.html" class="inline-flex items-center justify-center px-8 py-3.5 bg-sheets-green text-white font-semibold rounded-lg hover:bg-sheets-green-dark transition-colors text-lg">
-          View Demos
-        </a>
-        <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-3.5 border border-white/20 text-white font-semibold rounded-lg hover:bg-white/10 transition-colors text-lg">
-          Open Marketplace Listing
-        </a>
+  <section class="cta-band" aria-labelledby="guideCtaHeading">
+    <div class="cta-card">
+      <h2 id="guideCtaHeading">Continue exploring</h2>
+      <p class="cta-lead">Use the setup guide, feature demos, and reporting resources to understand how aPlan4Sheets works inside Google Sheets.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="/demos.html">View Demos</a>
+        <a class="btn btn-on-dark" href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Open Marketplace Listing <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="mt-6 text-sm text-gray-300">Planning a rollout? Read the <a href="/blog/anaplan-google-sheets-connector-mac-chromebook.html" class="text-white font-semibold hover:underline">Mac and Chromebook connector guide</a> or the <a href="/blog/anaplan-reporting-automation-google-sheets.html" class="text-white font-semibold hover:underline">reporting automation guide</a>.</p>
+      <p class="cta-note">Planning a rollout? Read the <a href="/blog/anaplan-google-sheets-connector-mac-chromebook.html">Mac and Chromebook connector guide</a> or the <a href="/blog/anaplan-reporting-automation-google-sheets.html">reporting automation guide</a>.</p>
     </div>
   </section>
 
   <!-- Footer -->
   </main>
-  <footer class="py-12 bg-navy border-t border-white/10">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-        <div class="flex items-center gap-2.5">
-          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="site-footer-brand">
+        <a class="site-footer-logo" href="/" aria-label="aPlan4Sheets home">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
             <rect width="36" height="36" rx="8" fill="#243352"/>
             <rect x="6" y="6" width="10" height="10" rx="2" fill="#0f9d58"/>
             <rect x="18" y="6" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.6"/>
             <rect x="6" y="18" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.6"/>
             <rect x="18" y="18" width="10" height="10" rx="2" fill="#0f9d58" opacity="0.35"/>
           </svg>
-          <span class="text-white font-bold">aPlan4Sheets</span>
-        </div>
-        <div class="flex items-center gap-6 text-sm text-gray-400">
-          <a href="/" class="hover:text-white transition-colors">Home</a>
-          <a href="/demos.html" class="hover:text-white transition-colors">Demos</a>
-          <a href="/blog/" class="hover:text-white transition-colors">Resources</a>
-          <a href="/security.html" class="hover:text-white transition-colors">Security</a>
-          <a href="/privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
-          <a href="/terms.html" class="hover:text-white transition-colors">Terms of Service</a>
-        </div>
+          <span>aPlan4Sheets</span>
+        </a>
+        <p>An independent Anaplan connector for Google Sheets: saved views, pivots, formatted UX pages and scheduled refreshes, in the browser.</p>
+        <p><a href="mailto:ryan.domke@aplan4sheets.com">ryan.domke@aplan4sheets.com</a></p>
       </div>
-      <div class="mt-8 pt-6 border-t border-white/10 text-center">
-        <p class="text-sm text-gray-400">&copy; 2026 aPlan4Sheets. All rights reserved.</p>
-      </div>
+      <nav class="site-footer-nav" aria-label="Footer">
+        <div>
+          <p class="site-footer-title">Product</p>
+          <ul>
+            <li><a href="/demos.html">Demos</a></li>
+            <li><a href="/guide.html">Setup Guide</a></li>
+            <li><a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Marketplace Listing <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="site-footer-title">Company</p>
+          <ul>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/blog/">Resources</a></li>
+            <li><a href="mailto:ryan.domke@aplan4sheets.com?subject=aPlan4Sheets">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="site-footer-title">Trust</p>
+          <ul>
+            <li><a href="/security.html">Security</a></li>
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+            <li><a href="/terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer-legal">
+      <p>&copy; 2026 aPlan4Sheets. All rights reserved.</p>
+      <p>aPlan4Sheets is an independent product. It is not affiliated with, endorsed by or sponsored by Anaplan, Inc. or Google LLC. Anaplan is a trademark of Anaplan, Inc. Google Sheets™, Google Slides™ and Google Workspace™ are trademarks of Google LLC.</p>
     </div>
   </footer>
-
-  <!-- Scroll animations -->
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-  </script>
 
 </body>
 </html>
