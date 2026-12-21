@@ -1,7 +1,10 @@
 /* Shared utility build for every Tailwind-styled page. Generate site-v1.css with npm run build:css. */
 @import "tailwindcss" source(none);
+/* The hand-written site frame (header, footer, buttons, page heads) ships inside the same file, so pages load one stylesheet. */
+@import "./site-chrome-v1.css";
 @source "../index.html";
 @source "../demos.html";
+@source "../demo.html";
 @source "../404.html";
 @source "../security.html";
 @source "../about.html";
@@ -29,7 +32,7 @@
   --color-sheets-green-dark: #096b38;
   --color-green-light: #e8f5e9;
   --color-text-dark: #1a1a2e;
-  --color-text-muted: #6b7280;
+  --color-text-muted: #566278;
   --font-sans: Inter, "Inter Fallback", system-ui, sans-serif;
 }
 /* Preserve the existing v3 gradient direction classes and soft shadows. */

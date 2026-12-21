@@ -99,6 +99,26 @@ uses Tailwind classes. No page loads the Tailwind Play CDN.
 The build pins Tailwind 4.3.3 and overrides its file watcher to the patched
 2.6.0 release; do not remove the override without checking `npm audit`.
 
+### One site frame (December 8, 2026)
+
+Every content page (home, guide, demo gallery, walkthrough viewer, About,
+Security, policies, 404 and the blog) carries the same header, phone menu, skip
+link and footer. The markup is repeated in each file because the site has no
+build step for HTML; `tests/site-frame-v1.test.mjs` fails when a page drifts
+from the home page's header links or footer. The interactive simulations in
+`demo/` keep their own compact header.
+
+The frame's hand-written styles (header, footer, buttons, page heads, link
+cards, closing call to action) live in `assets/site-chrome-v1.css` and are
+bundled into `assets/site-v1.css` by the same `npm run build:css`, so pages load
+one stylesheet. Run the build after editing either file. Inner pages open with
+a `.page-hero` band; policy-style pages use `.doc-main`.
+
+`tests/search-basics-v1.test.mjs` checks that every page in `sitemap.xml` has
+its own title and description, a canonical address, link-preview tags and a
+sitemap date no older than the date the page states. Add a page to the sitemap
+when you add it to the site.
+
 ## Narration
 
 Scripts and visible scene notes live in `assets/demo-narration.js` and the
