@@ -1,0 +1,9 @@
+/* v2 layers one rule set over v1: the goal navigation now has five links. */
+.demo-goal-nav-five a:last-child { grid-column:1 / -1; }
+@media(min-width:640px) {
+  .demo-goal-nav-five { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .demo-goal-nav-five a:last-child { grid-column:auto; }
+}
+@media(min-width:900px) {
+  .demo-goal-nav-five { grid-template-columns:repeat(5,minmax(0,1fr)); max-width:940px; }
+}

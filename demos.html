@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Feature Demos — aPlan4Sheets</title>
-  <meta name="description" content="Choose a narrated walkthrough for your goal: connect to Anaplan, build reports in Google Sheets, automate refreshes, or explore AI.">
+  <meta name="description" content="Choose a walkthrough for your goal: connect to Anaplan, build reports in Google Sheets, automate refreshes, explore AI, or create dashboards and send values back.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aplan4sheets.com/demos.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Feature Demos — aPlan4Sheets Interactive Walkthroughs">
-  <meta property="og:description" content="Choose a narrated walkthrough for your goal: connect to Anaplan, build reports in Google Sheets, automate refreshes, or explore AI.">
+  <meta property="og:description" content="Choose a walkthrough for your goal: connect to Anaplan, build reports in Google Sheets, automate refreshes, explore AI, or create dashboards and send values back.">
   <meta property="og:url" content="https://aplan4sheets.com/demos.html">
   <meta property="og:site_name" content="aPlan4Sheets">
   <meta property="og:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Feature Demos — aPlan4Sheets">
-  <meta name="twitter:description" content="Find aPlan4Sheets walkthroughs by goal: get connected, build reports, automate refreshes, or explore AI.">
+  <meta name="twitter:description" content="Find aPlan4Sheets walkthroughs by goal: get connected, build reports, automate refreshes, explore AI, or analyze and plan.">
   <meta name="twitter:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
   <script type="application/ld+json">
   {
@@ -32,8 +32,8 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "aPlan4Sheets walkthroughs by goal",
-  "description": "Interactive simulations for getting connected, building reports, automating refreshes, and exploring AI.",
-  "numberOfItems": 15,
+  "description": "Interactive simulations for getting connected, building reports, automating refreshes, exploring AI, creating dashboards and sending values back to Anaplan.",
+  "numberOfItems": 17,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -124,6 +124,18 @@
       "position": 15,
       "name": "Explore the AI Analyst",
       "url": "https://aplan4sheets.com/demo/llm-agent.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Create a dashboard",
+      "url": "https://aplan4sheets.com/demo/dashboards.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Write-back with review",
+      "url": "https://aplan4sheets.com/demo/write-back.html"
     }
   ]
 }
@@ -135,6 +147,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site-v1.css">
   <link rel="stylesheet" href="/assets/demo-goals-v1.css">
+  <link rel="stylesheet" href="/assets/demo-goals-v2.css">
   <link rel="stylesheet" href="/assets/content-reveal-v1.css">
   <script src="/assets/content-reveal-v1.js" defer></script>
 </head>
@@ -156,13 +169,14 @@
       <div class="demo-container">
         <p class="demo-eyebrow">Feature demos</p>
         <h1 id="demoTitle">Find the right walkthrough</h1>
-        <p class="demo-intro">Choose your goal, then explore an interactive demo or follow narrated steps at your own pace.</p>
+        <p class="demo-intro">Choose your goal, then explore an interactive demo or follow narrated or silent steps at your own pace.</p>
         <p class="demo-simulation-note">These are interactive simulations using fictional data, not recordings of customer models. No sign-in is needed.</p>
-        <nav id="choose-goal" class="demo-goal-nav" aria-label="Choose a walkthrough goal">
+        <nav id="choose-goal" class="demo-goal-nav demo-goal-nav-five" aria-label="Choose a walkthrough goal">
           <a href="#get-connected">Get connected <span aria-hidden="true">↓</span></a>
           <a href="#build-reports">Build reports <span aria-hidden="true">↓</span></a>
           <a href="#automate">Automate <span aria-hidden="true">↓</span></a>
           <a href="#explore-ai">Explore AI <span aria-hidden="true">↓</span></a>
+          <a href="#analyze-plan">Analyze and plan <span aria-hidden="true">↓</span></a>
         </nav>
       </div>
     </section>
@@ -298,6 +312,27 @@
               <div class="demo-card-meta"><span class="demo-audience">Analysts</span><span class="demo-format">Narrated walkthrough</span></div>
               <h3>Explore the AI Analyst</h3>
               <p>Ask a question, review findings and source references, explicitly export a result to Sheets, and prepare a narrative. Claude handoffs are a separately configured pilot.</p>
+              <span class="demo-card-action">Open walkthrough <span aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </section>
+
+        <section id="analyze-plan" class="demo-goal-section" aria-labelledby="analyze-plan-heading">
+          <div class="demo-group-heading">
+            <div><p class="demo-group-count">2 walkthroughs</p><h2 id="analyze-plan-heading">Analyze and plan</h2><p>Create a dashboard from a plain-English request, or send reviewed numbers back to Anaplan.</p></div>
+            <a class="demo-back-to-goals" href="#choose-goal">Back to goals <span aria-hidden="true">↑</span></a>
+          </div>
+          <div class="demo-group-grid">
+            <a class="demo-card fade-in" href="/demo/dashboards.html" data-walkthrough="dashboards">
+              <div class="demo-card-meta"><span class="demo-audience">Finance and reporting teams</span><span class="demo-format">Self-paced · silent</span></div>
+              <h3>Create a dashboard</h3>
+              <p>Describe a Budget to Open Forecast bridge in plain English, review the reconciled totals and movements, drill into cost centers, open the source rows and present. No narration; each step has written notes.</p>
+              <span class="demo-card-action">Open walkthrough <span aria-hidden="true">→</span></span>
+            </a>
+            <a class="demo-card fade-in" href="/demo/write-back.html" data-walkthrough="write-back">
+              <div class="demo-card-meta"><span class="demo-audience demo-audience-admin">Anaplan Workspace Administrators · early access</span><span class="demo-format">Self-paced · silent</span></div>
+              <h3>Write-back with review</h3>
+              <p>Allow input in a report, type two numbers into the shaded cells, review each change beside the value in Anaplan, then send and see the read-back confirmation. No narration; each step has written notes.</p>
               <span class="demo-card-action">Open walkthrough <span aria-hidden="true">→</span></span>
             </a>
           </div>
