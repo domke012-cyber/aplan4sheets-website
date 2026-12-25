@@ -255,6 +255,10 @@
           <span class="step-number-sm">8</span>
           <span class="text-sm font-medium text-navy group-hover:text-sheets-green transition-colors">Tips &amp; Troubleshooting</span>
         </a>
+        <a href="#go-further" class="flex items-center gap-3 px-4 py-2.5 rounded-lg hover:bg-white hover:shadow-sm transition-all group">
+          <span class="step-number-sm" aria-hidden="true">+</span>
+          <span class="text-sm font-medium text-navy group-hover:text-sheets-green transition-colors">Go further: dashboards, AI Analyst and write-back</span>
+        </a>
       </div>
     </div>
   </section>
@@ -556,6 +560,52 @@
             <div class="flex items-start gap-3">
               <svg class="w-5 h-5 callout-icon mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               <p class="text-sm text-text-dark"><strong>Auto-refresh:</strong> Scheduled refreshes are configured directly in the sidebar under <strong>"Scheduled Refreshes"</strong>, so you can keep reports updated without reopening each setup flow.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Go further: dashboards, AI Analyst, write-back -->
+      <div id="go-further" class="mb-20 fade-in scroll-mt-24">
+        <div class="flex items-start gap-5 mb-6">
+          <div class="step-number" aria-hidden="true">+</div>
+          <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-navy">Go Further</h2>
+            <p class="mt-1 text-text-muted">Once a report is in your sheet, three more sidebar tools build on it.</p>
+          </div>
+        </div>
+        <div class="ml-0 sm:ml-[68px]">
+          <h3 class="text-lg font-bold text-navy mb-3">Build a dashboard</h3>
+          <ol class="list-decimal list-inside space-y-2 text-text-dark mb-4">
+            <li>Open <strong>"Dashboards"</strong> in the sidebar and click <strong>"New dashboard"</strong></li>
+            <li>Describe the comparison you want in plain English, for example an expense bridge from Budget to Open Forecast, and answer the follow-up question if the request is ambiguous</li>
+            <li>Create the dashboard. The figures are read from Anaplan and reconciled to Anaplan totals before it is saved, then it opens in a window inside Sheets</li>
+            <li>Drill into a group, use <strong>"View source"</strong> to open the exact rows in Sheets, or present it full screen</li>
+            <li>Reopen it later from <strong>"My dashboards"</strong>; dashboards shared with the workbook appear under <strong>"Shared with workbook"</strong></li>
+          </ol>
+          <p class="text-sm text-text-muted leading-relaxed mb-8">What can be built depends on how your model is structured. A request that cannot be reconciled to Anaplan stops with an explanation instead of producing a dashboard.</p>
+
+          <h3 class="text-lg font-bold text-navy mb-3">Ask the AI Analyst</h3>
+          <ol class="list-decimal list-inside space-y-2 text-text-dark mb-4">
+            <li>Open <strong>"AI Analyst"</strong> in the sidebar and click <strong>"Open AI Analyst"</strong></li>
+            <li>The first time, read and accept the note about how AI features process your question and model data</li>
+            <li>Ask about the active model: where a line item lives, what a formula depends on, or the data itself by dimension and period</li>
+            <li>Read the answer, then use <strong>"Export to Sheet"</strong> to save it in a new tab. Most data answers become a pivot you can refresh, repivot and link; some, such as period comparisons, are saved as a snapshot</li>
+          </ol>
+          <p class="text-sm text-text-muted leading-relaxed mb-8">AI answers can be wrong. Check a figure against its source before you rely on it. The AI Analyst reads from Anaplan and cannot send values to it. See <a class="text-sheets-green font-medium hover:underline" href="/security.html">Security</a> for what is sent to the AI service.</p>
+
+          <h3 class="text-lg font-bold text-navy mb-3">Send values back to Anaplan <span class="ml-1 align-middle text-xs font-bold uppercase tracking-wide text-sheets-green-dark bg-green-light px-2 py-1 rounded-full">Early access</span></h3>
+          <ol class="list-decimal list-inside space-y-2 text-text-dark mb-4">
+            <li>In the pivot window, for a new report or through <strong>"Repivot"</strong>, tick <strong>"Allow input in this report"</strong> under Writeback, then create the pivot or apply the change</li>
+            <li>The cells Anaplan lets you change are shaded pale yellow. Type your numbers into them</li>
+            <li>Open <strong>"Review"</strong> on the sidebar's <strong>"Write-back"</strong> card, or <strong>Extensions → aPlan4Sheets → Review input sheet changes</strong></li>
+            <li>Check each changed cell against its <strong>Loaded</strong>, <strong>In Anaplan</strong> and <strong>Typed value</strong> columns, then click <strong>"Send"</strong></li>
+            <li>Wait for the confirmation. Each sent cell is read back from Anaplan before the send is reported as confirmed</li>
+          </ol>
+          <div class="callout">
+            <div class="flex items-start gap-3">
+              <svg class="w-5 h-5 callout-icon mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <p class="text-sm text-text-dark"><strong>Current limits:</strong> sending is limited to Anaplan Workspace Administrators. Input is for numeric cells in module pivot reports of up to 500 rows, 100 columns and 2,000 cells; Formatted UX, combined, grouped and linked-filter reports do not take input yet. A report with unsent edits will not refresh until you send or discard them.</p>
             </div>
           </div>
         </div>

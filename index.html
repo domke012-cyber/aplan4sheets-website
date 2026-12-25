@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>aPlan4Sheets — Anaplan Connector for Google Sheets</title>
-  <meta name="description" content="Bring Anaplan data into Google Sheets with aPlan4Sheets: saved views, pivots, UX formatting, scheduled refreshes and an AI Analyst. Mac, PC and Chromebook.">
+  <meta name="description" content="Connect Anaplan to Google Sheets with aPlan4Sheets: pivots, formatted UX pages, scheduled refreshes, dashboards, an AI Analyst and reviewed write-back.">
   <meta name="keywords" content="Anaplan, Anaplan connector, Anaplan Google, Anaplan Google Sheets, Anaplan Google Marketplace, Anaplan add-in, Anaplan Sheets connector, Anaplan Google Workspace, Anaplan pivot, Anaplan export, Anaplan reporting, FP&A, financial planning, aPlan4Sheets, Anaplan integration, Google Sheets Anaplan, Fluence XL alternative, AXL alternative, Anaplan Mac, Anaplan Chromebook, Anaplan cross-platform, Anaplan data connector, Anaplan scheduled refresh, Anaplan natural language">
   <meta name="google-site-verification" content="XcGmgdw2uWcOmCZdF6wfwlV58z6uaUyMf4L1qvAfxsQ" />
   <meta name="robots" content="index, follow">
@@ -13,7 +13,7 @@
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="aPlan4Sheets — Anaplan Connector for Google Sheets">
-  <meta property="og:description" content="Connect Anaplan to Google Sheets. Pivot views, natural language queries, automated refreshes, and AI-powered executive dashboards. Available on the Google Workspace Marketplace.">
+  <meta property="og:description" content="Connect Anaplan to Google Sheets. Pivot views, scheduled refreshes, dashboards reconciled to Anaplan, an AI Analyst and reviewed write-back. Available on the Google Workspace Marketplace.">
   <meta property="og:url" content="https://aplan4sheets.com/">
   <meta property="og:site_name" content="aPlan4Sheets">
   <meta property="og:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
@@ -24,7 +24,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="aPlan4Sheets — Anaplan Connector for Google Sheets">
-  <meta name="twitter:description" content="Pull Anaplan data into Google Sheets with one click. Pivot views, NL queries, automated refreshes, executive dashboards.">
+  <meta name="twitter:description" content="Anaplan in Google Sheets: pivot views, scheduled refreshes, dashboards, an AI Analyst and reviewed write-back to Anaplan.">
   <meta name="twitter:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -54,7 +54,7 @@
         "url": "https://aplan4sheets.com/",
         "name": "aPlan4Sheets",
         "alternateName": ["Anaplan Connector for Google Sheets"],
-        "description": "aPlan4Sheets connects Anaplan models directly to Google Sheets for pivots, saved views, scheduled refreshes, AI analysis, and executive reporting.",
+        "description": "aPlan4Sheets connects Anaplan models directly to Google Sheets for pivots, saved views, scheduled refreshes, dashboards, AI analysis, and reviewed write-back.",
         "publisher": {
           "@id": "https://aplan4sheets.com/#organization"
         },
@@ -79,7 +79,7 @@
     "applicationCategory": "BusinessApplication",
     "applicationSubCategory": "Google Workspace Marketplace add-on",
     "operatingSystem": "Web, macOS, Windows, ChromeOS, Linux",
-    "description": "Connect Anaplan to Google Sheets. Pivot views, natural language queries, automated refreshes, and AI-powered executive dashboards. Available on the Google Workspace Marketplace.",
+    "description": "Connect Anaplan to Google Sheets. Pivot views, scheduled refreshes, dashboards reconciled to Anaplan, an AI Analyst and reviewed write-back. Available on the Google Workspace Marketplace.",
     "url": "https://aplan4sheets.com/",
     "image": "https://aplan4sheets.com/assets/marketplace/og-image-v2.png",
     "installUrl": "https://workspace.google.com/marketplace/app/aplan4sheets/751768451107",
@@ -91,7 +91,7 @@
       "https://aplan4sheets.com/assets/marketplace/shot1.png",
       "https://aplan4sheets.com/assets/marketplace/shot2.png"
     ],
-    "featureList": "Anaplan pivot views, Natural language queries, Scheduled refresh, Multi-model support, Anaplan UX grid formatting, Selective nested combinations, Linked pivots, Workbook cloning, Multi-grid combinations"
+    "featureList": "Anaplan pivot views, Natural language queries, Scheduled refresh, Multi-model support, Anaplan UX grid formatting, Selective nested combinations, Linked pivots, Workbook cloning, Multi-grid combinations, Dashboards, AI Analyst, Reviewed write-back to Anaplan"
   }
   </script>
 
@@ -145,7 +145,23 @@
       "name": "What Anaplan modules are supported?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. The workflows shown here retrieve Anaplan data; exporting an AI result to Sheets is not Anaplan model write-back. Write-back of reviewed input-sheet values is in limited preview on approved models."
+        "text": "Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. Exporting an AI result to Sheets is not Anaplan model write-back; write-back is a separate step that you review and send yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do dashboards work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open Dashboards in the sidebar, choose New dashboard and describe the comparison you want, such as an expense bridge between two versions. The numbers are read from Anaplan and reconciled to Anaplan totals before the dashboard is saved. You can drill into a group, open the source rows in Sheets, refresh the dashboard, present it, and share a read-only link with people who can already open the workbook. What can be built depends on how your model is structured; a request that cannot be reconciled stops rather than guessing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I send values back to Anaplan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in early access. Tick Allow input in this report in the pivot window, type numbers into the shaded cells, review each change beside the value now in Anaplan, and send with your own Anaplan login. Every sent cell is read back from Anaplan before the send is confirmed. Sending is currently limited to Anaplan Workspace Administrators, and to numeric cells in module pivot reports of up to 2,000 cells. Anaplan refuses any cell your login may not change."
       }
     }
   ]
@@ -225,6 +241,7 @@
           <li>Install</li><li>Connect</li><li>Add a model</li><li>Create a report</li><li>Refresh</li>
         </ol>
         <p class="home-hero-note">aPlan4Sheets was founded by <a href="/about.html#founder">Ryan Domke</a>, an Anaplan Solution Architect who leads product development and support.</p>
+        <p class="home-hero-note">New in December 2026: <a href="#whats-new">dashboards, a connected AI Analyst and write-back to Anaplan →</a></p>
         <p class="home-hero-note">Want a guided introduction? <a href="mailto:ryan.domke@aplan4sheets.com?subject=aPlan4Sheets%20live%20demo">Request a live demo →</a></p>
       </div>
       <figure class="home-product-preview">
@@ -330,11 +347,68 @@
     </div>
   </section>
 
+  <!-- December 2026: dashboards, AI Analyst and write-back -->
+  <section id="whats-new" class="py-20 md:py-28 bg-white" aria-labelledby="whatsNewHeading">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center fade-in">
+        <p class="ux-kicker">New · December 2026</p>
+        <h2 id="whatsNewHeading" class="text-3xl md:text-4xl font-bold text-navy">Analyze, present and plan from the same sheet</h2>
+        <p class="mt-4 text-text-muted text-lg max-w-2xl mx-auto">Three additions sit beside your reports in the sidebar: dashboards built from a plain-English request, an AI Analyst whose answers become refreshable reports, and reviewed write-back to Anaplan.</p>
+      </div>
+      <div id="dashboards" class="pw-feature fade-in">
+        <figure class="pw-shot">
+          <img src="/assets/product/13-dashboard-bridge-preview.svg" width="1280" height="800" loading="lazy" decoding="async" alt="Illustration of a dashboard: a fictional FY27 operating expense bridge from Budget to Open Forecast by functional area, with Sales drilled down to three cost centers and View source and Present controls">
+        </figure>
+        <div class="pw-copy">
+          <h3>Dashboards from a plain-English request</h3>
+          <p>Open <strong>Dashboards</strong> in the sidebar, choose <strong>New dashboard</strong> and describe the comparison you want, such as a bridge from Budget to Open Forecast. The numbers are read from Anaplan and reconciled to Anaplan totals before the dashboard is saved.</p>
+          <ul>
+            <li>Expense, headcount and revenue comparisons between two versions</li>
+            <li>Drill from a group into accounts and cost centers, and use <strong>View source</strong> to open the exact rows in Sheets</li>
+            <li>Refresh re-reads the same scope and updates <strong>Last confirmed</strong></li>
+            <li>Present in a window or full screen, or share a read-only link with people who can already open the workbook</li>
+          </ul>
+        </div>
+      </div>
+      <div id="ai-analyst" class="pw-feature pw-feature-reverse fade-in">
+        <figure class="pw-shot">
+          <img src="/assets/product/06-ai-analyst-dialog.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="AI Analyst dialog in aPlan4Sheets, ready to answer questions about the active model before anything is exported">
+        </figure>
+        <div class="pw-copy">
+          <h3>An AI Analyst whose answers stay connected</h3>
+          <p>Ask which module holds a line item, what a formula depends on, or for the data itself by dimension and period. The answer comes back as text and a table in the model's number formats, for you to read before anything reaches the sheet.</p>
+          <ul>
+            <li><strong>Export to Sheet</strong> saves most data answers as a pivot you can refresh, repivot and link like any other report</li>
+            <li>Ask for a bridge or a comparison and the Analyst hands the request to the dashboard creator</li>
+            <li>It reads from Anaplan and never sends values to it</li>
+          </ul>
+        </div>
+      </div>
+      <div id="write-back" class="pw-feature fade-in">
+        <figure class="pw-shot">
+          <img src="/assets/product/14-writeback-review-preview.svg" width="1280" height="800" loading="lazy" decoding="async" alt="Illustration of write-back: a fictional forecast report with its editable cells shaded pale yellow, and the Write back to Anaplan window listing two changes with their Loaded, In Anaplan and Typed values above a Send 2 changes button">
+        </figure>
+        <div class="pw-copy">
+          <div><span class="ux-kicker">Early access</span></div>
+          <h3>Write-back to Anaplan, with a review step</h3>
+          <p>Tick <strong>Allow input in this report</strong> in the pivot window and the cells Anaplan lets you change are shaded pale yellow. Type your numbers, review each change beside the value now in Anaplan, and send with your own Anaplan login. Every sent cell is read back from Anaplan before the send is confirmed.</p>
+          <ul>
+            <li>Works on any model you can reach; sending is currently limited to Anaplan Workspace Administrators</li>
+            <li>Numeric cells in module pivot reports of up to 2,000 cells; formulas, totals and read-only periods stay locked</li>
+            <li>A refresh never overwrites edits you have not sent</li>
+            <li>Formatted UX, combined, grouped and linked-filter reports do not take input yet</li>
+          </ul>
+        </div>
+      </div>
+      <p class="ux-note">Dashboard and write-back images are illustrations; the AI Analyst image is a product screenshot · Fictional model and figures · What a dashboard can show depends on how your model is built, and a request that cannot be reconciled stops rather than guessing · <a href="/security.html">How AI features and write-back handle data →</a></p>
+    </div>
+  </section>
+
   <!-- Latest connected-reporting workflows -->
   <section id="latest" class="py-20 md:py-28 bg-gray-50">
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center fade-in">
-        <p class="text-sm font-semibold text-sheets-green uppercase tracking-wide mb-3">Latest workflows · October 2026</p>
+        <p class="text-sm font-semibold text-sheets-green uppercase tracking-wide mb-3">Report building</p>
         <h2 class="text-3xl md:text-4xl font-bold text-navy">Build the report you actually need</h2>
         <p class="mt-4 text-text-muted text-lg max-w-2xl mx-auto">Choose exact nested combinations, keep connected views in sync, and reuse your reporting setup across workbooks.</p>
       </div>
@@ -350,11 +424,6 @@
           <div><h3 class="text-xl font-bold text-navy">Reuse your workbook setup</h3><p class="mt-2 text-text-muted leading-relaxed">Clone a connected workbook with its saved-view and pivot configurations, then reconnect under the receiving user's own access.</p></div>
         </div>
       </div>
-      <div class="mt-10 p-6 rounded-xl border border-gray-200 bg-white fade-in">
-        <h3 class="text-lg font-bold text-navy">AI Analyst, with a review step</h3>
-        <p class="mt-2 text-text-muted text-sm leading-relaxed">Ask about model structure and data, review the answer, and explicitly export a result to Sheets. The Claude handoff is a pilot that requires a configured Claude connector; availability depends on your environment. It is not unattended Anaplan write-back.</p>
-        <a href="/demo/llm-agent.html" class="mt-3 inline-flex text-sheets-green text-sm font-semibold">See the illustrative AI workflow →</a>
-      </div>
     </div>
   </section>
 
@@ -363,7 +432,7 @@
     <div class="max-w-6xl mx-auto px-6">
       <div class="text-center fade-in">
         <h2 class="text-3xl md:text-4xl font-bold text-navy">Your complete Anaplan suite for Google</h2>
-        <p class="mt-4 text-text-muted text-lg max-w-2xl mx-auto">From natural language queries to executive dashboards — everything your FP&A team needs, right inside Google Sheets and Slides.</p>
+        <p class="mt-4 text-text-muted text-lg max-w-2xl mx-auto">From natural language queries to dashboards and reviewed write-back — everything your FP&A team needs, right inside Google Sheets and Slides.</p>
       </div>
       <div class="mt-16 grid md:grid-cols-2 lg:grid-cols-4 gap-8">
         <!-- Feature 1 -->
@@ -374,7 +443,7 @@
             </svg>
           </div>
           <h3 class="text-lg font-bold text-navy mb-2">Ask in plain English</h3>
-          <p class="text-text-muted leading-relaxed text-sm">Query your Anaplan models with natural language. Ask "What were Q1 expenses by department?" and review an answer with model context and results you can export.</p>
+          <p class="text-text-muted leading-relaxed text-sm">Query your Anaplan models with natural language. Ask "What were Q1 expenses by department?" and review an answer with model context and results you can export as a refreshable report.</p>
         </div>
         <!-- Feature 2 -->
         <div class="fade-in text-center">
@@ -393,8 +462,8 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5M9 11.25v1.5M12 9v3.75m3-6v6"/>
             </svg>
           </div>
-          <h3 class="text-lg font-bold text-navy mb-2">Quick dashboards & slides</h3>
-          <p class="text-text-muted leading-relaxed text-sm">Use connected data for Google Sheets charts and Google Slides reporting. Review AI-generated KPIs, findings, and narrative before sharing.</p>
+          <h3 class="text-lg font-bold text-navy mb-2">Dashboards & slides</h3>
+          <p class="text-text-muted leading-relaxed text-sm">Describe a comparison and get a dashboard reconciled to Anaplan totals, or send a report to Google Slides and review the AI-generated summary before sharing.</p>
         </div>
         <!-- Feature 4 -->
         <div class="fade-in text-center">
@@ -446,7 +515,7 @@
             </svg>
           </div>
           <h3 class="text-lg font-bold text-navy mb-2">Anaplan UX formatting</h3>
-          <p class="text-text-muted text-sm leading-relaxed">Bring supported Anaplan UX grid styles (hierarchy emphasis, number formats, conditional colours and summary rows) into Sheets. Build dashboards fast — no reformatting from scratch.</p>
+          <p class="text-text-muted text-sm leading-relaxed">Bring supported Anaplan UX grid styles (hierarchy emphasis, number formats, conditional colours and summary rows) into Sheets. No reformatting from scratch.</p>
         </div>
         <!-- Feature 4 -->
         <div class="fade-in bg-white rounded-xl p-7 border border-gray-100 hover:border-sheets-green/30 hover:shadow-lg transition-all">
@@ -465,8 +534,8 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
             </svg>
           </div>
-          <h3 class="text-lg font-bold text-navy mb-2">Enterprise AI exploration</h3>
-          <p class="text-text-muted text-sm leading-relaxed">Ask about modules, formulas, dependencies, and data using the AI Analyst. Review results before exporting to Sheets; see our Privacy Policy for AI data handling.</p>
+          <h3 class="text-lg font-bold text-navy mb-2">AI Analyst</h3>
+          <p class="text-text-muted text-sm leading-relaxed">Ask about modules, formulas, dependencies, and data. Review the answer, then export it as a refreshable pivot or hand a comparison to the dashboard creator; see our Privacy Policy for AI data handling.</p>
         </div>
         <!-- Feature 6 -->
         <div class="fade-in bg-white rounded-xl p-7 border border-gray-100 hover:border-sheets-green/30 hover:shadow-lg transition-all">
@@ -477,6 +546,36 @@
           </div>
           <h3 class="text-lg font-bold text-navy mb-2">Linked configs &amp; cloning</h3>
           <p class="text-text-muted text-sm leading-relaxed">Sync page dimensions across multiple connections via linked configs. Clone existing connections to spin up new views in seconds.</p>
+        </div>
+        <!-- Feature 7 -->
+        <div class="fade-in bg-white rounded-xl p-7 border border-gray-100 hover:border-sheets-green/30 hover:shadow-lg transition-all">
+          <div class="w-11 h-11 bg-green-light rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-sheets-green" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M6 20v-7m6 7V5m6 15v-10"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Dashboards</h3>
+          <p class="text-text-muted text-sm leading-relaxed">Build version comparisons and bridges from a plain-English request. Totals are reconciled to Anaplan, every figure drills to its source rows, and a saved dashboard can be refreshed, presented and shared with the workbook.</p>
+        </div>
+        <!-- Feature 8 -->
+        <div class="fade-in bg-white rounded-xl p-7 border border-gray-100 hover:border-sheets-green/30 hover:shadow-lg transition-all">
+          <div class="w-11 h-11 bg-green-light rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-sheets-green" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 16V4m0 0L8 8m4-4l4 4M4 15v3a2 2 0 002 2h12a2 2 0 002-2v-3"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Reviewed write-back</h3>
+          <p class="text-text-muted text-sm leading-relaxed">In early access: type numbers into a report, review each change against Anaplan, and send with your own login. Sent cells are read back from Anaplan to confirm them. Currently for Anaplan Workspace Administrators.</p>
+        </div>
+        <!-- Feature 9 -->
+        <div class="fade-in bg-white rounded-xl p-7 border border-gray-100 hover:border-sheets-green/30 hover:shadow-lg transition-all">
+          <div class="w-11 h-11 bg-green-light rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-sheets-green" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h18v12H3zM12 16v4m-4 0h8"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy mb-2">Export to Slides</h3>
+          <p class="text-text-muted text-sm leading-relaxed">Send a connected report to Google Slides for board and review decks. Review the AI-generated summary before sharing.</p>
         </div>
       </div>
     </div>
@@ -702,7 +801,25 @@
             <span class="faq-icon text-2xl text-text-muted leading-none select-none" aria-hidden="true">+</span>
           </summary>
           <div class="faq-answer">
-            <p class="px-6 pb-5 text-text-muted leading-relaxed">Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. The workflows shown here retrieve Anaplan data; exporting an AI result to Sheets is not Anaplan model write-back. Write-back of reviewed input-sheet values is in limited preview on approved models.</p>
+            <p class="px-6 pb-5 text-text-muted leading-relaxed">Connect accessible Anaplan modules, saved views, exports, and supported UX grid widgets. Configure rows, columns, page selectors, line-item selections, and compatible combined grids. Availability depends on source structure and Anaplan permissions. Exporting an AI result to Sheets is not Anaplan model write-back; write-back is a separate step that you review and send yourself.</p>
+          </div>
+        </details>
+        <details id="faq-dashboards" class="faq-item border border-gray-200 rounded-xl">
+          <summary class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-semibold text-navy pr-4">How do dashboards work?</span>
+            <span class="faq-icon text-2xl text-text-muted leading-none select-none" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p class="px-6 pb-5 text-text-muted leading-relaxed">Open Dashboards in the sidebar, choose New dashboard and describe the comparison you want, such as an expense bridge between two versions. The numbers are read from Anaplan and reconciled to Anaplan totals before the dashboard is saved. You can drill into a group, open the source rows in Sheets, refresh the dashboard, present it, and share a read-only link with people who can already open the workbook. What can be built depends on how your model is structured; a request that cannot be reconciled stops rather than guessing.</p>
+          </div>
+        </details>
+        <details id="faq-writeback" class="faq-item border border-gray-200 rounded-xl">
+          <summary class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left">
+            <span class="font-semibold text-navy pr-4">Can I send values back to Anaplan?</span>
+            <span class="faq-icon text-2xl text-text-muted leading-none select-none" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p class="px-6 pb-5 text-text-muted leading-relaxed">Yes, in early access. Tick Allow input in this report in the pivot window, type numbers into the shaded cells, review each change beside the value now in Anaplan, and send with your own Anaplan login. Every sent cell is read back from Anaplan before the send is confirmed. Sending is currently limited to Anaplan Workspace Administrators, and to numeric cells in module pivot reports of up to 2,000 cells. Anaplan refuses any cell your login may not change.</p>
           </div>
         </details>
       </div>
