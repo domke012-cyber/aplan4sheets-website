@@ -38,7 +38,7 @@ test('terms describe retrieval and do not promise automatic erasure on terminati
   try {
     const d = dom.window.document;
     assert.match(text(section(d, '2. Description of Service')), /retrieves authorized Anaplan data into Google Sheets/);
-    assert.match(text(section(d, '2. Description of Service')), /models approved for write-back, sends values you review and approve/);
+    assert.match(text(section(d, '2. Description of Service')), /where write-back is available to you, sends values you review and approve/);
     const termination = section(d, '8. Termination');
     assert.match(text(termination), /disable or delete scheduled refreshes and check the result, then sign out/);
     assert.match(text(termination), /does not automatically delete all stored authentication, configuration, or operational records/);
@@ -79,7 +79,7 @@ test('factual update preserves current-domain policy links, support, dates, and 
     assert.match(source, /href=['"]\/privacy\.html['"]/);
     assert.match(source, /href=['"]\/terms\.html['"]/);
   }
-  assert.match(read('privacy.html'), /Last Updated: November 29, 2026/);
-  assert.match(read('terms.html'), /Effective Date: September 2, 2025 · Last Updated: November 29, 2026/);
+  assert.match(read('privacy.html'), /Last Updated: December 25, 2026/);
+  assert.match(read('terms.html'), /Effective Date: September 2, 2025 · Last Updated: December 25, 2026/);
   assert.match(read('guide.html'), /marketplace\/app\/aplan4sheets\/751768451107/);
 });

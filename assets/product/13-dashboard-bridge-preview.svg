@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-labelledby="t d" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title id="t">Illustration of an aPlan4Sheets dashboard</title>
+  <desc id="d">A fictional FY27 operating expense bridge from Budget to Open Forecast, grouped by functional area, with the largest movement drilled down to cost centers.</desc>
+  <rect width="1280" height="800" fill="#eef2f7"/>
+  <rect x="40" y="40" width="1200" height="720" rx="18" fill="#ffffff" stroke="#d5dfeb"/>
+
+  <!-- Header -->
+  <text x="76" y="92" font-size="13" font-weight="700" fill="#0b7544" letter-spacing="1.2">DASHBOARD · NORTHSTAR PLANNING</text>
+  <text x="76" y="126" font-size="26" font-weight="700" fill="#1a2744">FY27 operating expense bridge</text>
+  <text x="76" y="152" font-size="15" fill="#52647b">Budget to Open Forecast · GAAP · USD millions</text>
+  <text x="920" y="96" font-size="13" fill="#52647b" text-anchor="end">Last confirmed Dec 16, 2026</text>
+  <rect x="940" y="74" width="124" height="36" rx="8" fill="#ffffff" stroke="#c5d0de"/>
+  <text x="1002" y="97" font-size="14" font-weight="600" fill="#1a2744" text-anchor="middle">View source</text>
+  <rect x="1076" y="74" width="128" height="36" rx="8" fill="#1a2744"/>
+  <text x="1140" y="97" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Present</text>
+
+  <!-- View tabs -->
+  <line x1="76" y1="204" x2="1204" y2="204" stroke="#e5ebf2"/>
+  <text x="76" y="192" font-size="15" font-weight="700" fill="#1a2744">By functional area</text>
+  <rect x="76" y="201" width="138" height="3" rx="1.5" fill="#0b8043"/>
+  <text x="246" y="192" font-size="15" fill="#52647b">By executive</text>
+  <text x="368" y="192" font-size="15" fill="#52647b">By driver</text>
+
+  <!-- Opening, closing, change -->
+  <rect x="76" y="228" width="250" height="104" rx="12" fill="#f6f8fb" stroke="#e5ebf2"/>
+  <text x="96" y="258" font-size="13" font-weight="600" fill="#52647b">Budget</text>
+  <text x="96" y="304" font-size="34" font-weight="700" fill="#1a2744">$42.0M</text>
+  <text x="345" y="290" font-size="24" fill="#8a99ad" text-anchor="middle">→</text>
+  <rect x="364" y="228" width="250" height="104" rx="12" fill="#f6f8fb" stroke="#e5ebf2"/>
+  <text x="384" y="258" font-size="13" font-weight="600" fill="#52647b">Open Forecast</text>
+  <text x="384" y="304" font-size="34" font-weight="700" fill="#1a2744">$48.2M</text>
+  <rect x="652" y="228" width="250" height="104" rx="12" fill="#f6f8fb" stroke="#e5ebf2"/>
+  <text x="672" y="258" font-size="13" font-weight="600" fill="#52647b">Change</text>
+  <text x="672" y="304" font-size="34" font-weight="700" fill="#1a2744">+$6.2M</text>
+  <path d="M826 296 l7 -12 l7 12 z" fill="#dc3c3d"/>
+  <text x="846" y="298" font-size="13" font-weight="600" fill="#1a2744">+14.8%</text>
+  <text x="826" y="318" font-size="12" fill="#52647b">Unfavorable</text>
+
+  <!-- Movements chart -->
+  <text x="76" y="380" font-size="16" font-weight="700" fill="#1a2744">Movements from Budget to Open Forecast</text>
+  <path d="M506 372 l6 -10 l6 10 z" fill="#dc3c3d"/>
+  <text x="524" y="374" font-size="12" fill="#52647b">Increase</text>
+  <path d="M592 362 l6 10 l6 -10 z" fill="#0aac23"/>
+  <text x="610" y="374" font-size="12" fill="#52647b">Decrease</text>
+
+  <g font-size="14" fill="#1a2744">
+    <text x="246" y="431" text-anchor="end">Sales</text>
+    <text x="246" y="495" text-anchor="end">Research &amp; Development</text>
+    <text x="246" y="559" text-anchor="end">General &amp; Administrative</text>
+    <text x="246" y="623" text-anchor="end">Marketing</text>
+    <text x="246" y="687" text-anchor="end">Customer Success</text>
+  </g>
+  <!-- gridlines: $1M = 80px, zero at x=340 -->
+  <g stroke="#e7e7e7">
+    <line x1="420" y1="398" x2="420" y2="712"/>
+    <line x1="500" y1="398" x2="500" y2="712"/>
+    <line x1="580" y1="398" x2="580" y2="712"/>
+  </g>
+  <line x1="340" y1="398" x2="340" y2="712" stroke="#c2c2c2"/>
+  <g font-size="11" fill="#666666" text-anchor="middle">
+    <text x="340" y="732">0</text><text x="420" y="732">+1</text><text x="500" y="732">+2</text><text x="580" y="732">+3</text>
+  </g>
+  <!-- bars -->
+  <path d="M340 412 h252 a4 4 0 0 1 4 4 v20 a4 4 0 0 1 -4 4 h-252 z" fill="#dc3c3d"/>
+  <text x="606" y="431" font-size="14" font-weight="600" fill="#1a2744">+3.2</text>
+  <path d="M340 476 h188 a4 4 0 0 1 4 4 v20 a4 4 0 0 1 -4 4 h-188 z" fill="#dc3c3d"/>
+  <text x="542" y="495" font-size="14" font-weight="600" fill="#1a2744">+2.4</text>
+  <path d="M340 540 h124 a4 4 0 0 1 4 4 v20 a4 4 0 0 1 -4 4 h-124 z" fill="#dc3c3d"/>
+  <text x="478" y="559" font-size="14" font-weight="600" fill="#1a2744">+1.6</text>
+  <path d="M340 604 h-44 a4 4 0 0 0 -4 4 v20 a4 4 0 0 0 4 4 h44 z" fill="#0aac23"/>
+  <text x="350" y="623" font-size="14" font-weight="600" fill="#1a2744">−0.6</text>
+  <path d="M340 668 h-28 a4 4 0 0 0 -4 4 v20 a4 4 0 0 0 4 4 h28 z" fill="#0aac23"/>
+  <text x="350" y="687" font-size="14" font-weight="600" fill="#1a2744">−0.4</text>
+
+  <!-- Drill-down panel -->
+  <rect x="700" y="356" width="504" height="368" rx="14" fill="#f6f8fb" stroke="#e5ebf2"/>
+  <text x="724" y="390" font-size="12" font-weight="700" fill="#52647b" letter-spacing="1">DRILL-DOWN</text>
+  <text x="724" y="420" font-size="18" font-weight="700" fill="#1a2744">Sales · +$3.2M</text>
+  <text x="1180" y="420" font-size="13" font-weight="600" fill="#0b7544" text-anchor="end">← All functional areas</text>
+  <g font-size="13" font-weight="600" fill="#52647b">
+    <text x="724" y="462">Cost center</text>
+    <text x="930" y="462" text-anchor="end">Budget</text>
+    <text x="1050" y="462" text-anchor="end">Open Forecast</text>
+    <text x="1180" y="462" text-anchor="end">Change</text>
+  </g>
+  <line x1="724" y1="474" x2="1180" y2="474" stroke="#d5dfeb"/>
+  <g font-size="14" fill="#1a2744">
+    <text x="724" y="506">1020 Field Sales East</text>
+    <text x="930" y="506" text-anchor="end">5.8</text><text x="1050" y="506" text-anchor="end">7.2</text><text x="1180" y="506" text-anchor="end" font-weight="600">+1.4</text>
+    <line x1="724" y1="522" x2="1180" y2="522" stroke="#e5ebf2"/>
+    <text x="724" y="554">1030 Field Sales West</text>
+    <text x="930" y="554" text-anchor="end">5.1</text><text x="1050" y="554" text-anchor="end">6.2</text><text x="1180" y="554" text-anchor="end" font-weight="600">+1.1</text>
+    <line x1="724" y1="570" x2="1180" y2="570" stroke="#e5ebf2"/>
+    <text x="724" y="602">1090 Sales Operations</text>
+    <text x="930" y="602" text-anchor="end">2.3</text><text x="1050" y="602" text-anchor="end">3.0</text><text x="1180" y="602" text-anchor="end" font-weight="600">+0.7</text>
+    <line x1="724" y1="618" x2="1180" y2="618" stroke="#d5dfeb"/>
+    <text x="724" y="650" font-weight="700">Sales</text>
+    <text x="930" y="650" text-anchor="end" font-weight="700">13.2</text><text x="1050" y="650" text-anchor="end" font-weight="700">16.4</text><text x="1180" y="650" text-anchor="end" font-weight="700">+3.2</text>
+  </g>
+  <text x="724" y="698" font-size="13" fill="#52647b">Totals reconciled to Anaplan · View source opens the rows in Sheets</text>
+</svg>

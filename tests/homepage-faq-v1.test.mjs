@@ -9,7 +9,7 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const text = node => node.textContent.replace(/\s+/g, ' ').trim();
 const openHome = () => new JSDOM(read('index.html'), { url: 'https://aplan4sheets.com/' });
 
-test('The six FAQs use native disclosures that open independently without JavaScript', () => {
+test('The eight FAQs use native disclosures that open independently without JavaScript', () => {
   const dom = openHome();
   try {
     const d = dom.window.document;
@@ -18,8 +18,8 @@ test('The six FAQs use native disclosures that open independently without JavaSc
     assert.equal(section.getAttribute('aria-labelledby'), 'faqHeading');
     assert.equal(d.getElementById('faqHeading').tagName, 'H2');
     const items = [...section.querySelectorAll('details.faq-item')];
-    assert.equal(items.length, 6);
-    assert.equal(new Set(items.map(item => item.id)).size, 6);
+    assert.equal(items.length, 8);
+    assert.equal(new Set(items.map(item => item.id)).size, 8);
     assert.ok(items.every(item => /^faq-/.test(item.id)));
     for (const item of items) {
       const summary = item.firstElementChild;
@@ -49,7 +49,7 @@ test('FAQ answers use native disclosure visibility without hidden fields or heig
   try {
     const d = dom.window.document;
     const answers = [...d.querySelectorAll('#faq details.faq-item > .faq-answer')];
-    assert.equal(answers.length, 6);
+    assert.equal(answers.length, 8);
     for (const answer of answers) {
       assert.equal(answer.hasAttribute('hidden'), false);
       assert.equal(answer.hasAttribute('aria-hidden'), false);
@@ -70,7 +70,7 @@ test('FAQ answers use native disclosure visibility without hidden fields or heig
   } finally { dom.window.close(); }
 });
 
-test('FAQ structured data exactly matches all six visible questions and answers', () => {
+test('FAQ structured data exactly matches all eight visible questions and answers', () => {
   const dom = openHome();
   try {
     const d = dom.window.document;
@@ -82,7 +82,7 @@ test('FAQ structured data exactly matches all six visible questions and answers'
       name: text(item.querySelector('summary > span:first-child')),
       acceptedAnswer: { '@type': 'Answer', text: text(item.querySelector('.faq-answer')) }
     }));
-    assert.equal(expected.length, 6);
+    assert.equal(expected.length, 8);
     assert.deepEqual(faqs[0].mainEntity, expected);
     assert.doesNotMatch(text(d.getElementById('faq')), /\baPlan4S\b/);
   } finally { dom.window.close(); }
