@@ -35,7 +35,7 @@ test('write-back limits are stated where the feature is explained', () => {
 test('no page says an AI feature writes to Anaplan, and the Claude handoff is not advertised', () => {
   assert.match(read('index.html'), /never sends values to it/);
   assert.match(read('security.html'), /No AI feature can send values to Anaplan/);
-  for (const f of ['index.html', 'about.html', 'guide.html', 'blog/anaplan-google-sheets-vs-excel.html']) assert.doesNotMatch(read(f), /Claude/, f);
+  for (const f of ['index.html', 'about.html', 'guide.html', 'demos.html', 'demo.html', 'blog/anaplan-google-sheets-vs-excel.html']) assert.doesNotMatch(read(f), /Claude/, f);
 });
 
 test('dashboards are described by what shipped: reconciled comparisons, source drill, workbook-gated sharing', () => {

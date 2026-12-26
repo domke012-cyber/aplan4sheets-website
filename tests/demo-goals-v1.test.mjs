@@ -77,7 +77,7 @@ test('The library distinguishes admin setup, connector users, and focused report
     assert.match(text(card('discovery')), /focused tour covers choosing a combined grid/);
     assert.match(text(card('ux-formatting')), /formatting options/);
     assert.match(text(card('schedule')), /timing is approximate/);
-    assert.match(text(card('llm-agent')), /separately configured pilot/);
+    assert.doesNotMatch(text(card('llm-agent')), /Claude/);
     for (const slug of ['dashboards', 'write-back']) {
       assert.equal(text(card(slug).querySelector('.demo-format')), 'Self-paced · silent');
       assert.match(text(card(slug)), /No narration; each step has written notes/);
