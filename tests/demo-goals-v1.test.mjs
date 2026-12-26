@@ -12,10 +12,11 @@ const groups = {
   'get-connected': ['marketplace-install', 'oauth-client', 'oauth-setup', 'setup'],
   'build-reports': ['pivot-workflow', 'formatted-ux', 'budget-review', 'pivot', 'exports', 'nested-selections', 'multi-module', 'discovery', 'ux-formatting'],
   automate: ['schedule'],
-  'explore-ai': ['llm-agent']
+  'explore-ai': ['llm-agent'],
+  'analyze-plan': ['dashboards', 'write-back']
 };
 
-test('Four native goal links reach complete, permanently available groups without filtering scripts', () => {
+test('Five native goal links reach complete, permanently available groups without filtering scripts', () => {
   const dom = readPage();
   try {
     const d = dom.window.document;
@@ -42,7 +43,8 @@ test('Four native goal links reach complete, permanently available groups withou
       }
       assert.ok(section.querySelector('a[href="#choose-goal"]'));
     }
-    assert.equal(d.querySelectorAll('#demoGrid [data-walkthrough]').length, 15);
+    assert.equal(d.querySelectorAll('#demoGrid [data-walkthrough]').length, 17);
+    for (const [id, slugs] of Object.entries(groups)) assert.equal(text(d.querySelector(`#${id} .demo-group-count`)), slugs.length === 1 ? '1 walkthrough' : `${slugs.length} walkthroughs`);
     assert.equal(d.querySelector('[role="tab"], [role="tablist"], [role="tabpanel"]'), null);
     assert.equal(d.querySelector('#demoGrid button'), null);
   } finally { dom.window.close(); }
@@ -57,9 +59,9 @@ test('Structured demo list matches the visible cards exactly, including installa
     const expected = [...d.querySelectorAll('#demoGrid [data-walkthrough]')].map((card, index) => ({
       '@type': 'ListItem', position: index + 1, name: text(card.querySelector('h3')), url: card.href
     }));
-    assert.equal(list.numberOfItems, 15);
+    assert.equal(list.numberOfItems, 17);
     assert.deepEqual(list.itemListElement, expected);
-    assert.equal(new Set(expected.map(item => item.url)).size, 15);
+    assert.equal(new Set(expected.map(item => item.url)).size, 17);
   } finally { dom.window.close(); }
 });
 
@@ -75,7 +77,12 @@ test('The library distinguishes admin setup, connector users, and focused report
     assert.match(text(card('discovery')), /focused tour covers choosing a combined grid/);
     assert.match(text(card('ux-formatting')), /formatting options/);
     assert.match(text(card('schedule')), /timing is approximate/);
-    assert.match(text(card('llm-agent')), /separately configured pilot/);
+    assert.doesNotMatch(text(card('llm-agent')), /Claude/);
+    for (const slug of ['dashboards', 'write-back']) {
+      assert.equal(text(card(slug).querySelector('.demo-format')), 'Self-paced · silent');
+      assert.match(text(card(slug)), /No narration; each step has written notes/);
+    }
+    assert.match(text(card('write-back').querySelector('.demo-audience')), /Workspace Administrators · early access/);
     assert.match(text(d.querySelector('.demo-simulation-note')), /simulations using fictional data/);
     assert.match(text(d.querySelector('.demo-simulation-note')), /No sign-in is needed/);
     for (const card of d.querySelectorAll('[data-walkthrough]')) {
@@ -99,6 +106,7 @@ test('Goal grouping preserves the connected setup path and existing resource des
     ]);
     assert.ok(d.querySelector('link[href="/assets/site-v1.css"]'));
     assert.ok(d.querySelector('link[href="/assets/demo-goals-v1.css"]'));
+    assert.ok(d.querySelector('link[href="/assets/demo-goals-v1.css"] + link[href="/assets/demo-goals-v2.css"]'), 'The five-link navigation layer loads after v1');
     assert.ok(d.querySelector('link[href="/assets/content-reveal-v1.css"]'));
     assert.ok(d.querySelector('script[src="/assets/content-reveal-v1.js"][defer]'));
     assert.doesNotMatch(source, /new IntersectionObserver|\.fade-in\s*\{/);

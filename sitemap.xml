@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://aplan4sheets.com/demos.html</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -165,6 +165,18 @@
   <url>
     <loc>https://aplan4sheets.com/demo/exports.html</loc>
     <lastmod>2026-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aplan4sheets.com/demo/dashboards.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aplan4sheets.com/demo/write-back.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

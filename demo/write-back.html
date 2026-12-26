@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write-back with Review — aPlan4Sheets Demo</title>
+  <meta name="description" content="Follow early-access write-back from a report in Google Sheets: allow input, type two numbers, review them against Anaplan, send and see the read-back confirmation. A silent, self-paced illustration with fictional data.">
+  <link rel="canonical" href="https://aplan4sheets.com/demo/write-back.html">
+  <meta property="og:title" content="Write-back with Review — aPlan4Sheets">
+  <meta property="og:description" content="A silent, self-paced example of typing numbers into a report, reviewing each change beside the value in Anaplan, and sending with a read-back confirmation. Early access.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aplan4sheets.com/demo/write-back.html">
+  <meta property="og:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="../assets/demo-responsive-v2.css">
+  <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
+  <link rel="stylesheet" href="../assets/walkthrough-journey-v1.css">
+  <link rel="stylesheet" href="../assets/walkthrough-silent-v1.css">
+  <link rel="stylesheet" href="../assets/write-back-v1.css">
+  <script src="../assets/demo-player-v3.js"></script>
+  <script src="../assets/walkthrough-silent-v1.js"></script>
+  <script src="../assets/write-back-data-v1.js"></script>
+  <script src="../assets/write-back-v1.js"></script>
+</head>
+<body class="silent-walkthrough write-back-demo">
+  <nav class="sw-site-nav" aria-label="Website"><a class="sw-brand" href="/">aPlan4Sheets</a><a href="/demos.html">← All walkthroughs</a></nav>
+  <div class="demo-controls" aria-label="Walkthrough controls">
+    <button id="playBtn" type="button">Start walkthrough →</button>
+    <button id="restartBtn" type="button">↻ Restart</button>
+    <span class="step-indicator">Step <span id="stepNum">1</span> / 8 · <span id="stepLabel">Allow input</span></span>
+  </div>
+  <div class="global-progress" aria-hidden="true"><div id="globalProgress"></div></div>
+  <main class="browser-frame">
+    <header class="sw-intro"><div><p class="sw-kicker">ANALYZE AND PLAN · 8 SILENT STEPS</p><h1>Write-back with review <span class="sw-early">EARLY ACCESS</span></h1><p>Type numbers into a report, review each change beside the value now in Anaplan, then send. Every sent cell is read back from Anaplan before the send is confirmed.</p></div><span class="sw-preview-label">Illustrative simulation · not a live model</span></header>
+    <div class="sw-lesson-layout">
+      <section class="sw-lesson" aria-labelledby="lessonHeading">
+        <p class="sw-kicker" id="lessonCount">STEP 01 OF 08</p>
+        <h2 id="lessonHeading">Turn input on in the pivot window.</h2>
+        <p id="lessonTip"></p>
+        <ol class="sw-step-rail" id="stepRail" aria-label="Walkthrough stages"></ol>
+        <p class="sw-lesson-note">Use Start walkthrough, then Next step. This walkthrough has no narration; each step's notes appear under the controls. The connector controls are read-only illustrations.</p>
+      </section>
+      <section class="sw-demo-window" aria-label="Illustrative Google Sheets and connector screen"><div id="writeBackStage"></div></section>
+    </div>
+    <footer class="sw-footer"><p>This is an illustrative simulation, not a live model. Nothing is sent to Anaplan and no spreadsheet is changed. Northstar Planning and all figures are fictional. The installed connector may arrange its controls differently.</p><p id="writeBackLimits">Write-back is in early access. Sending is currently limited to Anaplan Workspace Administrators. Input is for numeric cells in module pivot reports of up to 500 rows, 100 columns and 2,000 cells. Formatted UX, combined, grouped and linked-filter reports do not take input yet.</p><p><a href="/guide.html#go-further">Read the write-back steps in the guide →</a> · <a href="/security.html#write-back">How write-back handles data →</a></p></footer>
+    <noscript><p>Enable JavaScript to run the walkthrough, or follow the write-back steps in the guide.</p></noscript>
+  </main>
+  <script>
+    const demoPlayer = WriteBackDemo.create();
+    demoPlayer.mount();
+  </script>
+</body>
+</html>

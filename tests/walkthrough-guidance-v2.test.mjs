@@ -56,7 +56,8 @@ for (const file of demos) test(file + ': each narrated step waits for one clear 
         cues[0].click(); cues[0].click(); // A fast double click cannot skip a scene.
       }
     }
-    assert.equal(f.played.length, f.player.scenes.length);
+    // Silent walkthroughs (dashboards, write-back) ship without clips and must stay silent.
+    assert.equal(f.played.length, f.player.clips.length ? f.player.scenes.length : 0);
     assert.equal(f.player.jobs.size, 0); assert.deepEqual(f.errors, []);
   } finally { f.close(); }
 });

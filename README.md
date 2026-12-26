@@ -141,6 +141,27 @@ This is instrumentation preparation, not a deployed analytics service.
 
 ## Release
 
+### Dashboard and write-back walkthroughs — December 25, 2026
+
+`/demo/dashboards.html` (9 steps) and `/demo/write-back.html` (8 steps) are
+silent, self-paced walkthroughs in a new "Analyze and plan" group on
+`demos.html`. They run on the shared v3 player through
+`assets/walkthrough-silent-v1.js`, which rewords the player status for a
+walkthrough without clips, hides Replay voice, and renders the lesson panel;
+`assets/walkthrough-silent-v1.css` is their shared shell. Each has versioned
+`*-data-v1.js`, `*-v1.js` and `*-v1.css` files and loads no audio. Narration
+would need new clips, a public script and a new asset version.
+
+Both use the fictional Northstar Planning model and reuse the figures in
+`assets/product/13-dashboard-bridge-preview.svg` and
+`14-writeback-review-preview.svg`; the tests fail if the walkthroughs and the
+home page illustrations disagree or the figures stop reconciling. Write-back
+copy keeps the public limits: early access, sending by Anaplan Workspace
+Administrators, numeric cells in module pivot reports of up to 500 rows, 100
+columns and 2,000 cells. Typed text and numbers animate only through the
+player's pausable timers and appear at once under reduced motion.
+`assets/demo-goals-v2.css` layers the five-link goal navigation over v1.
+
 ### Anaplan Administration OAuth client demo — October 26, 2026
 
 `/demo/oauth-client.html` adds eight narrated steps for a tenant security

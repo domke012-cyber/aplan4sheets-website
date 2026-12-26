@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create a Dashboard — aPlan4Sheets Demo</title>
+  <meta name="description" content="Follow an aPlan4Sheets dashboard from a plain-English request to a reconciled bridge in Google Sheets, with drill-down, View source, refresh and Present. A silent, self-paced illustration with fictional data.">
+  <link rel="canonical" href="https://aplan4sheets.com/demo/dashboards.html">
+  <meta property="og:title" content="Create a Dashboard — aPlan4Sheets">
+  <meta property="og:description" content="A silent, self-paced example of requesting a Budget to Open Forecast bridge, drilling into cost centers, opening the source rows and presenting.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aplan4sheets.com/demo/dashboards.html">
+  <meta property="og:image" content="https://aplan4sheets.com/assets/marketplace/og-image-v2.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="../assets/demo-responsive-v2.css">
+  <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
+  <link rel="stylesheet" href="../assets/walkthrough-journey-v1.css">
+  <link rel="stylesheet" href="../assets/walkthrough-silent-v1.css">
+  <link rel="stylesheet" href="../assets/dashboards-v1.css">
+  <script src="../assets/demo-player-v3.js"></script>
+  <script src="../assets/walkthrough-silent-v1.js"></script>
+  <script src="../assets/dashboards-data-v1.js"></script>
+  <script src="../assets/dashboards-v1.js"></script>
+</head>
+<body class="silent-walkthrough dashboards-demo">
+  <nav class="sw-site-nav" aria-label="Website"><a class="sw-brand" href="/">aPlan4Sheets</a><a href="/demos.html">← All walkthroughs</a></nav>
+  <div class="demo-controls" aria-label="Walkthrough controls">
+    <button id="playBtn" type="button">Start walkthrough →</button>
+    <button id="restartBtn" type="button">↻ Restart</button>
+    <span class="step-indicator">Step <span id="stepNum">1</span> / 9 · <span id="stepLabel">Open Dashboards</span></span>
+  </div>
+  <div class="global-progress" aria-hidden="true"><div id="globalProgress"></div></div>
+  <main class="browser-frame">
+    <header class="sw-intro"><div><p class="sw-kicker">ANALYZE AND PLAN · 9 SILENT STEPS</p><h1>Create a dashboard</h1><p>Describe a comparison in plain English, review the reconciled bridge, drill to the source rows and present it.</p></div><span class="sw-preview-label">Illustrative simulation · not a live model</span></header>
+    <div class="sw-lesson-layout">
+      <section class="sw-lesson" aria-labelledby="lessonHeading">
+        <p class="sw-kicker" id="lessonCount">STEP 01 OF 09</p>
+        <h2 id="lessonHeading">Start from the Dashboards card in the sidebar.</h2>
+        <p id="lessonTip"></p>
+        <ol class="sw-step-rail" id="stepRail" aria-label="Walkthrough stages"></ol>
+        <p class="sw-lesson-note">Use Start walkthrough, then Next step. This walkthrough has no narration; each step's notes appear under the controls. The connector controls are read-only illustrations.</p>
+      </section>
+      <section class="sw-demo-window" aria-label="Illustrative Google Sheets and connector screen"><div id="dashboardsStage"></div></section>
+    </div>
+    <footer class="sw-footer"><p>This is an illustrative simulation, not a live model. No Anaplan data is retrieved and no spreadsheet is changed. Northstar Planning and all figures are fictional. The installed connector may arrange its controls differently.</p><p>What a dashboard can show depends on how your model is built. <a href="/guide.html#go-further">Read the dashboard steps in the guide →</a></p></footer>
+    <noscript><p>Enable JavaScript to run the walkthrough, or follow the dashboard steps in the guide.</p></noscript>
+  </main>
+  <script>
+    const demoPlayer = DashboardsDemo.create();
+    demoPlayer.mount();
+  </script>
+</body>
+</html>
