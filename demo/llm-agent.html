@@ -152,7 +152,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
         <div class="panel chat-wrap">
           <div class="sidebar-header">
             <div class="sidebar-title">✨ AI Analyst <span class="ai-badge">Agent</span></div>
-            <div class="sidebar-sub">Fictional, fixed report snapshot. No live AI or model connection. Inspect the financial bridge and source references before the tour demonstrates an export. Claude handoff requires separate pilot setup.</div>
+            <div class="sidebar-sub">Fictional, fixed report snapshot. No live AI or model connection. Inspect the financial bridge and source references before the tour demonstrates an export.</div>
           </div>
           <div class="chat-messages" id="chatMessages"></div>
           <div class="input-area">
@@ -319,7 +319,7 @@ async function scene5(){
   await wait(1800);
   exportReviewedResult('guided-tour');
   await wait(1200);
-  addMsg('ai','This is a local illustration of the review-and-export flow, not a Google file creation. The actual AI Analyst Export to Sheet and separately configured Claude Write to sheet actions require explicit user action. Neither is Anaplan model write-back.');
+  addMsg('ai','This is a local illustration of the review-and-export flow, not a Google file creation. The actual AI Analyst Export to Sheet action runs only when you choose it. It is not Anaplan model write-back.');
 }
 async function scene6(){const a=AI_ANALYSIS;addMsg('ai','<strong>Executive summary draft</strong><br>Q1 revenue exceeded budget by '+money(a.revenue.variance)+'. After '+money(a.cogs.variance)+' of additional cost of revenue and '+money(a.opex.variance)+' of additional operating expense, EBITDA remained '+money(a.ebitda.actual)+', in line with budget. Marketing accounts for '+money(a.largestOverrun.variance)+' of the Opex increase; invoice timing is a follow-up question, not a confirmed explanation.'+reference('Variance Analysis!A5:F18'));await wait(1400);addMsg('ai','<strong>Suggested presentation</strong><br>Use a variance waterfall from budget EBITDA to actual EBITDA. Its signed movements sum to '+money(a.bridge.reduce((sum,row)=>sum+row.impact,0))+'. Review the commentary and any linked chart before sharing. No Slides deck is generated here.');}
 async function scene7(){document.getElementById('toast').textContent='Sample analysis complete · source references retained';document.getElementById('toast').classList.add('visible');addMsg('ai','<strong>Analysis ready for review.</strong> The fictional result reconciles to the source snapshot. The simulated export and narrative do not change Anaplan or create Google files. Validate assumptions before sharing a real report.');}
