@@ -1,7 +1,7 @@
 /* Google Analytics, loaded only after a visitor accepts it. Nothing is requested from Google Analytics and no
    analytics cookie is set before that. With no measurement ID, this file does nothing and shows no banner. */
 (() => {
-  const ID = ''; // GA4 measurement ID, for example 'G-XXXXXXXXXX'.
+  const ID = 'G-CXS2J673W2'; // GA4 measurement ID for the aplan4sheets.com web stream (public, not a secret).
   const KEY = 'a4s-analytics-consent';
   const MARKET = 'workspace.google.com/marketplace/app/aplan4sheets';
   // Live site only, and never inside the demo previews embedded in the setup guide.

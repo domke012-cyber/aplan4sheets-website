@@ -141,7 +141,7 @@ events stay in the page and are not sent to an analytics service.
 ## Website analytics
 
 `assets/analytics-v1.js` loads Google Analytics only after a visitor accepts it.
-Set `ID` in that file to the GA4 measurement ID; while it is empty, no banner
+`ID` in that file is the GA4 measurement ID; if it is emptied, no banner
 appears and nothing loads. Marketplace clicks are sent as `marketplace_click`.
 It runs only on aplan4sheets.com, never locally or in embedded previews.
 
