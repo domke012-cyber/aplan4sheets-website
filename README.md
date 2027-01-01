@@ -135,9 +135,15 @@ FFMPEG=/path/to/ffmpeg node tooling/verify-budget-audio-v1.mjs
 ```
 
 The new demo emits local `aplan:demo-event` CustomEvents for tour progress,
-selections, sample execution, chart/slide steps, and demo-request clicks. No
-external analytics collector, cookies, visitor IDs, or credentials are used.
-This is instrumentation preparation, not a deployed analytics service.
+selections, sample execution, chart/slide steps, and demo-request clicks. These
+events stay in the page and are not sent to an analytics service.
+
+## Website analytics
+
+`assets/analytics-v1.js` loads Google Analytics only after a visitor accepts it.
+`ID` in that file is the GA4 measurement ID; if it is emptied, no banner
+appears and nothing loads. Marketplace clicks are sent as `marketplace_click`.
+It runs only on aplan4sheets.com, never locally or in embedded previews.
 
 ## Release
 
