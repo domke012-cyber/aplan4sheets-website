@@ -57,6 +57,7 @@ img{max-width:100%;display:block}
 </script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
 <link rel="stylesheet" href="../assets/walkthrough-journey-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 <nav class="site-nav">
@@ -162,5 +163,25 @@ function setState(index){
 const demoPlayer=new DemoPlayer({scenes:scenes.map(s=>({name:s.label,duration:s.duration})),actions:scenes.map(s=>s.run),reset:()=>setState(0)});
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Install the Anaplan connector for Google Sheets</h1>
+    <p>How to get aPlan4Sheets from the Google Workspace Marketplace and open it in Google Sheets for the first time.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Find aPlan4Sheets in Google Workspace Marketplace. This is a simulated listing, not an interactive installer.</li>
+      <li>Install from the real Marketplace listing. Your Google Workspace administrator may need to approve the add-on.</li>
+      <li>After installation, open Google Sheets and launch the connector from Extensions. Follow the setup guide for authentication.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/guide.html#step-1">Installation steps in the setup guide</a>
+      <a href="/demo/oauth-client.html">Create the Anaplan OAuth client</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>

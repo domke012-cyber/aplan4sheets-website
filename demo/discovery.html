@@ -168,6 +168,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 })();
 </script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 
@@ -561,5 +562,27 @@ document.getElementById('discOverlay').addEventListener('keydown',event=>{
 });
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Find an Anaplan UX page and export its grid</h1>
+    <p>How to browse your Anaplan UX apps and pages from Google Sheets and export a grid with its layout.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Choose Formatted UX Pages in the connector to browse the apps and pages available for your active model.</li>
+      <li>The connector loads the UX app catalog and resolves the grid widgets behind each page. Access depends on your Anaplan permissions.</li>
+      <li>Browse an app, expand its categories, and choose a page. Search helps narrow the available apps and pages.</li>
+      <li>Select a supported grid widget. Review its source, dimensions, and page selections before exporting it.</li>
+      <li>Write the grid to Sheets with supported number formats, hierarchy styles, and conditional colors. Review the result and save the configuration for refresh.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/demo/formatted-ux.html">Explore the full UX page to Sheet walkthrough</a>
+      <a href="/demo/ux-formatting.html">See which formatting carries over</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>

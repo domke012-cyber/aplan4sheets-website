@@ -119,6 +119,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 <script src="../assets/demo-narration.js"></script>
 <script src="../assets/demo-player-v2.js"></script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 
@@ -394,5 +395,29 @@ async function scene7(){
 demoPlayer = new DemoPlayer({scenes:SCENES, actions:[scene1,scene2,scene3,scene4,scene5,scene6,scene7], reset:()=>{resetDemo();fillInitialGrid();}});
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Combine Anaplan modules in one Google Sheet</h1>
+    <p>How to add a second compatible module to a pivot so measures from both line up in a single sheet.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Start with an existing headcount pivot. This sample report groups headcount by executive owner.</li>
+      <li>Add another module to the pivot. Combined grids are useful when compatible modules need to share one reporting layout.</li>
+      <li>Choose from compatible sources. A combined pivot requires compatible dimensions; it is not an unrestricted join across models.</li>
+      <li>Review the second module’s dimensions and shared selections before adding its measures.</li>
+      <li>Choose the measure to include from the second module. Each source keeps its own data and formatting context.</li>
+      <li>Execute the combined pivot. The connector retrieves the sources and aligns their output in one sheet.</li>
+      <li>Review the combined result. Separately, linked pivots can synchronize shared page dimensions across compatible configurations in the same model.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/demo/pivot.html">Start with a single-module pivot</a>
+      <a href="/demo/nested-selections.html">Choose exact nested selections</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>

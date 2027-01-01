@@ -124,6 +124,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 })();
 </script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 <nav class="site-nav">
@@ -330,5 +331,29 @@ demoPlayer = new DemoPlayer({scenes:SCENES, actions:[scene1,scene2,scene3,scene4
 }});
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Ask questions about Anaplan data with AI Analyst</h1>
+    <p>How to ask a plain-English question about your Anaplan model, check the answer and export it to Google Sheets after review.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Open AI Analyst with your model context. This is an illustrative analysis workflow using sample data, not a live recording.</li>
+      <li>Describe the question in plain English. Be specific about the period, version, and comparison you want to analyze.</li>
+      <li>Review the source context while the analysis runs. Check the returned numbers and explanation against the underlying data.</li>
+      <li>Review the findings and draft narrative. AI output is a starting point for your judgment, not an automatically approved report.</li>
+      <li>Export only after review. The AI Analyst offers Export to Sheet; the separately configured Claude pilot offers Write to sheet. Neither is Anaplan model write-back.</li>
+      <li>Use the reviewed findings to prepare presentation talking points. Review your charts and Slides output before sharing them.</li>
+      <li>Your reviewed result is ready for the next reporting step. Claude handoffs require a configured connector and depend on your environment.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/security.html">How AI features handle your data</a>
+      <a href="/demos.html#explore-ai">All AI walkthroughs</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>
