@@ -180,6 +180,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 </script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
 <link rel="stylesheet" href="../assets/walkthrough-journey-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 
@@ -486,5 +487,29 @@ async function scene7(){
 demoPlayer = new DemoPlayer({scenes:SCENES, actions:[scene1,scene2,scene3,scene4,scene5,scene6,scene7], reset:()=>{resetDemo();initGrid();document.getElementById("sidebar").classList.add("visible");}});
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Build an Anaplan pivot in Google Sheets</h1>
+    <p>How to turn an Anaplan module view into a Google Sheets report with the rows, columns, page selections, line items and time periods you choose.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Start in Pivot Views. Browse or search the modules available in your connected Anaplan model.</li>
+      <li>Expand the module and choose a view. The connector uses its dimensions as the starting point for your report.</li>
+      <li>Open Configure Pivot to arrange the report. Your row, column, and page dimensions stay visible as you work.</li>
+      <li>Move dimensions between rows, columns, and pages. Use page selections to focus the report on the context you need.</li>
+      <li>Choose the line items you want to include. For exact nested occurrences, use the show and hide workflow demonstrated separately.</li>
+      <li>Select the time periods that matter for this report. The saved configuration keeps those choices for later refreshes.</li>
+      <li>Execute the pivot to retrieve data and write the result to Sheets. Review the output and save the configuration for reuse.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/demo/pivot-workflow.html">Try the hands-on pivot workflow</a>
+      <a href="/guide.html#step-5">Create your first report</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>

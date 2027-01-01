@@ -100,6 +100,7 @@ html{font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased
 <script src="../assets/demo-narration.js"></script>
 <script src="../assets/demo-player-v2.js"></script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 
@@ -413,5 +414,28 @@ function setFormattingPath(enabled){
 }
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Keep Anaplan UX formatting in Google Sheets</h1>
+    <p>How supported number formats, hierarchy styles and conditional colors move from an Anaplan UX grid into a sheet.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Browse a UX board’s supported grid widgets. This example uses a sample profit and loss report.</li>
+      <li>Choose the grid to export. The connector reads the widget’s source and formatting context.</li>
+      <li>Review the pivot dimensions and page selections. Formatting is tied to the selected source, not a fixed spreadsheet color template.</li>
+      <li>Execute the configuration to retrieve the data and write it to Sheets.</li>
+      <li>Apply supported UX styles, including number formats, hierarchy emphasis, and conditional colors. Not every Anaplan card type or style is supported.</li>
+      <li>Review the formatted result. You can reuse this connected data in spreadsheet analysis, charts, and presentation workflows.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/demo/formatted-ux.html">Explore the full UX page to Sheet walkthrough</a>
+      <a href="/demo/budget-review.html">Try an interactive budget review</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>

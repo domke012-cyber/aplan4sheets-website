@@ -221,6 +221,7 @@ fieldset.sidebar-inner{border:0;margin:0;min-width:0;min-height:0}
 </script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
 <link rel="stylesheet" href="../assets/walkthrough-journey-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 
@@ -623,5 +624,29 @@ async function scene7(){
 demoPlayer = new DemoPlayer({scenes:SCENES, actions:[scene1,scene2,scene3,scene4,scene5,scene6,scene7], reset:()=>{resetDemo();initGrid();}});
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Set up Anaplan OAuth in Google Sheets</h1>
+    <p>How an organization enters its Anaplan OAuth client details in aPlan4Sheets, verifies them and signs in.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Open the connector from Google Sheets. This setup example uses placeholder credentials, not real secrets.</li>
+      <li>The OAuth setup wizard guides your organization’s connection configuration. Coordinate these settings with your Anaplan administrator.</li>
+      <li>Enter the OAuth details supplied for your organization. Never share client secrets in public documents or screenshots.</li>
+      <li>Verify the connection configuration. A failed check needs attention before users can sign in.</li>
+      <li>Complete the setup and review the next steps. Organizational login configuration can vary between tenants.</li>
+      <li>Return to the connector and begin the Anaplan sign-in flow using your organization’s configured login.</li>
+      <li>Once connected, select your model and start browsing. Access remains subject to your Anaplan permissions.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/guide.html#step-3">Sign-in options in the setup guide</a>
+      <a href="/security.html">How credentials are stored</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>

@@ -131,6 +131,7 @@ body.embed-mode .sheets-toolbar{height:32px;padding:4px 10px;font-size:12px}
 </script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
 <link rel="stylesheet" href="../assets/walkthrough-journey-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 
@@ -422,5 +423,28 @@ async function scene6(){
 demoPlayer = new DemoPlayer({scenes:SCENES, actions:[scene1,scene2,scene3,scene4,scene5,scene6], reset:()=>{resetDemo();initGrid();}});
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Schedule Anaplan data refreshes in Google Sheets</h1>
+    <p>How to refresh connected Anaplan reports on an hourly, daily or weekly schedule.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Open Scheduled Refresh to manage recurring updates for your connected reports.</li>
+      <li>Create a schedule and give it a recognizable name. The schedule runs under its saved owner’s access.</li>
+      <li>Choose the refresh cadence. Google-managed trigger timing is approximate rather than an exact minute guarantee.</li>
+      <li>Select the connected sheets or configurations to refresh. Keep the scope focused on the reports your team needs.</li>
+      <li>Save the schedule. Check its status and keep your Anaplan authentication current for future runs.</li>
+      <li>The walkthrough simulates a scheduled run. Actual refreshes depend on authentication, model availability, and the selected data volume.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/blog/anaplan-scheduled-refresh-google-sheets.html">More on scheduled refresh</a>
+      <a href="/guide.html#step-7">Refresh steps in the setup guide</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>

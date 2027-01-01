@@ -165,6 +165,7 @@ fieldset.guided-preview{border:0;margin:0;min-width:0;min-height:0}
 </script>
 <link rel="stylesheet" href="../assets/walkthrough-guidance-v1.css">
 <link rel="stylesheet" href="../assets/walkthrough-journey-v1.css">
+<link rel="stylesheet" href="../assets/walkthrough-text-v1.css">
 </head>
 <body>
 
@@ -479,5 +480,27 @@ demoPlayer = new DemoPlayer({
 });
 demoPlayer.mount();
 </script>
+<!-- walkthrough-text:start -->
+<section id="walkthrough-text" class="walkthrough-text" aria-labelledby="walkthroughTextHeading">
+  <div>
+    <h1 id="walkthroughTextHeading">Connect Google Sheets to an Anaplan model</h1>
+    <p>How to open the sidebar, sign in to Anaplan and choose the tenant, workspace and model to report on.</p>
+    <h2>Steps in this walkthrough</h2>
+    <ol>
+      <li>Open Google Sheets, then choose the connector from Extensions. This walkthrough uses sample data; it does not connect to a customer model.</li>
+      <li>The sidebar brings your connection settings and model selections together. Choose the authentication method configured by your organization.</li>
+      <li>Sign in through your organization’s Anaplan login. OAuth and single sign-on depend on your Anaplan administrator’s configuration.</li>
+      <li>Once authenticated, the connector shows your account and available model context. Your Anaplan access determines what you can retrieve.</li>
+      <li>Choose a tenant, workspace, and model, then save the connection. You can now browse views and build connected reports in Sheets.</li>
+    </ol>
+    <p class="walkthrough-text-links">
+      <a href="/guide.html#step-4">Model setup in the guide</a>
+      <a href="/blog/connect-anaplan-to-google-sheets.html">How to connect Anaplan to Google Sheets</a>
+      <a href="https://workspace.google.com/marketplace/app/aplan4sheets/751768451107" target="_blank" rel="noopener">Install from Marketplace</a>
+    </p>
+    <p class="walkthrough-text-note">The walkthrough is a simulation with fictional data.</p>
+  </div>
+</section>
+<!-- walkthrough-text:end -->
 </body>
 </html>
