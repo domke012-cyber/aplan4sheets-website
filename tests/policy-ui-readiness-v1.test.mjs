@@ -79,7 +79,7 @@ test('factual update preserves current-domain policy links, support, dates, and 
     assert.match(source, /href=['"]\/privacy\.html['"]/);
     assert.match(source, /href=['"]\/terms\.html['"]/);
   }
-  assert.match(read('privacy.html'), /Last Updated: November 29, 2026/);
+  assert.match(read('privacy.html'), /Last Updated: January 1, 2027/);
   assert.match(read('terms.html'), /Effective Date: September 2, 2025 · Last Updated: November 29, 2026/);
   assert.match(read('guide.html'), /marketplace\/app\/aplan4sheets\/751768451107/);
 });
